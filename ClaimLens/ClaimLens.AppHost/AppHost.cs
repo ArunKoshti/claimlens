@@ -1,3 +1,13 @@
 var builder = DistributedApplication.CreateBuilder(args);
 
+var sql = builder.AddSqlServer("sql", port: 14330)
+                 .WithDataVolume()
+                 .WithLifetime(ContainerLifetime.Persistent);
+
+var claimsDb = sql.AddDatabase("claimsdb");
+
+builder.AddDotnetProject("claims-api", "../ClaimLens.Claims.Api/ClaimLens.Claims.Api.csproj")
+       .WithReference(claimsDb)
+       .WaitFor(claimsDb);
+
 builder.Build().Run();

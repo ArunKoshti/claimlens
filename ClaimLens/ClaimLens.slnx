@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ClaimLens.Claims.Api/ClaimLens.Claims.Api.csproj" />
   <Project Path="D:/Projects/ClaimLens/ClaimLens/ClaimLens.AppHost/ClaimLens.AppHost.csproj" />
   <Project Path="D:/Projects/ClaimLens/ClaimLens/ClaimLens.Domain/ClaimLens.Domain.csproj" />
   <Project Path="D:/Projects/ClaimLens/ClaimLens/ClaimLens.ServiceDefaults/ClaimLens.ServiceDefaults.csproj" />
