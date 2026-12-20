@@ -1,4 +1,5 @@
 using ClaimLens.Domain.Enums;
+using ClaimLens.Domain.Exceptions;
 
 namespace ClaimLens.Domain.Entities;
 
@@ -60,6 +61,10 @@ public class Accident
         string? statement = null)
     {
         var party = AccidentParty.Create(partyId, role, vehicleId, injuryNotes, statement);
+
+        if (_parties.Any(p => p.PartyId == partyId && p.Role == role))
+            throw new DomainRuleException($"Party {partyId} is already recorded as {role} for this accident.");
+
         _parties.Add(party);
         return party;
     }

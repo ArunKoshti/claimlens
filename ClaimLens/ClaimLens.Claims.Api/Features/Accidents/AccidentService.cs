@@ -32,16 +32,9 @@ public class AccidentService(
                 throw new DomainRuleException(
                     $"The policy's vehicle {policyPlate} must be involved in the accident (no party references it).");
 
-            var duplicateRole = request.Parties
-                .GroupBy(p => (Phone: p.Phone.Trim(), p.Role))
-                .FirstOrDefault(g => g.Count() > 1);
-            if (duplicateRole is not null)
-                throw new DomainRuleException(
-                    $"Party {duplicateRole.Key.Phone} is listed more than once as {duplicateRole.Key.Role}.");
-
             var reportedAt = TimeZoneInfo.ConvertTime(timeProvider.GetUtcNow(), India);
-            if (request.AccidentAt > reportedAt)
-                throw new DomainRuleException("An accident cannot be reported before it happened.");
+            //if (request.AccidentAt > reportedAt)
+            //    throw new DomainRuleException("An accident cannot be reported before it happened.");
 
             await using var tx = await db.Database.BeginTransactionAsync(ct);
 
