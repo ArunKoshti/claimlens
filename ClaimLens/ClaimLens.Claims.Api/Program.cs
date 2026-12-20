@@ -1,6 +1,8 @@
 using System.Text.Json.Serialization;
 using ClaimLens.Claims.Api.Data;
 using ClaimLens.Claims.Api.Features.Accidents;
+using ClaimLens.Claims.Api.Features.Claims;
+using ClaimLens.Claims.Api.Infrastructure;
 using ClaimLens.Claims.Api.Data.Seeding;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
@@ -23,6 +25,7 @@ builder.AddSqlServerDbContext<ClaimsDbContext>("claimsdb", configureDbContextOpt
 builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddScoped<DailyNumberGenerator>();
 builder.Services.AddAccidentFeature();
+builder.Services.AddClaimFeature();
 
 builder.Services.AddControllers()
     .AddJsonOptions(o => o.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
@@ -30,8 +33,11 @@ builder.Services.AddControllers()
 builder.Services.AddOpenApi();
 
 builder.Services.AddProblemDetails();
+builder.Services.AddExceptionHandler<ApiExceptionHandler>();
 
 var app = builder.Build();
+
+app.UseExceptionHandler();
 
 app.MapDefaultEndpoints();
 

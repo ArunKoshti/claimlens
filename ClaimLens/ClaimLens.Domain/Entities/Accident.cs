@@ -63,7 +63,9 @@ public class Accident
         var party = AccidentParty.Create(partyId, role, vehicleId, injuryNotes, statement);
 
         if (_parties.Any(p => p.PartyId == partyId && p.Role == role))
-            throw new DomainRuleException($"Party {partyId} is already recorded as {role} for this accident.");
+            throw new DomainRuleException(
+                $"The same person is listed more than once as {role} in this accident report. " +
+                "Please list each person only once per role.");
 
         _parties.Add(party);
         return party;
