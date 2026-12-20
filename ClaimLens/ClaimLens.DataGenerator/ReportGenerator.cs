@@ -270,7 +270,7 @@ internal sealed class ReportGenerator(DateTimeOffset referenceNow, int filingWin
                 ClaimStatus.Cancelled => r.ArrayElement(TextBank.CancelReasons),
                 _ => null,
             };
-            changes.Add(new(to, at, to == ClaimStatus.Settled ? "accounts.system" : officer, reason));
+                changes.Add(new(to, at, to == ClaimStatus.Settled ? "accounts.system" : officer, reason));
 
             if (to == ClaimStatus.UnderReview)
                 surveyorNotes = rejection == RejectionReason.PreExistingDamage

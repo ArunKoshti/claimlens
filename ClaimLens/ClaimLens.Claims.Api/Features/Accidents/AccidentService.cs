@@ -33,8 +33,6 @@ public class AccidentService(
                     $"The policy's vehicle {policyPlate} must be involved in the accident (no party references it).");
 
             var reportedAt = TimeZoneInfo.ConvertTime(timeProvider.GetUtcNow(), India);
-            //if (request.AccidentAt > reportedAt)
-            //    throw new DomainRuleException("An accident cannot be reported before it happened.");
 
             await using var tx = await db.Database.BeginTransactionAsync(ct);
 
