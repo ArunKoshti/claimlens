@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260813-001",
+  "accidentAt": "2026-08-13T00:49:00+05:30",
+  "reportedAt": "2026-08-13T03:36:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Mahindra XUV700.",
+  "parties": [
+    {
+      "fullName": "Devasree Deshpande",
+      "phone": "+91 98022 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20080022000",
+      "drivingLicenceValidUntil": "2029-05-09"
+    },
+    {
+      "fullName": "Draupadi Kaul",
+      "phone": "+91 98022 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090022002",
+      "drivingLicenceValidUntil": "2035-07-02"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 AR 0220",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98022 10000"
+    },
+    {
+      "plateNo": "MH 03 XJ 0222",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2014,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98022 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98022 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 AR 0220",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98022 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 XJ 0222",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002252",
+    "holderPhone": "+91 98022 10000",
+    "vehiclePlate": "MH 02 AR 0220",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-24",
+    "endDate": "2027-07-23"
+  },
+  "claims": []
+}

@@ -1,0 +1,80 @@
+{
+  "accidentNumber": "AR-260706-001",
+  "accidentAt": "2026-07-06T00:01:00+05:30",
+  "reportedAt": "2026-07-06T05:35:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "parties": [
+    {
+      "fullName": "Devadatt Dwivedi",
+      "phone": "+91 98018 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20130018000",
+      "drivingLicenceValidUntil": "2028-07-23"
+    },
+    {
+      "fullName": "Devdan Kaniyar",
+      "phone": "+91 98018 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20080018001",
+      "drivingLicenceValidUntil": "2033-09-27"
+    },
+    {
+      "fullName": "Sanya Butt",
+      "phone": "+91 98018 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20220018002",
+      "drivingLicenceValidUntil": "2027-07-16"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 MB 0180",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98018 10000"
+    },
+    {
+      "plateNo": "MH 02 RG 0182",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98018 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98018 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 MB 0180",
+      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98018 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 01 MB 0180"
+    },
+    {
+      "partyPhone": "+91 98018 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 RG 0182",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-001812",
+    "holderPhone": "+91 98018 10000",
+    "vehiclePlate": "MH 01 MB 0180",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-22",
+    "endDate": "2026-08-21"
+  },
+  "claims": []
+}

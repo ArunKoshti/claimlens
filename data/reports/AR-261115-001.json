@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-261115-001",
+  "accidentAt": "2026-11-15T00:16:00+05:30",
+  "reportedAt": "2026-11-15T02:57:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Dadar, Mumbai when a Maruti Suzuki Swift hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Gopal Gupta",
+      "phone": "+91 98143 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20120143000",
+      "drivingLicenceValidUntil": "2028-01-25"
+    },
+    {
+      "fullName": "Anil Trivedi",
+      "phone": "+91 98160 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20050160002",
+      "drivingLicenceValidUntil": "2030-05-18"
+    },
+    {
+      "fullName": "Gopee Ahuja",
+      "phone": "+91 98160 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 CB 1600",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98143 10000"
+    },
+    {
+      "plateNo": "MH 02 KY 1602",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98160 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98143 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 CB 1600",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98160 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 KY 1602",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98160 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016012",
+    "holderPhone": "+91 98143 10000",
+    "vehiclePlate": "MH 47 CB 1600",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-08",
+    "endDate": "2027-04-07"
+  },
+  "claims": []
+}

@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-261205-002",
+  "accidentAt": "2026-12-03T00:49:00+05:30",
+  "reportedAt": "2026-12-05T17:49:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Powai, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Mandaakin Gandhi",
+      "phone": "+91 98147 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20070147000",
+      "drivingLicenceValidUntil": "2029-11-10"
+    },
+    {
+      "fullName": "Vidya Guneta",
+      "phone": "+91 98147 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20160147002",
+      "drivingLicenceValidUntil": "2035-07-21"
+    },
+    {
+      "fullName": "Aruna Gupta",
+      "phone": "+91 98147 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 LF 1470",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98147 10000"
+    },
+    {
+      "plateNo": "MH 01 LD 1472",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98147 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98147 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 LF 1470",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98147 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 LD 1472",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98147 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014728",
+    "holderPhone": "+91 98147 10000",
+    "vehiclePlate": "MH 03 LF 1470",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-30",
+    "endDate": "2027-06-29"
+  },
+  "claims": []
+}

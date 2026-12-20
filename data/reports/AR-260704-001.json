@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260704-001",
+  "accidentAt": "2026-07-04T00:32:00+05:30",
+  "reportedAt": "2026-07-04T05:05:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Tata Nexon.",
+  "parties": [
+    {
+      "fullName": "Gorakhanatha Gupta",
+      "phone": "+91 98162 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20130162000",
+      "drivingLicenceValidUntil": "2027-05-21"
+    },
+    {
+      "fullName": "Devi Khan",
+      "phone": "+91 98162 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20080162002",
+      "drivingLicenceValidUntil": "2034-07-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 FE 1620",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98162 10000"
+    },
+    {
+      "plateNo": "MH 02 CP 1622",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2014,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98162 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98162 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 FE 1620",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98162 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 CP 1622",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-016218",
+    "holderPhone": "+91 98162 10000",
+    "vehiclePlate": "MH 01 FE 1620",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-14",
+    "endDate": "2026-12-13"
+  },
+  "claims": []
+}

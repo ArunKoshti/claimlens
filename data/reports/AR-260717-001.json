@@ -1,0 +1,90 @@
+{
+  "accidentNumber": "AR-260717-001",
+  "accidentAt": "2026-07-17T00:24:00+05:30",
+  "reportedAt": "2026-07-17T03:25:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "policeReportSummary": "FIR No. 1109/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Nimit Marar",
+      "phone": "+91 98184 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20150184000",
+      "drivingLicenceValidUntil": "2033-09-13"
+    },
+    {
+      "fullName": "Deeptimay Patel",
+      "phone": "+91 98184 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20210184001",
+      "drivingLicenceValidUntil": "2031-07-18"
+    },
+    {
+      "fullName": "Baala Ahuja",
+      "phone": "+91 98184 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20090184002",
+      "drivingLicenceValidUntil": "2028-03-13"
+    },
+    {
+      "fullName": "Arya Reddy",
+      "phone": "+91 98184 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 UD 1840",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98184 10000"
+    },
+    {
+      "plateNo": "MH 03 NF 1842",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2012,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98184 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98184 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 UD 1840",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98184 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 03 UD 1840"
+    },
+    {
+      "partyPhone": "+91 98184 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 NF 1842",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98184 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018495",
+    "holderPhone": "+91 98184 10000",
+    "vehiclePlate": "MH 03 UD 1840",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-09",
+    "endDate": "2027-04-08"
+  },
+  "claims": []
+}

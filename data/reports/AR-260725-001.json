@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260725-001",
+  "accidentAt": "2026-07-25T00:55:00+05:30",
+  "reportedAt": "2026-07-25T02:20:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Suzuki Access 125 behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "policeReportSummary": "FIR No. 2094/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Aatmaj Pilla",
+      "phone": "+91 98020 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20190020000",
+      "drivingLicenceValidUntil": "2028-12-02"
+    },
+    {
+      "fullName": "Digambar Dwivedi",
+      "phone": "+91 98020 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20180020002",
+      "drivingLicenceValidUntil": "2028-06-16"
+    },
+    {
+      "fullName": "Bhooshit Asan",
+      "phone": "+91 98020 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 GH 0200",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98020 10000"
+    },
+    {
+      "plateNo": "MH 47 ZY 0202",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98020 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98020 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 GH 0200",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98020 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 ZY 0202",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98020 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002081",
+    "holderPhone": "+91 98020 10000",
+    "vehiclePlate": "MH 02 GH 0200",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-15",
+    "endDate": "2027-02-14"
+  },
+  "claims": []
+}

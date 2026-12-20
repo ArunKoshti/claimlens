@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260929-001",
+  "accidentAt": "2026-09-29T00:41:00+05:30",
+  "reportedAt": "2026-09-29T05:52:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Goregaon, Mumbai when a Honda Activa 6G hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Dhara Ahuja",
+      "phone": "+91 98133 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20050133000",
+      "drivingLicenceValidUntil": "2034-12-02"
+    },
+    {
+      "fullName": "Anasooya Nehru",
+      "phone": "+91 98133 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20140133002",
+      "drivingLicenceValidUntil": "2033-11-26"
+    },
+    {
+      "fullName": "Arya Nayar",
+      "phone": "+91 98011 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 JA 1330",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98133 10000"
+    },
+    {
+      "plateNo": "MH 02 GW 1332",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98133 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98133 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 JA 1330",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98133 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 GW 1332",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013333",
+    "holderPhone": "+91 98133 10000",
+    "vehiclePlate": "MH 02 JA 1330",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-04",
+    "endDate": "2027-04-03"
+  },
+  "claims": []
+}

@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260912-002",
+  "accidentAt": "2026-09-10T00:25:00+05:30",
+  "reportedAt": "2026-09-12T04:25:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Tata Ace.",
+  "parties": [
+    {
+      "fullName": "Jagathi Kaul",
+      "phone": "+91 98097 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20180097000",
+      "drivingLicenceValidUntil": "2029-11-04"
+    },
+    {
+      "fullName": "Aaryan Mahajan",
+      "phone": "+91 98097 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20080097002",
+      "drivingLicenceValidUntil": "2032-06-14"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 BP 0970",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2026,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98097 10000"
+    },
+    {
+      "plateNo": "MH 03 HT 0972",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98097 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98097 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 BP 0970",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98097 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 HT 0972",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-009787",
+    "holderPhone": "+91 98097 10000",
+    "vehiclePlate": "MH 02 BP 0970",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-27",
+    "endDate": "2027-05-26"
+  },
+  "claims": []
+}

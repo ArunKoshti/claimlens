@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260921-001",
+  "accidentAt": "2026-09-21T00:36:00+05:30",
+  "reportedAt": "2026-09-21T06:07:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Dadar, Mumbai when a Maruti Suzuki Swift hit it from behind.",
+  "policeReportSummary": "FIR No. 2313/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Chidaakaash Bhattathiri",
+      "phone": "+91 98026 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20220026000",
+      "drivingLicenceValidUntil": "2030-02-23"
+    },
+    {
+      "fullName": "Abhaidev Tandon",
+      "phone": "+91 98026 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20220026002",
+      "drivingLicenceValidUntil": "2036-11-20"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 PD 0260",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98026 10000"
+    },
+    {
+      "plateNo": "MH 47 FY 0262",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98026 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98026 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 PD 0260",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98026 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 FY 0262",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-002639",
+    "holderPhone": "+91 98026 10000",
+    "vehiclePlate": "MH 02 PD 0260",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-17",
+    "endDate": "2026-11-16"
+  },
+  "claims": []
+}

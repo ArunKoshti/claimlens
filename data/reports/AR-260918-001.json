@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260918-001",
+  "accidentAt": "2026-09-18T00:07:00+05:30",
+  "reportedAt": "2026-09-18T04:37:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "policeReportSummary": "FIR No. 2342/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Ekdant Dubashi",
+      "phone": "+91 98170 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20220170000",
+      "drivingLicenceValidUntil": "2029-12-21"
+    },
+    {
+      "fullName": "Dandak Pandey",
+      "phone": "+91 98170 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070170002",
+      "drivingLicenceValidUntil": "2035-10-09"
+    },
+    {
+      "fullName": "Ekaaksh Pillai",
+      "phone": "+91 98170 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 HG 1700",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98170 10000"
+    },
+    {
+      "plateNo": "MH 01 LE 1702",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98170 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98170 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 HG 1700",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98170 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 LE 1702",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98170 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017050",
+    "holderPhone": "+91 98170 10000",
+    "vehiclePlate": "MH 02 HG 1700",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-08",
+    "endDate": "2026-12-07"
+  },
+  "claims": []
+}

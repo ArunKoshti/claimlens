@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260916-002",
+  "accidentAt": "2026-09-16T00:27:00+05:30",
+  "reportedAt": "2026-09-16T20:27:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Powai, Mumbai when a Toyota Innova Crysta hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Adhiraj Patil",
+      "phone": "+91 98077 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20050077000",
+      "drivingLicenceValidUntil": "2037-11-18"
+    },
+    {
+      "fullName": "Rageshwari Dhawan",
+      "phone": "+91 98077 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20210077001",
+      "drivingLicenceValidUntil": "2027-01-13"
+    },
+    {
+      "fullName": "Ekaksh Johar",
+      "phone": "+91 98077 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20110077002",
+      "drivingLicenceValidUntil": "2037-06-09"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 HY 0770",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98077 10000"
+    },
+    {
+      "plateNo": "MH 47 HD 0772",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98077 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98077 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 HY 0770",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98077 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 47 HY 0770"
+    },
+    {
+      "partyPhone": "+91 98077 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 HD 0772",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007740",
+    "holderPhone": "+91 98077 10000",
+    "vehiclePlate": "MH 47 HY 0770",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-30",
+    "endDate": "2027-07-29"
+  },
+  "claims": []
+}

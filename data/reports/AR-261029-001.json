@@ -1,0 +1,80 @@
+{
+  "accidentNumber": "AR-261029-001",
+  "accidentAt": "2026-10-29T00:24:00+05:30",
+  "reportedAt": "2026-10-29T03:08:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured TVS Jupiter.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Bhavani Bharadwaj",
+      "phone": "+91 98030 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20170030000",
+      "drivingLicenceValidUntil": "2031-12-09"
+    },
+    {
+      "fullName": "Mohan Nayar",
+      "phone": "+91 98030 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20130030001",
+      "drivingLicenceValidUntil": "2039-01-17"
+    },
+    {
+      "fullName": "Sarisha Iyengar",
+      "phone": "+91 98030 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20100030002",
+      "drivingLicenceValidUntil": "2037-10-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 DS 0300",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98030 10000"
+    },
+    {
+      "plateNo": "MH 47 KW 0302",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98030 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98030 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 DS 0300",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98030 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 03 DS 0300"
+    },
+    {
+      "partyPhone": "+91 98030 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 KW 0302",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-003026",
+    "holderPhone": "+91 98030 10000",
+    "vehiclePlate": "MH 03 DS 0300",
+    "coverType": "ThirdParty",
+    "startDate": "2025-11-24",
+    "endDate": "2026-11-23"
+  },
+  "claims": []
+}

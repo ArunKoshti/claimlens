@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260616-002",
+  "accidentAt": "2026-06-15T00:32:00+05:30",
+  "reportedAt": "2026-06-16T03:32:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the TVS Jupiter behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "parties": [
+    {
+      "fullName": "Amaresh Patel",
+      "phone": "+91 98191 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20110191000",
+      "drivingLicenceValidUntil": "2028-08-24"
+    },
+    {
+      "fullName": "Purnima Singh",
+      "phone": "+91 98191 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090191002",
+      "drivingLicenceValidUntil": "2038-07-11"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 LB 1910",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98191 10000"
+    },
+    {
+      "plateNo": "MH 03 BG 1912",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98191 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98191 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 LB 1910",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Lifeline Trauma Centre.",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98191 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 BG 1912",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-019120",
+    "holderPhone": "+91 98191 10000",
+    "vehiclePlate": "MH 47 LB 1910",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-30",
+    "endDate": "2026-11-29"
+  },
+  "claims": []
+}

@@ -1,0 +1,81 @@
+{
+  "accidentNumber": "AR-261004-001",
+  "accidentAt": "2026-10-04T00:28:00+05:30",
+  "reportedAt": "2026-10-04T04:27:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Honda Activa 6G behind failed to stop in time and rear-ended the insured Honda City.",
+  "policeReportSummary": "FIR No. 581/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Gandharva Iyer",
+      "phone": "+91 98048 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20060048000",
+      "drivingLicenceValidUntil": "2036-07-15"
+    },
+    {
+      "fullName": "Dhanadeepa Jain",
+      "phone": "+91 98048 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20220048001",
+      "drivingLicenceValidUntil": "2027-01-03"
+    },
+    {
+      "fullName": "Devika Menon",
+      "phone": "+91 98048 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050048002",
+      "drivingLicenceValidUntil": "2027-11-21"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 CB 0480",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98048 10000"
+    },
+    {
+      "plateNo": "MH 47 LT 0482",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98048 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98048 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 CB 0480",
+      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98048 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 01 CB 0480"
+    },
+    {
+      "partyPhone": "+91 98048 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 LT 0482",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-004813",
+    "holderPhone": "+91 98048 10000",
+    "vehiclePlate": "MH 01 CB 0480",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-11",
+    "endDate": "2026-10-10"
+  },
+  "claims": []
+}

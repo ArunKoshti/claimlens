@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-261018-001",
+  "accidentAt": "2026-10-18T00:12:00+05:30",
+  "reportedAt": "2026-10-18T18:12:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Mahindra XUV700 behind failed to stop in time and rear-ended the insured TVS Jupiter.",
+  "parties": [
+    {
+      "fullName": "Preity Johar",
+      "phone": "+91 98101 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20140101000",
+      "drivingLicenceValidUntil": "2030-08-18"
+    },
+    {
+      "fullName": "Devadatt Mehra",
+      "phone": "+91 98101 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20140101001",
+      "drivingLicenceValidUntil": "2039-08-22"
+    },
+    {
+      "fullName": "Bhilangana Kapoor",
+      "phone": "+91 98101 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170101002",
+      "drivingLicenceValidUntil": "2039-02-21"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 RC 1010",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2026,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98101 10000"
+    },
+    {
+      "plateNo": "MH 03 BW 1012",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98101 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98101 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 RC 1010",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98101 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 RC 1010"
+    },
+    {
+      "partyPhone": "+91 98101 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 BW 1012",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-010180",
+    "holderPhone": "+91 98101 10000",
+    "vehiclePlate": "MH 02 RC 1010",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-13",
+    "endDate": "2026-11-12"
+  },
+  "claims": []
+}

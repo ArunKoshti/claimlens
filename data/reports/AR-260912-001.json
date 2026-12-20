@@ -1,0 +1,90 @@
+{
+  "accidentNumber": "AR-260912-001",
+  "accidentAt": "2026-09-12T00:05:00+05:30",
+  "reportedAt": "2026-09-12T01:41:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Honda City.",
+  "policeReportSummary": "Complaint recorded at Dadar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Bhavani Abbott",
+      "phone": "+91 98190 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20170190000",
+      "drivingLicenceValidUntil": "2035-12-06"
+    },
+    {
+      "fullName": "Giriraj Gill",
+      "phone": "+91 98190 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050190001",
+      "drivingLicenceValidUntil": "2027-03-13"
+    },
+    {
+      "fullName": "Elakshi Gill",
+      "phone": "+91 98190 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20110190002",
+      "drivingLicenceValidUntil": "2028-08-02"
+    },
+    {
+      "fullName": "Chandini Iyengar",
+      "phone": "+91 98190 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 CY 1900",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98190 10000"
+    },
+    {
+      "plateNo": "MH 02 ZY 1902",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2015,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98190 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98190 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 CY 1900",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98190 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 47 CY 1900"
+    },
+    {
+      "partyPhone": "+91 98190 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 ZY 1902",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98190 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019065",
+    "holderPhone": "+91 98190 10000",
+    "vehiclePlate": "MH 47 CY 1900",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-25",
+    "endDate": "2027-03-24"
+  },
+  "claims": []
+}

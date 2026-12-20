@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-261215-001",
+  "accidentAt": "2026-12-14T00:54:00+05:30",
+  "reportedAt": "2026-12-15T17:55:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Hyundai i20.",
+  "parties": [
+    {
+      "fullName": "Anuraag Shah",
+      "phone": "+91 98107 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20160107000",
+      "drivingLicenceValidUntil": "2032-11-11"
+    },
+    {
+      "fullName": "Gopaal Chattopadhyay",
+      "phone": "+91 98107 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20170107001",
+      "drivingLicenceValidUntil": "2035-04-18"
+    },
+    {
+      "fullName": "Gita Patel",
+      "phone": "+91 98107 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20190107002",
+      "drivingLicenceValidUntil": "2039-07-10"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 YX 1070",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2018,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98107 10000"
+    },
+    {
+      "plateNo": "MH 02 MN 1072",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98107 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98107 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 YX 1070",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98107 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 03 YX 1070"
+    },
+    {
+      "partyPhone": "+91 98107 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 MN 1072",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-010722",
+    "holderPhone": "+91 98107 10000",
+    "vehiclePlate": "MH 03 YX 1070",
+    "coverType": "ThirdParty",
+    "startDate": "2026-04-24",
+    "endDate": "2027-04-23"
+  },
+  "claims": []
+}

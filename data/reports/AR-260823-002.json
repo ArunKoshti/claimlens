@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260823-002",
+  "accidentAt": "2026-08-23T00:18:00+05:30",
+  "reportedAt": "2026-08-23T13:18:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Hyundai i20.",
+  "policeReportSummary": "FIR No. 558/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Sanka Namboothiri",
+      "phone": "+91 98157 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050157000",
+      "drivingLicenceValidUntil": "2032-11-17"
+    },
+    {
+      "fullName": "Chakor Bharadwaj",
+      "phone": "+91 98157 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20100157002",
+      "drivingLicenceValidUntil": "2030-07-28"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 HN 1570",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98157 10000"
+    },
+    {
+      "plateNo": "MH 03 XK 1572",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98157 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98157 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 HN 1570",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98157 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 XK 1572",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-015772",
+    "holderPhone": "+91 98157 10000",
+    "vehiclePlate": "MH 47 HN 1570",
+    "coverType": "Comprehensive",
+    "startDate": "2025-09-25",
+    "endDate": "2026-09-24"
+  },
+  "claims": []
+}

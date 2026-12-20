@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260827-001",
+  "accidentAt": "2026-08-27T00:40:00+05:30",
+  "reportedAt": "2026-08-27T01:55:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Tata Punch behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Nalini Joshi",
+      "phone": "+91 98044 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20100044000",
+      "drivingLicenceValidUntil": "2035-10-01"
+    },
+    {
+      "fullName": "Bilva Tagore",
+      "phone": "+91 98044 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20150044002",
+      "drivingLicenceValidUntil": "2033-02-05"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 NN 0440",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2026,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98044 10000"
+    },
+    {
+      "plateNo": "MH 01 AW 0442",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98044 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98044 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 NN 0440",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98044 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 AW 0442",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004426",
+    "holderPhone": "+91 98044 10000",
+    "vehiclePlate": "MH 47 NN 0440",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-23",
+    "endDate": "2027-04-22"
+  },
+  "claims": []
+}

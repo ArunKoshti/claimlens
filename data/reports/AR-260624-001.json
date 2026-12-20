@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260624-001",
+  "accidentAt": "2026-06-24T00:03:00+05:30",
+  "reportedAt": "2026-06-24T00:44:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Goregaon, Mumbai when a Kia Seltos hit it from behind.",
+  "policeReportSummary": "FIR No. 1197/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Vedang Tagore",
+      "phone": "+91 98027 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20160027000",
+      "drivingLicenceValidUntil": "2037-11-12"
+    },
+    {
+      "fullName": "Amodini Desai",
+      "phone": "+91 98027 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20100027002",
+      "drivingLicenceValidUntil": "2040-04-21"
+    },
+    {
+      "fullName": "Sher Adiga",
+      "phone": "+91 98027 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 ZG 0270",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98027 10000"
+    },
+    {
+      "plateNo": "MH 01 GU 0272",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98027 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98027 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 ZG 0270",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98027 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 GU 0272",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98027 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-002753",
+    "holderPhone": "+91 98027 10000",
+    "vehiclePlate": "MH 02 ZG 0270",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-07",
+    "endDate": "2026-12-06"
+  },
+  "claims": []
+}

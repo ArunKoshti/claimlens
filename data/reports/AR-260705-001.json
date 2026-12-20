@@ -1,0 +1,89 @@
+{
+  "accidentNumber": "AR-260705-001",
+  "accidentAt": "2026-07-03T00:39:00+05:30",
+  "reportedAt": "2026-07-05T18:39:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
+  "parties": [
+    {
+      "fullName": "Subhasini Khatri",
+      "phone": "+91 98131 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070131000",
+      "drivingLicenceValidUntil": "2039-08-11"
+    },
+    {
+      "fullName": "Daevika Kocchar",
+      "phone": "+91 98131 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20100131001",
+      "drivingLicenceValidUntil": "2033-12-27"
+    },
+    {
+      "fullName": "Brahmanandam Pothuvaal",
+      "phone": "+91 98131 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20070131002",
+      "drivingLicenceValidUntil": "2027-02-22"
+    },
+    {
+      "fullName": "Geetanjali Mukhopadhyay",
+      "phone": "+91 98131 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 FC 1310",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98131 10000"
+    },
+    {
+      "plateNo": "MH 47 EG 1312",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98131 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98131 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 FC 1310",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98131 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 FC 1310"
+    },
+    {
+      "partyPhone": "+91 98131 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 EG 1312",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98131 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-013133",
+    "holderPhone": "+91 98131 10000",
+    "vehiclePlate": "MH 02 FC 1310",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-07",
+    "endDate": "2026-11-06"
+  },
+  "claims": []
+}

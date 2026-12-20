@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261026-003",
+  "accidentAt": "2026-10-25T00:02:00+05:30",
+  "reportedAt": "2026-10-26T07:02:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the TVS Jupiter behind failed to stop in time and rear-ended the insured Mahindra XUV700.",
+  "policeReportSummary": "FIR No. 878/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Gopal Gupta",
+      "phone": "+91 98143 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20120143000",
+      "drivingLicenceValidUntil": "2028-01-25"
+    },
+    {
+      "fullName": "Rajiv Dhawan",
+      "phone": "+91 98143 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20070143002",
+      "drivingLicenceValidUntil": "2034-12-19"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 XS 1430",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98143 10000"
+    },
+    {
+      "plateNo": "MH 47 GW 1432",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2015,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98143 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98143 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 XS 1430",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98143 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 GW 1432",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014342",
+    "holderPhone": "+91 98143 10000",
+    "vehiclePlate": "MH 03 XS 1430",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-12",
+    "endDate": "2027-04-11"
+  },
+  "claims": []
+}

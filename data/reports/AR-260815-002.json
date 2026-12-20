@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260815-002",
+  "accidentAt": "2026-08-15T00:35:00+05:30",
+  "reportedAt": "2026-08-15T01:33:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Suzuki Access 125 behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Yogesh Somayaji",
+      "phone": "+91 98084 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20190084000",
+      "drivingLicenceValidUntil": "2032-10-01"
+    },
+    {
+      "fullName": "Suryakantam Varrier",
+      "phone": "+91 98084 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20110084002",
+      "drivingLicenceValidUntil": "2040-03-05"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 BW 0840",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98084 10000"
+    },
+    {
+      "plateNo": "MH 01 UZ 0842",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98084 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98084 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 BW 0840",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98084 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 UZ 0842",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-008446",
+    "holderPhone": "+91 98084 10000",
+    "vehiclePlate": "MH 01 BW 0840",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-10",
+    "endDate": "2027-03-09"
+  },
+  "claims": []
+}

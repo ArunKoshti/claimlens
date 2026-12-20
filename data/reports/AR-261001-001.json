@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261001-001",
+  "accidentAt": "2026-10-01T00:59:00+05:30",
+  "reportedAt": "2026-10-01T03:57:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured Tata Ace.",
+  "policeReportSummary": "FIR No. 2657/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Kiran Kapoor",
+      "phone": "+91 98192 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20060192000",
+      "drivingLicenceValidUntil": "2035-05-13"
+    },
+    {
+      "fullName": "Padma Prajapat",
+      "phone": "+91 98192 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090192002",
+      "drivingLicenceValidUntil": "2033-08-25"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 WE 1920",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2016,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98192 10000"
+    },
+    {
+      "plateNo": "MH 47 KK 1922",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98192 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98192 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 WE 1920",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98192 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 KK 1922",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019256",
+    "holderPhone": "+91 98192 10000",
+    "vehiclePlate": "MH 47 WE 1920",
+    "coverType": "ThirdParty",
+    "startDate": "2026-05-17",
+    "endDate": "2027-05-16"
+  },
+  "claims": []
+}

@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261015-001",
+  "accidentAt": "2026-10-14T00:57:00+05:30",
+  "reportedAt": "2026-10-15T04:57:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Maruti Suzuki Swift behind failed to stop in time and rear-ended the insured Tata Nexon.",
+  "parties": [
+    {
+      "fullName": "Balaaditya Shah",
+      "phone": "+91 98183 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20200183000",
+      "drivingLicenceValidUntil": "2040-01-24"
+    },
+    {
+      "fullName": "Dhruv Ganaka",
+      "phone": "+91 98183 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20210183002",
+      "drivingLicenceValidUntil": "2027-01-19"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 JA 1830",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98183 10000"
+    },
+    {
+      "plateNo": "MH 03 AZ 1832",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98183 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98183 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 JA 1830",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98183 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 AZ 1832",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018363",
+    "holderPhone": "+91 98183 10000",
+    "vehiclePlate": "MH 03 JA 1830",
+    "coverType": "ThirdParty",
+    "startDate": "2026-02-28",
+    "endDate": "2027-02-27"
+  },
+  "claims": []
+}

@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260619-003",
+  "accidentAt": "2026-06-19T00:48:00+05:30",
+  "reportedAt": "2026-06-19T18:48:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "parties": [
+    {
+      "fullName": "Laxmi Gill",
+      "phone": "+91 98109 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20050109000",
+      "drivingLicenceValidUntil": "2033-04-18"
+    },
+    {
+      "fullName": "Kumar Shukla",
+      "phone": "+91 98109 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20150109002",
+      "drivingLicenceValidUntil": "2035-04-23"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 TD 1090",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98109 10000"
+    },
+    {
+      "plateNo": "MH 47 VS 1092",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2012,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98109 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98109 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 TD 1090",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98109 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 VS 1092",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-010948",
+    "holderPhone": "+91 98109 10000",
+    "vehiclePlate": "MH 03 TD 1090",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-09",
+    "endDate": "2026-11-08"
+  },
+  "claims": []
+}

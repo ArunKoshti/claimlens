@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260902-001",
+  "accidentAt": "2026-09-02T00:42:00+05:30",
+  "reportedAt": "2026-09-02T04:51:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Insured Kia Seltos was waiting at the traffic signal near Andheri East, Mumbai when a Mahindra XUV700 hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Nimit Nehru",
+      "phone": "+91 98024 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20150024000",
+      "drivingLicenceValidUntil": "2029-10-16"
+    },
+    {
+      "fullName": "Gorakhanatha Ahluwalia",
+      "phone": "+91 98024 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20110024001",
+      "drivingLicenceValidUntil": "2029-05-22"
+    },
+    {
+      "fullName": "Kalinda Bhat",
+      "phone": "+91 98024 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20090024002",
+      "drivingLicenceValidUntil": "2036-05-18"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 VX 0240",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98024 10000"
+    },
+    {
+      "plateNo": "MH 01 ZD 0242",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98024 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98024 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 VX 0240",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98024 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 VX 0240"
+    },
+    {
+      "partyPhone": "+91 98024 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 ZD 0242",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002483",
+    "holderPhone": "+91 98024 10000",
+    "vehiclePlate": "MH 02 VX 0240",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-05",
+    "endDate": "2027-06-04"
+  },
+  "claims": []
+}

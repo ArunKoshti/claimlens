@@ -1,0 +1,80 @@
+{
+  "accidentNumber": "AR-260714-001",
+  "accidentAt": "2026-07-14T00:50:00+05:30",
+  "reportedAt": "2026-07-14T01:58:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Dzire was waiting at the traffic signal near Goregaon, Mumbai when a Tata Punch hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Dharani Deshpande",
+      "phone": "+91 98060 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20100060000",
+      "drivingLicenceValidUntil": "2040-12-01"
+    },
+    {
+      "fullName": "Suma Menon",
+      "phone": "+91 98060 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20100060001",
+      "drivingLicenceValidUntil": "2033-04-22"
+    },
+    {
+      "fullName": "Gudakesha Nehru",
+      "phone": "+91 98060 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20180060002",
+      "drivingLicenceValidUntil": "2039-10-08"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 US 0600",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98060 10000"
+    },
+    {
+      "plateNo": "MH 01 PF 0602",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98060 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98060 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 US 0600",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98060 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 US 0600"
+    },
+    {
+      "partyPhone": "+91 98060 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 PF 0602",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006098",
+    "holderPhone": "+91 98060 10000",
+    "vehiclePlate": "MH 02 US 0600",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-26",
+    "endDate": "2027-01-25"
+  },
+  "claims": []
+}

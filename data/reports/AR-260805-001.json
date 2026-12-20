@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260805-001",
+  "accidentAt": "2026-08-05T00:18:00+05:30",
+  "reportedAt": "2026-08-05T04:41:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Hyundai Creta was waiting at the traffic signal near Goregaon, Mumbai when a Mahindra XUV700 hit it from behind.",
+  "policeReportSummary": "FIR No. 706/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Chidaakaash Agarwal",
+      "phone": "+91 98186 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20220186000",
+      "drivingLicenceValidUntil": "2033-02-20"
+    },
+    {
+      "fullName": "Bhudev Bhat",
+      "phone": "+91 98186 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20050186002",
+      "drivingLicenceValidUntil": "2038-03-21"
+    },
+    {
+      "fullName": "Bishnu Desai",
+      "phone": "+91 98186 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 NK 1860",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98186 10000"
+    },
+    {
+      "plateNo": "MH 47 DL 1862",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98186 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98186 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 NK 1860",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98186 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 DL 1862",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98186 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018611",
+    "holderPhone": "+91 98186 10000",
+    "vehiclePlate": "MH 47 NK 1860",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-18",
+    "endDate": "2027-07-17"
+  },
+  "claims": []
+}

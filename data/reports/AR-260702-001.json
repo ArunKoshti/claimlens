@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260702-001",
+  "accidentAt": "2026-07-02T00:46:00+05:30",
+  "reportedAt": "2026-07-02T01:37:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Toyota Innova Crysta.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Rajiv Namboothiri",
+      "phone": "+91 98100 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20190100000",
+      "drivingLicenceValidUntil": "2037-12-01"
+    },
+    {
+      "fullName": "Urmila Gupta",
+      "phone": "+91 98100 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20100100002",
+      "drivingLicenceValidUntil": "2029-08-16"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 FZ 1000",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98100 10000"
+    },
+    {
+      "plateNo": "MH 03 KE 1002",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2010,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98100 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98100 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 FZ 1000",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98100 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 KE 1002",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-010054",
+    "holderPhone": "+91 98100 10000",
+    "vehiclePlate": "MH 02 FZ 1000",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-23",
+    "endDate": "2026-08-22"
+  },
+  "claims": []
+}

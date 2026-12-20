@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260919-001",
+  "accidentAt": "2026-09-17T00:14:00+05:30",
+  "reportedAt": "2026-09-19T17:14:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Dzire behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "parties": [
+    {
+      "fullName": "Rati Johar",
+      "phone": "+91 98139 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20160139000",
+      "drivingLicenceValidUntil": "2027-04-11"
+    },
+    {
+      "fullName": "Adhrit Butt",
+      "phone": "+91 98139 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20170139002",
+      "drivingLicenceValidUntil": "2033-04-16"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 HD 1390",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98139 10000"
+    },
+    {
+      "plateNo": "MH 02 CM 1392",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98139 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98139 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 HD 1390",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98139 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 CM 1392",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013985",
+    "holderPhone": "+91 98139 10000",
+    "vehiclePlate": "MH 03 HD 1390",
+    "coverType": "ThirdParty",
+    "startDate": "2026-04-13",
+    "endDate": "2027-04-12"
+  },
+  "claims": []
+}

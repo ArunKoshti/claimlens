@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261102-001",
+  "accidentAt": "2026-10-31T00:04:00+05:30",
+  "reportedAt": "2026-11-02T19:04:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
+  "parties": [
+    {
+      "fullName": "Vrund Mukhopadhyay",
+      "phone": "+91 98123 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20160123000",
+      "drivingLicenceValidUntil": "2037-01-11"
+    },
+    {
+      "fullName": "Balachandra Patel",
+      "phone": "+91 98123 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20180123002",
+      "drivingLicenceValidUntil": "2030-11-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 DA 1230",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2017,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98123 10000"
+    },
+    {
+      "plateNo": "MH 47 KG 1232",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2021,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98123 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98123 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 DA 1230",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98123 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 KG 1232",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-012377",
+    "holderPhone": "+91 98123 10000",
+    "vehiclePlate": "MH 01 DA 1230",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-07",
+    "endDate": "2026-11-06"
+  },
+  "claims": []
+}

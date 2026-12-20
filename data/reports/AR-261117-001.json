@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261117-001",
+  "accidentAt": "2026-11-17T00:18:00+05:30",
+  "reportedAt": "2026-11-17T04:24:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Dzire behind failed to stop in time and rear-ended the insured Suzuki Access 125.",
+  "parties": [
+    {
+      "fullName": "Kiran Mehra",
+      "phone": "+91 98032 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20060032000",
+      "drivingLicenceValidUntil": "2032-05-16"
+    },
+    {
+      "fullName": "Chitrangada Mehra",
+      "phone": "+91 98032 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20080032002",
+      "drivingLicenceValidUntil": "2031-04-25"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 XY 0320",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98032 10000"
+    },
+    {
+      "plateNo": "MH 47 MX 0322",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98032 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98032 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 XY 0320",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98032 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 MX 0322",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003265",
+    "holderPhone": "+91 98032 10000",
+    "vehiclePlate": "MH 03 XY 0320",
+    "coverType": "ThirdParty",
+    "startDate": "2026-11-07",
+    "endDate": "2027-11-06"
+  },
+  "claims": []
+}

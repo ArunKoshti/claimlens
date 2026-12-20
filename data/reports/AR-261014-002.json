@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261014-002",
+  "accidentAt": "2026-10-12T00:10:00+05:30",
+  "reportedAt": "2026-10-14T02:10:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Goregaon, Mumbai when a Mahindra Scorpio-N hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Deepankar Bhattacharya",
+      "phone": "+91 98121 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090121000",
+      "drivingLicenceValidUntil": "2036-08-04"
+    },
+    {
+      "fullName": "Preity Chaturvedi",
+      "phone": "+91 98121 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050121002",
+      "drivingLicenceValidUntil": "2037-01-03"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 JU 1210",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98121 10000"
+    },
+    {
+      "plateNo": "MH 01 HR 1212",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98121 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98121 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 JU 1210",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98121 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 HR 1212",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-012199",
+    "holderPhone": "+91 98121 10000",
+    "vehiclePlate": "MH 01 JU 1210",
+    "coverType": "ThirdParty",
+    "startDate": "2025-11-07",
+    "endDate": "2026-11-06"
+  },
+  "claims": []
+}

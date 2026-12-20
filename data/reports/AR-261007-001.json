@@ -1,0 +1,90 @@
+{
+  "accidentNumber": "AR-261007-001",
+  "accidentAt": "2026-10-07T00:01:00+05:30",
+  "reportedAt": "2026-10-07T05:53:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Bajaj Pulsar 150 behind failed to stop in time and rear-ended the insured TVS Jupiter.",
+  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Akshayakeerti Patel",
+      "phone": "+91 98172 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20100172000",
+      "drivingLicenceValidUntil": "2029-05-28"
+    },
+    {
+      "fullName": "Anal Malik",
+      "phone": "+91 98172 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20150172001",
+      "drivingLicenceValidUntil": "2039-04-27"
+    },
+    {
+      "fullName": "Param Mahajan",
+      "phone": "+91 98172 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20060172002",
+      "drivingLicenceValidUntil": "2027-06-07"
+    },
+    {
+      "fullName": "Karan Nayar",
+      "phone": "+91 98172 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 CN 1720",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98172 10000"
+    },
+    {
+      "plateNo": "MH 02 SX 1722",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98172 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98172 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 CN 1720",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98172 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 CN 1720"
+    },
+    {
+      "partyPhone": "+91 98172 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 SX 1722",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98172 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017266",
+    "holderPhone": "+91 98172 10000",
+    "vehiclePlate": "MH 02 CN 1720",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-29",
+    "endDate": "2026-11-28"
+  },
+  "claims": []
+}

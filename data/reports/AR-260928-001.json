@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260928-001",
+  "accidentAt": "2026-09-28T00:25:00+05:30",
+  "reportedAt": "2026-09-28T01:30:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Dadar, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Dadar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Chandani Banerjee",
+      "phone": "+91 98068 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20190068000",
+      "drivingLicenceValidUntil": "2028-07-01"
+    },
+    {
+      "fullName": "Adityanandana Kocchar",
+      "phone": "+91 98068 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20130068002",
+      "drivingLicenceValidUntil": "2037-10-22"
+    },
+    {
+      "fullName": "Abhaidev Johar",
+      "phone": "+91 98068 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 WT 0680",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98068 10000"
+    },
+    {
+      "plateNo": "MH 03 BT 0682",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98068 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98068 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 WT 0680",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98068 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 BT 0682",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98068 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006853",
+    "holderPhone": "+91 98068 10000",
+    "vehiclePlate": "MH 03 WT 0680",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-18",
+    "endDate": "2027-07-17"
+  },
+  "claims": []
+}

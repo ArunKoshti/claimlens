@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260819-001",
+  "accidentAt": "2026-08-19T00:51:00+05:30",
+  "reportedAt": "2026-08-19T06:32:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Dzire was waiting at the traffic signal near Powai, Mumbai when a Hyundai Creta hit it from behind.",
+  "policeReportSummary": "FIR No. 792/2026 registered at Powai police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Gorakhnath Kaur",
+      "phone": "+91 98002 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20130002000",
+      "drivingLicenceValidUntil": "2037-05-23"
+    },
+    {
+      "fullName": "Aruna Bandopadhyay",
+      "phone": "+91 98002 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20090002002",
+      "drivingLicenceValidUntil": "2028-07-06"
+    },
+    {
+      "fullName": "Acaryatanaya Nair",
+      "phone": "+91 98002 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 GY 0020",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98002 10000"
+    },
+    {
+      "plateNo": "MH 01 FY 0022",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98002 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98002 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 GY 0020",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98002 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 FY 0022",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98002 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-000283",
+    "holderPhone": "+91 98002 10000",
+    "vehiclePlate": "MH 47 GY 0020",
+    "coverType": "ThirdParty",
+    "startDate": "2025-12-24",
+    "endDate": "2026-12-23"
+  },
+  "claims": []
+}

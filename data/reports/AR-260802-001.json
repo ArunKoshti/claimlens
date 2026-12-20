@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260802-001",
+  "accidentAt": "2026-08-02T00:44:00+05:30",
+  "reportedAt": "2026-08-02T03:14:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Suzuki Access 125 behind failed to stop in time and rear-ended the insured Tata Nexon.",
+  "parties": [
+    {
+      "fullName": "Prayag Nehru",
+      "phone": "+91 98062 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20170062000",
+      "drivingLicenceValidUntil": "2040-05-08"
+    },
+    {
+      "fullName": "Vasundhara Dhawan",
+      "phone": "+91 98062 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20110062002",
+      "drivingLicenceValidUntil": "2035-06-23"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 NY 0620",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98062 10000"
+    },
+    {
+      "plateNo": "MH 03 DE 0622",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2026,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98062 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98062 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 NY 0620",
+      "injuryNotes": "Fracture of the left leg; admitted to Lifeline Trauma Centre for surgery.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98062 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 DE 0622",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-006218",
+    "holderPhone": "+91 98062 10000",
+    "vehiclePlate": "MH 02 NY 0620",
+    "coverType": "ThirdParty",
+    "startDate": "2025-12-08",
+    "endDate": "2026-12-07"
+  },
+  "claims": []
+}

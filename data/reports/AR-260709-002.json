@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260709-002",
+  "accidentAt": "2026-07-07T00:55:00+05:30",
+  "reportedAt": "2026-07-09T08:55:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Chakrika Banerjee",
+      "phone": "+91 98049 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20180049000",
+      "drivingLicenceValidUntil": "2030-04-05"
+    },
+    {
+      "fullName": "Deeptimoy Embranthiri",
+      "phone": "+91 98049 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20130049002",
+      "drivingLicenceValidUntil": "2037-02-09"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 ME 0490",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2015,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98049 10000"
+    },
+    {
+      "plateNo": "MH 47 FZ 0492",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98049 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98049 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 ME 0490",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98049 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 FZ 0492",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-004962",
+    "holderPhone": "+91 98049 10000",
+    "vehiclePlate": "MH 01 ME 0490",
+    "coverType": "Comprehensive",
+    "startDate": "2025-07-19",
+    "endDate": "2026-07-18"
+  },
+  "claims": []
+}

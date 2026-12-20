@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260619-001",
+  "accidentAt": "2026-06-19T00:54:00+05:30",
+  "reportedAt": "2026-06-19T03:17:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Insured Hyundai i20 was waiting at the traffic signal near Dadar, Mumbai when a Eicher Pro 2049 hit it from behind.",
+  "policeReportSummary": "FIR No. 875/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Inder Kaul",
+      "phone": "+91 98078 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170078000",
+      "drivingLicenceValidUntil": "2031-07-08"
+    },
+    {
+      "fullName": "Daiwik Ganaka",
+      "phone": "+91 98078 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070078002",
+      "drivingLicenceValidUntil": "2032-10-01"
+    },
+    {
+      "fullName": "Bhagwati Chopra",
+      "phone": "+91 98078 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 TB 0780",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98078 10000"
+    },
+    {
+      "plateNo": "MH 01 MZ 0782",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2010,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98078 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98078 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 TB 0780",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98078 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 MZ 0782",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98078 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007851",
+    "holderPhone": "+91 98078 10000",
+    "vehiclePlate": "MH 47 TB 0780",
+    "coverType": "ThirdParty",
+    "startDate": "2026-02-12",
+    "endDate": "2027-02-11"
+  },
+  "claims": []
+}

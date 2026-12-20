@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261013-001",
+  "accidentAt": "2026-10-13T00:04:00+05:30",
+  "reportedAt": "2026-10-13T03:19:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Bela Abbott",
+      "phone": "+91 98152 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20150152000",
+      "drivingLicenceValidUntil": "2038-05-14"
+    },
+    {
+      "fullName": "Anish Patil",
+      "phone": "+91 98152 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20130152002",
+      "drivingLicenceValidUntil": "2039-07-25"
+    },
+    {
+      "fullName": "Puneet Pillai",
+      "phone": "+91 98152 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 JX 1520",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98152 10000"
+    },
+    {
+      "plateNo": "MH 47 SG 1522",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98152 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98152 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 JX 1520",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98152 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 SG 1522",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98152 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-015272",
+    "holderPhone": "+91 98152 10000",
+    "vehiclePlate": "MH 47 JX 1520",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-12",
+    "endDate": "2027-04-11"
+  },
+  "claims": []
+}

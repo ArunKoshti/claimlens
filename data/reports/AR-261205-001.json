@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261205-001",
+  "accidentAt": "2026-12-05T00:18:00+05:30",
+  "reportedAt": "2026-12-05T01:09:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Honda Activa 6G behind failed to stop in time and rear-ended the insured Kia Seltos.",
+  "parties": [
+    {
+      "fullName": "Dipali Deshpande",
+      "phone": "+91 98003 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20070003000",
+      "drivingLicenceValidUntil": "2030-01-12"
+    },
+    {
+      "fullName": "Diksha Menon",
+      "phone": "+91 98003 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20130003002",
+      "drivingLicenceValidUntil": "2036-08-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 SB 0030",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98003 10000"
+    },
+    {
+      "plateNo": "MH 47 FW 0032",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98003 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98003 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 SB 0030",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98003 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 FW 0032",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-000316",
+    "holderPhone": "+91 98003 10000",
+    "vehiclePlate": "MH 47 SB 0030",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-17",
+    "endDate": "2027-03-16"
+  },
+  "claims": []
+}

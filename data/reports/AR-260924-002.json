@@ -1,0 +1,89 @@
+{
+  "accidentNumber": "AR-260924-002",
+  "accidentAt": "2026-09-23T00:16:00+05:30",
+  "reportedAt": "2026-09-24T09:16:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Honda City was waiting at the traffic signal near Powai, Mumbai when a Maruti Suzuki Swift hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Ranjeet Namboothiri",
+      "phone": "+91 98119 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20210119000",
+      "drivingLicenceValidUntil": "2035-04-25"
+    },
+    {
+      "fullName": "Swapnil Guneta",
+      "phone": "+91 98119 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20050119001",
+      "drivingLicenceValidUntil": "2027-08-08"
+    },
+    {
+      "fullName": "Vasundhara Dhawan",
+      "phone": "+91 98119 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20220119002",
+      "drivingLicenceValidUntil": "2040-04-16"
+    },
+    {
+      "fullName": "Vijay Kaniyar",
+      "phone": "+91 98119 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 PM 1190",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98119 10000"
+    },
+    {
+      "plateNo": "MH 03 JX 1192",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98119 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98119 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 PM 1190",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98119 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 47 PM 1190"
+    },
+    {
+      "partyPhone": "+91 98119 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 JX 1192",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98119 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-011994",
+    "holderPhone": "+91 98119 10000",
+    "vehiclePlate": "MH 47 PM 1190",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-21",
+    "endDate": "2027-06-20"
+  },
+  "claims": []
+}

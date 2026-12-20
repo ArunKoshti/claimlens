@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260904-001",
+  "accidentAt": "2026-09-04T00:23:00+05:30",
+  "reportedAt": "2026-09-04T17:23:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Eshana Desai",
+      "phone": "+91 98117 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20140117000",
+      "drivingLicenceValidUntil": "2035-11-18"
+    },
+    {
+      "fullName": "Indra Ahuja",
+      "phone": "+91 98117 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20150117002",
+      "drivingLicenceValidUntil": "2036-06-28"
+    },
+    {
+      "fullName": "Akshita Agarwal",
+      "phone": "+91 98117 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 VF 1170",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98117 10000"
+    },
+    {
+      "plateNo": "MH 03 DG 1172",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2020,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98117 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98117 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 VF 1170",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98117 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 DG 1172",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98117 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-011734",
+    "holderPhone": "+91 98117 10000",
+    "vehiclePlate": "MH 47 VF 1170",
+    "coverType": "Comprehensive",
+    "startDate": "2025-09-24",
+    "endDate": "2026-09-23"
+  },
+  "claims": []
+}

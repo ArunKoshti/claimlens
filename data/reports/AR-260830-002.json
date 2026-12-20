@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260830-002",
+  "accidentAt": "2026-08-30T00:24:00+05:30",
+  "reportedAt": "2026-08-30T18:24:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
+  "policeReportSummary": "FIR No. 1589/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Balaaditya Varma",
+      "phone": "+91 98023 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20210023000",
+      "drivingLicenceValidUntil": "2036-01-26"
+    },
+    {
+      "fullName": "Aashritha Abbott",
+      "phone": "+91 98040 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20180040002",
+      "drivingLicenceValidUntil": "2031-08-13"
+    },
+    {
+      "fullName": "Balaaditya Ahluwalia",
+      "phone": "+91 98040 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 KP 0400",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98023 10000"
+    },
+    {
+      "plateNo": "MH 01 BV 0402",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98040 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98023 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 KP 0400",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98040 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 BV 0402",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98040 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004091",
+    "holderPhone": "+91 98023 10000",
+    "vehiclePlate": "MH 02 KP 0400",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-10",
+    "endDate": "2027-03-09"
+  },
+  "claims": []
+}

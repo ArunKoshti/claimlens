@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261108-002",
+  "accidentAt": "2026-11-08T00:53:00+05:30",
+  "reportedAt": "2026-11-08T13:53:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "parties": [
+    {
+      "fullName": "Narinder Marar",
+      "phone": "+91 98165 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20140165000",
+      "drivingLicenceValidUntil": "2034-06-17"
+    },
+    {
+      "fullName": "Sloka Dutta",
+      "phone": "+91 98165 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20180165002",
+      "drivingLicenceValidUntil": "2029-06-08"
+    },
+    {
+      "fullName": "Devesh Bandopadhyay",
+      "phone": "+91 98165 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 KR 1650",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98165 10000"
+    },
+    {
+      "plateNo": "MH 01 HW 1652",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98165 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98165 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 KR 1650",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98165 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 HW 1652",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98165 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016578",
+    "holderPhone": "+91 98165 10000",
+    "vehiclePlate": "MH 01 KR 1650",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-25",
+    "endDate": "2027-08-24"
+  },
+  "claims": []
+}

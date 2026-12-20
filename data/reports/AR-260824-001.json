@@ -1,0 +1,69 @@
+{
+  "accidentNumber": "AR-260824-001",
+  "accidentAt": "2026-08-24T00:11:00+05:30",
+  "reportedAt": "2026-08-24T05:56:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "policeReportSummary": "Complaint recorded at Andheri East police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Shwet Khanna",
+      "phone": "+91 98188 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20100188000",
+      "drivingLicenceValidUntil": "2034-07-27"
+    },
+    {
+      "fullName": "Mani Pillai",
+      "phone": "+91 98188 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20050188002",
+      "drivingLicenceValidUntil": "2037-06-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 HS 1880",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98188 10000"
+    },
+    {
+      "plateNo": "MH 01 AV 1882",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98188 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98188 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 HS 1880",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98188 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 AV 1882",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018816",
+    "holderPhone": "+91 98188 10000",
+    "vehiclePlate": "MH 47 HS 1880",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-15",
+    "endDate": "2027-02-14"
+  },
+  "claims": []
+}

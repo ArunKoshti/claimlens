@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261006-001",
+  "accidentAt": "2026-10-06T00:14:00+05:30",
+  "reportedAt": "2026-10-06T02:24:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Hyundai Creta behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Chandrabhan Ahluwalia",
+      "phone": "+91 98110 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170110000",
+      "drivingLicenceValidUntil": "2040-12-07"
+    },
+    {
+      "fullName": "Aalok Bhat",
+      "phone": "+91 98110 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20220110002",
+      "drivingLicenceValidUntil": "2038-08-23"
+    },
+    {
+      "fullName": "Dipendra Asan",
+      "phone": "+91 98110 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 CG 1100",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98110 10000"
+    },
+    {
+      "plateNo": "MH 01 WM 1102",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98110 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98110 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 CG 1100",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98110 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 WM 1102",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98110 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-011062",
+    "holderPhone": "+91 98110 10000",
+    "vehiclePlate": "MH 03 CG 1100",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-04",
+    "endDate": "2026-12-03"
+  },
+  "claims": []
+}

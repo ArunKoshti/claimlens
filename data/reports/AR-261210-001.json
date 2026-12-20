@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-261210-001",
+  "accidentAt": "2026-12-10T00:38:00+05:30",
+  "reportedAt": "2026-12-10T11:38:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Maruti Suzuki Dzire behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "parties": [
+    {
+      "fullName": "Gajabahu Dubashi",
+      "phone": "+91 98189 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20050189000",
+      "drivingLicenceValidUntil": "2027-03-17"
+    },
+    {
+      "fullName": "Aatreya Varrier",
+      "phone": "+91 98189 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20070189002",
+      "drivingLicenceValidUntil": "2036-06-23"
+    },
+    {
+      "fullName": "Saraswati Agarwal",
+      "phone": "+91 98189 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 TV 1890",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98189 10000"
+    },
+    {
+      "plateNo": "MH 47 GY 1892",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98189 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98189 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 TV 1890",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98189 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 GY 1892",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98189 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018937",
+    "holderPhone": "+91 98189 10000",
+    "vehiclePlate": "MH 47 TV 1890",
+    "coverType": "Comprehensive",
+    "startDate": "2026-11-06",
+    "endDate": "2027-11-05"
+  },
+  "claims": []
+}

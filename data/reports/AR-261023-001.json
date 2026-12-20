@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261023-001",
+  "accidentAt": "2026-10-23T00:21:00+05:30",
+  "reportedAt": "2026-10-23T05:42:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Toyota Innova Crysta was waiting at the traffic signal near Goregaon, Mumbai when a Ashok Leyland Dost hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Amrit Sharma",
+      "phone": "+91 98050 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20130050000",
+      "drivingLicenceValidUntil": "2037-12-22"
+    },
+    {
+      "fullName": "Rageswari Malik",
+      "phone": "+91 98050 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20190050002",
+      "drivingLicenceValidUntil": "2027-07-09"
+    },
+    {
+      "fullName": "Chandraayan Johar",
+      "phone": "+91 98050 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 XH 0500",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2018,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98050 10000"
+    },
+    {
+      "plateNo": "MH 02 GV 0502",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2026,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98050 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98050 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 XH 0500",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98050 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 GV 0502",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98050 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-005075",
+    "holderPhone": "+91 98050 10000",
+    "vehiclePlate": "MH 01 XH 0500",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-30",
+    "endDate": "2026-11-29"
+  },
+  "claims": []
+}

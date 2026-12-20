@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260810-001",
+  "accidentAt": "2026-08-08T00:40:00+05:30",
+  "reportedAt": "2026-08-10T06:40:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Bajaj Pulsar 150 behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
+  "parties": [
+    {
+      "fullName": "Suryakant Rana",
+      "phone": "+91 98073 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090073000",
+      "drivingLicenceValidUntil": "2036-01-04"
+    },
+    {
+      "fullName": "Bhasvan Talwar",
+      "phone": "+91 98073 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20100073002",
+      "drivingLicenceValidUntil": "2028-10-25"
+    },
+    {
+      "fullName": "Minakshi Saini",
+      "phone": "+91 98073 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 VJ 0730",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2013,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98073 10000"
+    },
+    {
+      "plateNo": "MH 02 GW 0732",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98073 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98073 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 VJ 0730",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98073 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 GW 0732",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98073 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007397",
+    "holderPhone": "+91 98073 10000",
+    "vehiclePlate": "MH 03 VJ 0730",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-01",
+    "endDate": "2027-04-30"
+  },
+  "claims": []
+}

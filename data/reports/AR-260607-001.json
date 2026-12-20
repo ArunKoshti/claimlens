@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260607-001",
+  "accidentAt": "2026-06-07T00:50:00+05:30",
+  "reportedAt": "2026-06-07T02:56:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Hero Splendor Plus behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "parties": [
+    {
+      "fullName": "Bhishma Varrier",
+      "phone": "+91 98118 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20080118000",
+      "drivingLicenceValidUntil": "2028-07-07"
+    },
+    {
+      "fullName": "Abhisyanta Guha",
+      "phone": "+91 98118 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20210118002",
+      "drivingLicenceValidUntil": "2040-11-01"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 EJ 1180",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98118 10000"
+    },
+    {
+      "plateNo": "MH 01 EC 1182",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2015,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98118 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98118 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 EJ 1180",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98118 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 EC 1182",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-011841",
+    "holderPhone": "+91 98118 10000",
+    "vehiclePlate": "MH 47 EJ 1180",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-26",
+    "endDate": "2027-01-25"
+  },
+  "claims": []
+}

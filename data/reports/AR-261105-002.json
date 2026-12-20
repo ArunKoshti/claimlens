@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-261105-002",
+  "accidentAt": "2026-11-05T00:19:00+05:30",
+  "reportedAt": "2026-11-05T05:02:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Hyundai i20 was waiting at the traffic signal near Goregaon, Mumbai when a Toyota Innova Crysta hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Dhaanyalakshmi Deshpande",
+      "phone": "+91 98041 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090041000",
+      "drivingLicenceValidUntil": "2027-08-05"
+    },
+    {
+      "fullName": "Dron Arora",
+      "phone": "+91 98041 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20140041002",
+      "drivingLicenceValidUntil": "2036-11-03"
+    },
+    {
+      "fullName": "Dhanapati Talwar",
+      "phone": "+91 98041 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 KD 0410",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98041 10000"
+    },
+    {
+      "plateNo": "MH 01 XH 0412",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98041 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98041 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 KD 0410",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98041 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 XH 0412",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98041 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004186",
+    "holderPhone": "+91 98041 10000",
+    "vehiclePlate": "MH 47 KD 0410",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-01",
+    "endDate": "2027-01-31"
+  },
+  "claims": []
+}

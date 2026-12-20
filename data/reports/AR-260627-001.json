@@ -1,0 +1,80 @@
+{
+  "accidentNumber": "AR-260627-001",
+  "accidentAt": "2026-06-25T00:50:00+05:30",
+  "reportedAt": "2026-06-27T05:50:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Hyundai Creta behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "policeReportSummary": "FIR No. 1652/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Mahendra Menon",
+      "phone": "+91 98089 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090089000",
+      "drivingLicenceValidUntil": "2027-04-04"
+    },
+    {
+      "fullName": "Anang Johar",
+      "phone": "+91 98089 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20080089001",
+      "drivingLicenceValidUntil": "2033-05-04"
+    },
+    {
+      "fullName": "Rajinder Varrier",
+      "phone": "+91 98089 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20140089002",
+      "drivingLicenceValidUntil": "2038-04-15"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 ZM 0890",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98089 10000"
+    },
+    {
+      "plateNo": "MH 02 EM 0892",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98089 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98089 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 ZM 0890",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98089 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 01 ZM 0890"
+    },
+    {
+      "partyPhone": "+91 98089 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 EM 0892",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-008915",
+    "holderPhone": "+91 98089 10000",
+    "vehiclePlate": "MH 01 ZM 0890",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-13",
+    "endDate": "2026-12-12"
+  },
+  "claims": []
+}

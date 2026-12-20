@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260907-002",
+  "accidentAt": "2026-09-05T00:09:00+05:30",
+  "reportedAt": "2026-09-07T14:09:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Ashok Leyland Dost behind failed to stop in time and rear-ended the insured Toyota Innova Crysta.",
+  "policeReportSummary": "FIR No. 1603/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Anamika Sinha",
+      "phone": "+91 98179 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20070179000",
+      "drivingLicenceValidUntil": "2038-03-10"
+    },
+    {
+      "fullName": "Kama Chattopadhyay",
+      "phone": "+91 98179 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20130179002",
+      "drivingLicenceValidUntil": "2027-05-16"
+    },
+    {
+      "fullName": "Chinmayanand Dutta",
+      "phone": "+91 98179 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 WL 1790",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98179 10000"
+    },
+    {
+      "plateNo": "MH 02 WS 1792",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2024,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98179 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98179 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 WL 1790",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98179 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 WS 1792",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98179 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017939",
+    "holderPhone": "+91 98179 10000",
+    "vehiclePlate": "MH 03 WL 1790",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-05",
+    "endDate": "2026-10-04"
+  },
+  "claims": []
+}

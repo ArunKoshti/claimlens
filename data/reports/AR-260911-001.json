@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260911-001",
+  "accidentAt": "2026-09-11T00:18:00+05:30",
+  "reportedAt": "2026-09-11T03:43:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Hyundai i20 was waiting at the traffic signal near Bandra West, Mumbai when a Hero Splendor Plus hit it from behind.",
+  "policeReportSummary": "FIR No. 409/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Leela Gandhi",
+      "phone": "+91 98128 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20060128000",
+      "drivingLicenceValidUntil": "2031-07-14"
+    },
+    {
+      "fullName": "Bhasvan Mishra",
+      "phone": "+91 98128 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210128002",
+      "drivingLicenceValidUntil": "2030-07-19"
+    },
+    {
+      "fullName": "Balagopal Talwar",
+      "phone": "+91 98128 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 BS 1280",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98128 10000"
+    },
+    {
+      "plateNo": "MH 02 CM 1282",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98128 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98128 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 BS 1280",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at City Care Hospital.",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98128 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 CM 1282",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98128 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012851",
+    "holderPhone": "+91 98128 10000",
+    "vehiclePlate": "MH 01 BS 1280",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-20",
+    "endDate": "2027-05-19"
+  },
+  "claims": []
+}

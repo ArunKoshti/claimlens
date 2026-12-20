@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260630-002",
+  "accidentAt": "2026-06-30T00:05:00+05:30",
+  "reportedAt": "2026-06-30T03:40:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Hyundai i20.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Chaturbhuj Bhattathiri",
+      "phone": "+91 98007 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210007000",
+      "drivingLicenceValidUntil": "2032-11-26"
+    },
+    {
+      "fullName": "Datta Namboothiri",
+      "phone": "+91 98007 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20220007002",
+      "drivingLicenceValidUntil": "2036-03-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 FR 0070",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98007 10000"
+    },
+    {
+      "plateNo": "MH 02 KE 0072",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98007 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98007 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 FR 0070",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98007 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 KE 0072",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-000763",
+    "holderPhone": "+91 98007 10000",
+    "vehiclePlate": "MH 47 FR 0070",
+    "coverType": "Comprehensive",
+    "startDate": "2025-09-02",
+    "endDate": "2026-09-01"
+  },
+  "claims": []
+}

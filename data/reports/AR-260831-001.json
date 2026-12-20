@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260831-001",
+  "accidentAt": "2026-08-29T00:20:00+05:30",
+  "reportedAt": "2026-08-31T01:20:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Suzuki Access 125 was waiting at the traffic signal near Bandra West, Mumbai when a Mahindra Bolero Pickup hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Bhudeva Trivedi",
+      "phone": "+91 98137 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090137000",
+      "drivingLicenceValidUntil": "2040-11-04"
+    },
+    {
+      "fullName": "Girija Mehra",
+      "phone": "+91 98137 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20210137002",
+      "drivingLicenceValidUntil": "2040-07-14"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 PX 1370",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98137 10000"
+    },
+    {
+      "plateNo": "MH 03 AW 1372",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2014,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98137 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98137 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 PX 1370",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98137 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 AW 1372",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013717",
+    "holderPhone": "+91 98137 10000",
+    "vehiclePlate": "MH 02 PX 1370",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-13",
+    "endDate": "2027-04-12"
+  },
+  "claims": []
+}

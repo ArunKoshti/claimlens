@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260614-001",
+  "accidentAt": "2026-06-12T00:58:00+05:30",
+  "reportedAt": "2026-06-14T23:58:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "parties": [
+    {
+      "fullName": "Gati Iyer",
+      "phone": "+91 98067 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070067000",
+      "drivingLicenceValidUntil": "2035-11-12"
+    },
+    {
+      "fullName": "Kama Dubashi",
+      "phone": "+91 98067 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20060067002",
+      "drivingLicenceValidUntil": "2034-05-21"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 LP 0670",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98067 10000"
+    },
+    {
+      "plateNo": "MH 01 AX 0672",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2019,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98067 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98067 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 LP 0670",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98067 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 AX 0672",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-006749",
+    "holderPhone": "+91 98067 10000",
+    "vehiclePlate": "MH 03 LP 0670",
+    "coverType": "ThirdParty",
+    "startDate": "2025-12-23",
+    "endDate": "2026-12-22"
+  },
+  "claims": []
+}

@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261001-002",
+  "accidentAt": "2026-09-30T00:05:00+05:30",
+  "reportedAt": "2026-10-01T23:05:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
+  "policeReportSummary": "FIR No. 181/2026 registered at Powai police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Aanjaneya Mukhopadhyay",
+      "phone": "+91 98161 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20180161000",
+      "drivingLicenceValidUntil": "2033-08-03"
+    },
+    {
+      "fullName": "Aruna Deshpande",
+      "phone": "+91 98161 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20190161002",
+      "drivingLicenceValidUntil": "2030-02-03"
+    },
+    {
+      "fullName": "Jai Dubashi",
+      "phone": "+91 98161 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 WB 1610",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98161 10000"
+    },
+    {
+      "plateNo": "MH 01 BU 1612",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98161 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98161 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 WB 1610",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98161 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 BU 1612",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98161 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016161",
+    "holderPhone": "+91 98161 10000",
+    "vehiclePlate": "MH 01 WB 1610",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-08",
+    "endDate": "2027-02-07"
+  },
+  "claims": []
+}

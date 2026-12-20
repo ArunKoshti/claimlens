@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261127-002",
+  "accidentAt": "2026-11-25T00:00:00+05:30",
+  "reportedAt": "2026-11-27T03:00:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Powai, Mumbai when a Honda City hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Ghanaanand Gupta",
+      "phone": "+91 98105 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090105000",
+      "drivingLicenceValidUntil": "2031-06-04"
+    },
+    {
+      "fullName": "Aaratrika Bharadwaj",
+      "phone": "+91 98105 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20160105002",
+      "drivingLicenceValidUntil": "2036-06-19"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 ER 1050",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98105 10000"
+    },
+    {
+      "plateNo": "MH 02 LP 1052",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98105 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98105 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 ER 1050",
+      "injuryNotes": "Fracture of the left leg; admitted to Sanjeevani Multispeciality for surgery.",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98105 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 LP 1052",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-010579",
+    "holderPhone": "+91 98105 10000",
+    "vehiclePlate": "MH 03 ER 1050",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-12",
+    "endDate": "2027-08-11"
+  },
+  "claims": []
+}

@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260708-001",
+  "accidentAt": "2026-07-04T00:26:00+05:30",
+  "reportedAt": "2026-07-08T00:26:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Mahindra XUV700 was waiting at the traffic signal near Bandra West, Mumbai when a Ashok Leyland Dost hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Bandra West police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Indira Chopra",
+      "phone": "+91 98193 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20180193000",
+      "drivingLicenceValidUntil": "2028-01-03"
+    },
+    {
+      "fullName": "Param Ahuja",
+      "phone": "+91 98193 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20160193002",
+      "drivingLicenceValidUntil": "2036-01-26"
+    },
+    {
+      "fullName": "Vaishvi Bhattacharya",
+      "phone": "+91 98193 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 FH 1930",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98193 10000"
+    },
+    {
+      "plateNo": "MH 01 LF 1932",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2016,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98193 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98193 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 FH 1930",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98193 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 LF 1932",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98193 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019372",
+    "holderPhone": "+91 98193 10000",
+    "vehiclePlate": "MH 47 FH 1930",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-08",
+    "endDate": "2027-05-07"
+  },
+  "claims": []
+}

@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-261022-002",
+  "accidentAt": "2026-10-20T00:59:00+05:30",
+  "reportedAt": "2026-10-22T15:59:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "parties": [
+    {
+      "fullName": "Dipali Bandopadhyay",
+      "phone": "+91 98163 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070163000",
+      "drivingLicenceValidUntil": "2034-01-10"
+    },
+    {
+      "fullName": "Sharda Pothuvaal",
+      "phone": "+91 98163 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20140163002",
+      "drivingLicenceValidUntil": "2038-12-05"
+    },
+    {
+      "fullName": "Sujata Saini",
+      "phone": "+91 98163 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 RH 1630",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98163 10000"
+    },
+    {
+      "plateNo": "MH 03 DK 1632",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98163 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98163 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 RH 1630",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98163 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 DK 1632",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98163 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016378",
+    "holderPhone": "+91 98163 10000",
+    "vehiclePlate": "MH 01 RH 1630",
+    "coverType": "ThirdParty",
+    "startDate": "2026-02-17",
+    "endDate": "2027-02-16"
+  },
+  "claims": []
+}

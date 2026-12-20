@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260801-001",
+  "accidentAt": "2026-08-01T00:14:00+05:30",
+  "reportedAt": "2026-08-01T03:17:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Tata Ace behind failed to stop in time and rear-ended the insured Honda City.",
+  "parties": [
+    {
+      "fullName": "Balaaditya Shah",
+      "phone": "+91 98183 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20200183000",
+      "drivingLicenceValidUntil": "2040-01-24"
+    },
+    {
+      "fullName": "Trilochana Dubashi",
+      "phone": "+91 98200 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20190200002",
+      "drivingLicenceValidUntil": "2030-04-10"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 HP 2000",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98183 10000"
+    },
+    {
+      "plateNo": "MH 03 EA 2002",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2018,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98200 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98183 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 HP 2000",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98200 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 EA 2002",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-020026",
+    "holderPhone": "+91 98183 10000",
+    "vehiclePlate": "MH 02 HP 2000",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-10",
+    "endDate": "2027-07-09"
+  },
+  "claims": []
+}

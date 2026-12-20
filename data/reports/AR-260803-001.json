@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260803-001",
+  "accidentAt": "2026-08-03T00:31:00+05:30",
+  "reportedAt": "2026-08-03T01:12:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Kia Seltos was waiting at the traffic signal near Powai, Mumbai when a Hyundai Creta hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Girika Gupta",
+      "phone": "+91 98124 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20100124000",
+      "drivingLicenceValidUntil": "2030-10-28"
+    },
+    {
+      "fullName": "Damayanti Abbott",
+      "phone": "+91 98124 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070124002",
+      "drivingLicenceValidUntil": "2034-04-05"
+    },
+    {
+      "fullName": "Anjaneya Verma",
+      "phone": "+91 98124 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 ND 1240",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98124 10000"
+    },
+    {
+      "plateNo": "MH 01 LC 1242",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98124 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98124 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 ND 1240",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98124 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 LC 1242",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98124 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012495",
+    "holderPhone": "+91 98124 10000",
+    "vehiclePlate": "MH 01 ND 1240",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-06",
+    "endDate": "2027-07-05"
+  },
+  "claims": []
+}

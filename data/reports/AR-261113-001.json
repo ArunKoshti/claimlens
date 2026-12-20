@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261113-001",
+  "accidentAt": "2026-11-13T00:02:00+05:30",
+  "reportedAt": "2026-11-13T04:56:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Mahindra Scorpio-N.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Abani Abbott",
+      "phone": "+91 98114 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20130114000",
+      "drivingLicenceValidUntil": "2027-10-21"
+    },
+    {
+      "fullName": "Siddarth Dhawan",
+      "phone": "+91 98114 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20130114002",
+      "drivingLicenceValidUntil": "2039-04-26"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 SW 1140",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98114 10000"
+    },
+    {
+      "plateNo": "MH 03 AV 1142",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98114 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98114 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 SW 1140",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98114 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 AV 1142",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-011484",
+    "holderPhone": "+91 98114 10000",
+    "vehiclePlate": "MH 47 SW 1140",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-12",
+    "endDate": "2027-08-11"
+  },
+  "claims": []
+}

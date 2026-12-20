@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260912-004",
+  "accidentAt": "2026-09-11T00:12:00+05:30",
+  "reportedAt": "2026-09-12T06:12:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Insured Tata Punch was waiting at the traffic signal near Chembur, Mumbai when a Mahindra Bolero Pickup hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Deeptimoy Bhattacharya",
+      "phone": "+91 98159 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20110159000",
+      "drivingLicenceValidUntil": "2033-03-24"
+    },
+    {
+      "fullName": "Kanak Nambeesan",
+      "phone": "+91 98159 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20060159002",
+      "drivingLicenceValidUntil": "2037-05-02"
+    },
+    {
+      "fullName": "Purnima Pandey",
+      "phone": "+91 98159 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 BV 1590",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98159 10000"
+    },
+    {
+      "plateNo": "MH 02 ZC 1592",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2014,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98159 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98159 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 BV 1590",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98159 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 ZC 1592",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98159 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-015943",
+    "holderPhone": "+91 98159 10000",
+    "vehiclePlate": "MH 01 BV 1590",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-31",
+    "endDate": "2027-01-30"
+  },
+  "claims": []
+}

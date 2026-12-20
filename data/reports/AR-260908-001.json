@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260908-001",
+  "accidentAt": "2026-09-08T00:38:00+05:30",
+  "reportedAt": "2026-09-08T01:16:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Ashok Leyland Dost was waiting at the traffic signal near Powai, Mumbai when a Honda City hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Siddarth Rana",
+      "phone": "+91 98035 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20070035000",
+      "drivingLicenceValidUntil": "2040-06-12"
+    },
+    {
+      "fullName": "Vedanga Johar",
+      "phone": "+91 98035 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20100035002",
+      "drivingLicenceValidUntil": "2028-06-27"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 BH 0350",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2023,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98035 10000"
+    },
+    {
+      "plateNo": "MH 01 RJ 0352",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98035 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98035 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 BH 0350",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98035 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 RJ 0352",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003533",
+    "holderPhone": "+91 98035 10000",
+    "vehiclePlate": "MH 03 BH 0350",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-03",
+    "endDate": "2027-02-02"
+  },
+  "claims": []
+}

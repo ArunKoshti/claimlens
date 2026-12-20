@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260930-001",
+  "accidentAt": "2026-09-30T00:12:00+05:30",
+  "reportedAt": "2026-09-30T04:59:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured TVS Jupiter was waiting at the traffic signal near Goregaon, Mumbai when a Tata Nexon hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Trilokesh Prajapat",
+      "phone": "+91 98130 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20130130000",
+      "drivingLicenceValidUntil": "2032-12-21"
+    },
+    {
+      "fullName": "Mohinder Nair",
+      "phone": "+91 98130 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20110130002",
+      "drivingLicenceValidUntil": "2028-09-09"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 WZ 1300",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98130 10000"
+    },
+    {
+      "plateNo": "MH 01 TB 1302",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2018,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98130 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98130 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 WZ 1300",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98130 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 TB 1302",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013092",
+    "holderPhone": "+91 98130 10000",
+    "vehiclePlate": "MH 02 WZ 1300",
+    "coverType": "ThirdParty",
+    "startDate": "2026-01-25",
+    "endDate": "2027-01-24"
+  },
+  "claims": []
+}

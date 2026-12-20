@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260920-001",
+  "accidentAt": "2026-09-20T00:31:00+05:30",
+  "reportedAt": "2026-09-20T03:15:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Maruti Suzuki Swift.",
+  "policeReportSummary": "FIR No. 801/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Mandaakin Devar",
+      "phone": "+91 98166 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20190166000",
+      "drivingLicenceValidUntil": "2029-02-05"
+    },
+    {
+      "fullName": "Chetanaanand Bharadwaj",
+      "phone": "+91 98166 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20150166002",
+      "drivingLicenceValidUntil": "2029-03-22"
+    },
+    {
+      "fullName": "Arya Nayar",
+      "phone": "+91 98011 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 FV 1660",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98166 10000"
+    },
+    {
+      "plateNo": "MH 02 XA 1662",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2010,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98166 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98166 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 FV 1660",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Shanti Memorial Hospital.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98166 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 XA 1662",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016613",
+    "holderPhone": "+91 98166 10000",
+    "vehiclePlate": "MH 47 FV 1660",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-06",
+    "endDate": "2027-02-05"
+  },
+  "claims": []
+}

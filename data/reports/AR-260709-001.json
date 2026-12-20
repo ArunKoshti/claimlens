@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260709-001",
+  "accidentAt": "2026-07-09T00:35:00+05:30",
+  "reportedAt": "2026-07-09T02:31:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured Tata Ace.",
+  "policeReportSummary": "Complaint recorded at Bandra West police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Aagam Mukhopadhyay",
+      "phone": "+91 98142 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170142000",
+      "drivingLicenceValidUntil": "2035-05-07"
+    },
+    {
+      "fullName": "Ramaa Varman",
+      "phone": "+91 98142 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20190142002",
+      "drivingLicenceValidUntil": "2030-07-18"
+    },
+    {
+      "fullName": "Kashyapi Verma",
+      "phone": "+91 98142 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 MN 1420",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2012,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98142 10000"
+    },
+    {
+      "plateNo": "MH 02 FA 1422",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98142 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98142 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 MN 1420",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98142 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 FA 1422",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98142 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014274",
+    "holderPhone": "+91 98142 10000",
+    "vehiclePlate": "MH 03 MN 1420",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-03",
+    "endDate": "2027-03-02"
+  },
+  "claims": []
+}

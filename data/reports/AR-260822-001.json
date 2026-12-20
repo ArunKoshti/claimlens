@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260822-001",
+  "accidentAt": "2026-08-22T00:25:00+05:30",
+  "reportedAt": "2026-08-22T02:28:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Hero Splendor Plus behind failed to stop in time and rear-ended the insured Maruti Suzuki Baleno.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Arun Shah",
+      "phone": "+91 98126 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20170126000",
+      "drivingLicenceValidUntil": "2030-02-07"
+    },
+    {
+      "fullName": "Vaishvi Malik",
+      "phone": "+91 98126 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20200126002",
+      "drivingLicenceValidUntil": "2027-02-07"
+    },
+    {
+      "fullName": "Siddarth Kocchar",
+      "phone": "+91 98126 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 HK 1260",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98126 10000"
+    },
+    {
+      "plateNo": "MH 47 NU 1262",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98126 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98126 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 HK 1260",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98126 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 NU 1262",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98126 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012623",
+    "holderPhone": "+91 98126 10000",
+    "vehiclePlate": "MH 01 HK 1260",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-14",
+    "endDate": "2027-07-13"
+  },
+  "claims": []
+}

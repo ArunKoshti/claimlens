@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260716-001",
+  "accidentAt": "2026-07-14T00:44:00+05:30",
+  "reportedAt": "2026-07-16T21:44:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Toyota Innova Crysta behind failed to stop in time and rear-ended the insured Hyundai i20.",
+  "parties": [
+    {
+      "fullName": "Chaanakya Ahluwalia",
+      "phone": "+91 98091 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20160091000",
+      "drivingLicenceValidUntil": "2027-08-11"
+    },
+    {
+      "fullName": "Dhanu Sinha",
+      "phone": "+91 98091 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20220091002",
+      "drivingLicenceValidUntil": "2038-01-10"
+    },
+    {
+      "fullName": "Avani Saini",
+      "phone": "+91 98091 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 UU 0910",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98091 10000"
+    },
+    {
+      "plateNo": "MH 03 BU 0912",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98091 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98091 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 UU 0910",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98091 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 BU 0912",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98091 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-009175",
+    "holderPhone": "+91 98091 10000",
+    "vehiclePlate": "MH 01 UU 0910",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-26",
+    "endDate": "2026-12-25"
+  },
+  "claims": []
+}

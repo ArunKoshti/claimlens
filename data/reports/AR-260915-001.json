@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260915-001",
+  "accidentAt": "2026-09-15T00:34:00+05:30",
+  "reportedAt": "2026-09-15T03:11:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Dzire behind failed to stop in time and rear-ended the insured TVS Jupiter.",
+  "parties": [
+    {
+      "fullName": "Vijay Tagore",
+      "phone": "+91 98046 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170046000",
+      "drivingLicenceValidUntil": "2036-02-08"
+    },
+    {
+      "fullName": "Jagmeet Kaniyar",
+      "phone": "+91 98046 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20110046002",
+      "drivingLicenceValidUntil": "2040-12-06"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 HV 0460",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98046 10000"
+    },
+    {
+      "plateNo": "MH 47 CM 0462",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98046 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98046 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 HV 0460",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98046 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 CM 0462",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004694",
+    "holderPhone": "+91 98046 10000",
+    "vehiclePlate": "MH 47 HV 0460",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-23",
+    "endDate": "2027-04-22"
+  },
+  "claims": []
+}

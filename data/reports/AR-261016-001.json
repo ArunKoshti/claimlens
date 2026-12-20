@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261016-001",
+  "accidentAt": "2026-10-16T00:26:00+05:30",
+  "reportedAt": "2026-10-16T03:47:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Tata Punch behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "parties": [
+    {
+      "fullName": "Abhaya Pilla",
+      "phone": "+91 98039 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210039000",
+      "drivingLicenceValidUntil": "2027-04-26"
+    },
+    {
+      "fullName": "Manik Pilla",
+      "phone": "+91 98039 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20060039002",
+      "drivingLicenceValidUntil": "2027-06-23"
+    },
+    {
+      "fullName": "Chanakya Shah",
+      "phone": "+91 98039 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 RW 0390",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98039 10000"
+    },
+    {
+      "plateNo": "MH 03 LG 0392",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98039 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98039 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 RW 0390",
+      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98039 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 LG 0392",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98039 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003920",
+    "holderPhone": "+91 98039 10000",
+    "vehiclePlate": "MH 47 RW 0390",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-31",
+    "endDate": "2027-03-30"
+  },
+  "claims": []
+}

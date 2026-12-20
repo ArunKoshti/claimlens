@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260830-003",
+  "accidentAt": "2026-08-28T00:34:00+05:30",
+  "reportedAt": "2026-08-30T23:34:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Tata Ace behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "policeReportSummary": "Complaint recorded at Andheri East police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Dhanvin Dutta",
+      "phone": "+91 98075 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20160075000",
+      "drivingLicenceValidUntil": "2037-06-11"
+    },
+    {
+      "fullName": "Goswami Kapoor",
+      "phone": "+91 98075 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050075002",
+      "drivingLicenceValidUntil": "2035-07-27"
+    },
+    {
+      "fullName": "Harinarayan Gupta",
+      "phone": "+91 98075 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 NS 0750",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98075 10000"
+    },
+    {
+      "plateNo": "MH 01 JM 0752",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2026,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98075 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98075 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 NS 0750",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98075 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 JM 0752",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98075 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007525",
+    "holderPhone": "+91 98075 10000",
+    "vehiclePlate": "MH 47 NS 0750",
+    "coverType": "ThirdParty",
+    "startDate": "2026-05-09",
+    "endDate": "2027-05-08"
+  },
+  "claims": []
+}

@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260815-001",
+  "accidentAt": "2026-08-12T00:13:00+05:30",
+  "reportedAt": "2026-08-15T00:13:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Andheri East, Mumbai when a Maruti Suzuki Swift hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Deven Bhattacharya",
+      "phone": "+91 98197 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20140197000",
+      "drivingLicenceValidUntil": "2030-11-17"
+    },
+    {
+      "fullName": "Trisha Bhattathiri",
+      "phone": "+91 98197 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20060197002",
+      "drivingLicenceValidUntil": "2037-08-28"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 VW 1970",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98197 10000"
+    },
+    {
+      "plateNo": "MH 03 RN 1972",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2012,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98197 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98197 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 VW 1970",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98197 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 RN 1972",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019792",
+    "holderPhone": "+91 98197 10000",
+    "vehiclePlate": "MH 01 VW 1970",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-04",
+    "endDate": "2027-08-03"
+  },
+  "claims": []
+}

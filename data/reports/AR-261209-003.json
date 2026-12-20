@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261209-003",
+  "accidentAt": "2026-12-08T00:51:00+05:30",
+  "reportedAt": "2026-12-09T09:51:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
+  "parties": [
+    {
+      "fullName": "Meghnad Menon",
+      "phone": "+91 98127 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20120127000",
+      "drivingLicenceValidUntil": "2038-11-25"
+    },
+    {
+      "fullName": "Vidhur Sethi",
+      "phone": "+91 98127 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090127002",
+      "drivingLicenceValidUntil": "2031-06-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 SN 1270",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98127 10000"
+    },
+    {
+      "plateNo": "MH 01 PP 1272",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98127 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98127 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 SN 1270",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98127 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 PP 1272",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012734",
+    "holderPhone": "+91 98127 10000",
+    "vehiclePlate": "MH 01 SN 1270",
+    "coverType": "Comprehensive",
+    "startDate": "2026-10-28",
+    "endDate": "2027-10-27"
+  },
+  "claims": []
+}

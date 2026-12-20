@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261030-001",
+  "accidentAt": "2026-10-30T00:11:00+05:30",
+  "reportedAt": "2026-10-30T01:06:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "parties": [
+    {
+      "fullName": "Swami Rana",
+      "phone": "+91 98092 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20100092000",
+      "drivingLicenceValidUntil": "2035-05-01"
+    },
+    {
+      "fullName": "Shakti Bhattathiri",
+      "phone": "+91 98092 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20100092002",
+      "drivingLicenceValidUntil": "2028-05-11"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 DX 0920",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98092 10000"
+    },
+    {
+      "plateNo": "MH 47 CP 0922",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2019,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98092 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98092 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 DX 0920",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98092 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 CP 0922",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-009250",
+    "holderPhone": "+91 98092 10000",
+    "vehiclePlate": "MH 01 DX 0920",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-09",
+    "endDate": "2027-03-08"
+  },
+  "claims": []
+}

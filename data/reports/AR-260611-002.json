@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260611-002",
+  "accidentAt": "2026-06-11T00:12:00+05:30",
+  "reportedAt": "2026-06-11T02:25:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Andheri East, Mumbai when a Eicher Pro 2049 hit it from behind.",
+  "policeReportSummary": "FIR No. 2793/2026 registered at Andheri East police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Narinder Nehru",
+      "phone": "+91 98005 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20140005000",
+      "drivingLicenceValidUntil": "2031-06-19"
+    },
+    {
+      "fullName": "Anand Swarup Bhat",
+      "phone": "+91 98005 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20080005002",
+      "drivingLicenceValidUntil": "2029-06-06"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 LJ 0050",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2018,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98005 10000"
+    },
+    {
+      "plateNo": "MH 03 HM 0052",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2014,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98005 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98005 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 LJ 0050",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98005 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 HM 0052",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-000585",
+    "holderPhone": "+91 98005 10000",
+    "vehiclePlate": "MH 47 LJ 0050",
+    "coverType": "ThirdParty",
+    "startDate": "2025-09-02",
+    "endDate": "2026-09-01"
+  },
+  "claims": []
+}

@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260807-001",
+  "accidentAt": "2026-08-07T00:53:00+05:30",
+  "reportedAt": "2026-08-07T01:41:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Hero Splendor Plus behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
+  "parties": [
+    {
+      "fullName": "Bhagwati Bharadwaj",
+      "phone": "+91 98011 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20160011000",
+      "drivingLicenceValidUntil": "2033-08-12"
+    },
+    {
+      "fullName": "Chandraprabha Rana",
+      "phone": "+91 98011 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20120011002",
+      "drivingLicenceValidUntil": "2037-11-10"
+    },
+    {
+      "fullName": "Arya Nayar",
+      "phone": "+91 98011 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 UD 0110",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98011 10000"
+    },
+    {
+      "plateNo": "MH 03 PM 0112",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98011 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98011 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 UD 0110",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98011 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 PM 0112",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-001136",
+    "holderPhone": "+91 98011 10000",
+    "vehiclePlate": "MH 01 UD 0110",
+    "coverType": "ThirdParty",
+    "startDate": "2026-04-17",
+    "endDate": "2027-04-16"
+  },
+  "claims": []
+}

@@ -1,0 +1,69 @@
+{
+  "accidentNumber": "AR-260605-002",
+  "accidentAt": "2026-06-05T00:09:00+05:30",
+  "reportedAt": "2026-06-05T04:59:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the TVS Jupiter behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Minakshi Joshi",
+      "phone": "+91 98025 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090025000",
+      "drivingLicenceValidUntil": "2037-06-05"
+    },
+    {
+      "fullName": "Chakor Menon",
+      "phone": "+91 98025 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20130025002",
+      "drivingLicenceValidUntil": "2036-07-06"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 EA 0250",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98025 10000"
+    },
+    {
+      "plateNo": "MH 01 YX 0252",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2026,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98025 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98025 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 EA 0250",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98025 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 YX 0252",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002556",
+    "holderPhone": "+91 98025 10000",
+    "vehiclePlate": "MH 02 EA 0250",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-09",
+    "endDate": "2027-05-08"
+  },
+  "claims": []
+}

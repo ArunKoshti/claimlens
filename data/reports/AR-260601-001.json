@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260601-001",
+  "accidentAt": "2026-06-01T00:47:00+05:30",
+  "reportedAt": "2026-06-01T05:30:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Tata Punch was waiting at the traffic signal near Powai, Mumbai when a Hyundai i20 hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Rudra Namboothiri",
+      "phone": "+91 98138 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20220138000",
+      "drivingLicenceValidUntil": "2034-07-21"
+    },
+    {
+      "fullName": "Javas Singh",
+      "phone": "+91 98138 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20100138002",
+      "drivingLicenceValidUntil": "2029-11-15"
+    },
+    {
+      "fullName": "Dhaanyalakshmi Singh",
+      "phone": "+91 98138 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 YA 1380",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2012,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98138 10000"
+    },
+    {
+      "plateNo": "MH 01 BS 1382",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98138 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98138 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 YA 1380",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98138 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 BS 1382",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98138 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013839",
+    "holderPhone": "+91 98138 10000",
+    "vehiclePlate": "MH 02 YA 1380",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-15",
+    "endDate": "2027-02-14"
+  },
+  "claims": []
+}

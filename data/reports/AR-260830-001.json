@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260830-001",
+  "accidentAt": "2026-08-30T00:14:00+05:30",
+  "reportedAt": "2026-08-30T03:22:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Chembur, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Umang Prajapat",
+      "phone": "+91 98168 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20150168000",
+      "drivingLicenceValidUntil": "2028-07-14"
+    },
+    {
+      "fullName": "Gautama Iyer",
+      "phone": "+91 98168 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20220168002",
+      "drivingLicenceValidUntil": "2030-06-11"
+    },
+    {
+      "fullName": "Aaditya Joshi",
+      "phone": "+91 98168 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 PA 1680",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98168 10000"
+    },
+    {
+      "plateNo": "MH 03 JJ 1682",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2012,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98168 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98168 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 PA 1680",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98168 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 JJ 1682",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98168 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016819",
+    "holderPhone": "+91 98168 10000",
+    "vehiclePlate": "MH 02 PA 1680",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-26",
+    "endDate": "2027-01-25"
+  },
+  "claims": []
+}

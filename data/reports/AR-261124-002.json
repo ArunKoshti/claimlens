@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261124-002",
+  "accidentAt": "2026-11-24T00:07:00+05:30",
+  "reportedAt": "2026-11-24T05:18:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Kia Seltos was waiting at the traffic signal near Goregaon, Mumbai when a Hyundai Creta hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Shresthi Kocchar",
+      "phone": "+91 98074 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20220074000",
+      "drivingLicenceValidUntil": "2030-10-22"
+    },
+    {
+      "fullName": "Dhana Chattopadhyay",
+      "phone": "+91 98074 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170074002",
+      "drivingLicenceValidUntil": "2031-03-26"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 DM 0740",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98074 10000"
+    },
+    {
+      "plateNo": "MH 03 HS 0742",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98074 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98074 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 DM 0740",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98074 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 HS 0742",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007464",
+    "holderPhone": "+91 98074 10000",
+    "vehiclePlate": "MH 47 DM 0740",
+    "coverType": "Comprehensive",
+    "startDate": "2026-09-24",
+    "endDate": "2027-09-23"
+  },
+  "claims": []
+}

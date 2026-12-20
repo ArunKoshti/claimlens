@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260710-001",
+  "accidentAt": "2026-07-09T00:41:00+05:30",
+  "reportedAt": "2026-07-10T10:41:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Goregaon, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Tej Rana",
+      "phone": "+91 98111 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20120111000",
+      "drivingLicenceValidUntil": "2033-08-25"
+    },
+    {
+      "fullName": "Balamani Jha",
+      "phone": "+91 98111 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20110111002",
+      "drivingLicenceValidUntil": "2028-01-24"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 ML 1110",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98111 10000"
+    },
+    {
+      "plateNo": "MH 03 XH 1112",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2018,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98111 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98111 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 ML 1110",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98111 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 XH 1112",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-011126",
+    "holderPhone": "+91 98111 10000",
+    "vehiclePlate": "MH 47 ML 1110",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-09",
+    "endDate": "2026-11-08"
+  },
+  "claims": []
+}

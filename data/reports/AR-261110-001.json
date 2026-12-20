@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261110-001",
+  "accidentAt": "2026-11-10T00:22:00+05:30",
+  "reportedAt": "2026-11-10T02:28:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Powai, Mumbai when a Honda City hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Gautam Kaul",
+      "phone": "+91 98021 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20140021000",
+      "drivingLicenceValidUntil": "2036-08-19"
+    },
+    {
+      "fullName": "Sheela Mahajan",
+      "phone": "+91 98021 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20070021002",
+      "drivingLicenceValidUntil": "2032-11-17"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 RL 0210",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98021 10000"
+    },
+    {
+      "plateNo": "MH 01 AU 0212",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98021 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98021 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 RL 0210",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98021 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 AU 0212",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002193",
+    "holderPhone": "+91 98021 10000",
+    "vehiclePlate": "MH 02 RL 0210",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-21",
+    "endDate": "2027-08-20"
+  },
+  "claims": []
+}

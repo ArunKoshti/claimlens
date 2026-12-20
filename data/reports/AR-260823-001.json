@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260823-001",
+  "accidentAt": "2026-08-22T00:31:00+05:30",
+  "reportedAt": "2026-08-23T11:31:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Bajaj Pulsar 150 behind failed to stop in time and rear-ended the insured Kia Seltos.",
+  "parties": [
+    {
+      "fullName": "Aasha Achari",
+      "phone": "+91 98095 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20120095000",
+      "drivingLicenceValidUntil": "2029-06-25"
+    },
+    {
+      "fullName": "Brahmdev Achari",
+      "phone": "+91 98095 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20110095001",
+      "drivingLicenceValidUntil": "2029-01-27"
+    },
+    {
+      "fullName": "Bishnu Desai",
+      "phone": "+91 98095 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20160095002",
+      "drivingLicenceValidUntil": "2039-09-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 GH 0950",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98095 10000"
+    },
+    {
+      "plateNo": "MH 47 RE 0952",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98095 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98095 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 GH 0950",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98095 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 GH 0950"
+    },
+    {
+      "partyPhone": "+91 98095 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 RE 0952",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-009547",
+    "holderPhone": "+91 98095 10000",
+    "vehiclePlate": "MH 02 GH 0950",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-26",
+    "endDate": "2027-05-25"
+  },
+  "claims": []
+}

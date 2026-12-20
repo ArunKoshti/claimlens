@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260808-001",
+  "accidentAt": "2026-08-08T00:46:00+05:30",
+  "reportedAt": "2026-08-08T06:10:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "parties": [
+    {
+      "fullName": "Bankim Varrier",
+      "phone": "+91 98042 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20220042000",
+      "drivingLicenceValidUntil": "2035-05-22"
+    },
+    {
+      "fullName": "Apsara Saini",
+      "phone": "+91 98042 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20190042001",
+      "drivingLicenceValidUntil": "2031-05-08"
+    },
+    {
+      "fullName": "Arnesh Tagore",
+      "phone": "+91 98042 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20140042002",
+      "drivingLicenceValidUntil": "2038-08-13"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 UG 0420",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98042 10000"
+    },
+    {
+      "plateNo": "MH 01 GE 0422",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98042 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98042 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 UG 0420",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98042 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 47 UG 0420"
+    },
+    {
+      "partyPhone": "+91 98042 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 GE 0422",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004291",
+    "holderPhone": "+91 98042 10000",
+    "vehiclePlate": "MH 47 UG 0420",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-01",
+    "endDate": "2027-03-31"
+  },
+  "claims": []
+}

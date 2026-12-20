@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260710-002",
+  "accidentAt": "2026-07-10T00:28:00+05:30",
+  "reportedAt": "2026-07-10T12:28:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Insured Mahindra Bolero Pickup was waiting at the traffic signal near Chembur, Mumbai when a Mahindra Bolero Pickup hit it from behind.",
+  "policeReportSummary": "FIR No. 1849/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Karan Kapoor",
+      "phone": "+91 98173 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20050173000",
+      "drivingLicenceValidUntil": "2037-01-17"
+    },
+    {
+      "fullName": "Arun Kocchar",
+      "phone": "+91 98173 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20090173002",
+      "drivingLicenceValidUntil": "2033-12-12"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 MS 1730",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2021,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98173 10000"
+    },
+    {
+      "plateNo": "MH 01 PS 1732",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2023,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98173 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98173 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 MS 1730",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98173 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 PS 1732",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-017380",
+    "holderPhone": "+91 98173 10000",
+    "vehiclePlate": "MH 02 MS 1730",
+    "coverType": "ThirdParty",
+    "startDate": "2026-03-01",
+    "endDate": "2027-02-28"
+  },
+  "claims": []
+}

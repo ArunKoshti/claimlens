@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260816-001",
+  "accidentAt": "2026-08-15T00:19:00+05:30",
+  "reportedAt": "2026-08-16T04:19:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Toyota Innova Crysta behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "parties": [
+    {
+      "fullName": "Arya Somayaji",
+      "phone": "+91 98103 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210103000",
+      "drivingLicenceValidUntil": "2031-01-25"
+    },
+    {
+      "fullName": "Vidhya Mukhopadhyay",
+      "phone": "+91 98120 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090120002",
+      "drivingLicenceValidUntil": "2031-06-25"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 WP 1200",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98103 10000"
+    },
+    {
+      "plateNo": "MH 47 RX 1202",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98120 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98103 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 WP 1200",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98120 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 RX 1202",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-012069",
+    "holderPhone": "+91 98103 10000",
+    "vehiclePlate": "MH 02 WP 1200",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-05",
+    "endDate": "2026-11-04"
+  },
+  "claims": []
+}

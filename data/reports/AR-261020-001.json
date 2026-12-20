@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261020-001",
+  "accidentAt": "2026-10-20T00:53:00+05:30",
+  "reportedAt": "2026-10-20T05:13:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Honda Activa 6G was waiting at the traffic signal near Powai, Mumbai when a Tata Nexon hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Brahmabrata Trivedi",
+      "phone": "+91 98194 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20130194000",
+      "drivingLicenceValidUntil": "2036-09-20"
+    },
+    {
+      "fullName": "Balgopal Gowda",
+      "phone": "+91 98194 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20220194002",
+      "drivingLicenceValidUntil": "2040-06-26"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 RL 1940",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98194 10000"
+    },
+    {
+      "plateNo": "MH 03 MB 1942",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98194 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98194 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 RL 1940",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98194 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 MB 1942",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019435",
+    "holderPhone": "+91 98194 10000",
+    "vehiclePlate": "MH 47 RL 1940",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-17",
+    "endDate": "2027-05-16"
+  },
+  "claims": []
+}

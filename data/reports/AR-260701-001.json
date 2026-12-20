@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260701-001",
+  "accidentAt": "2026-07-01T00:52:00+05:30",
+  "reportedAt": "2026-07-01T21:52:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Honda City was waiting at the traffic signal near Goregaon, Mumbai when a Maruti Suzuki Swift hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Aanand Sharma",
+      "phone": "+91 98069 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20140069000",
+      "drivingLicenceValidUntil": "2035-04-19"
+    },
+    {
+      "fullName": "Anasooya Reddy",
+      "phone": "+91 98069 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20200069002",
+      "drivingLicenceValidUntil": "2027-03-23"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 FW 0690",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98069 10000"
+    },
+    {
+      "plateNo": "MH 47 CN 0692",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98069 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98069 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 FW 0690",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98069 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 CN 0692",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-006927",
+    "holderPhone": "+91 98069 10000",
+    "vehiclePlate": "MH 03 FW 0690",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-23",
+    "endDate": "2026-12-22"
+  },
+  "claims": []
+}

@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261212-001",
+  "accidentAt": "2026-12-12T00:14:00+05:30",
+  "reportedAt": "2026-12-12T03:05:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Mahindra Scorpio-N.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Harita Gill",
+      "phone": "+91 98014 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20170014000",
+      "drivingLicenceValidUntil": "2027-10-09"
+    },
+    {
+      "fullName": "Udit Mishra",
+      "phone": "+91 98014 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20140014002",
+      "drivingLicenceValidUntil": "2034-01-12"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 YN 0140",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98014 10000"
+    },
+    {
+      "plateNo": "MH 03 TZ 0142",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98014 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98014 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 YN 0140",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98014 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 TZ 0142",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-001478",
+    "holderPhone": "+91 98014 10000",
+    "vehiclePlate": "MH 01 YN 0140",
+    "coverType": "ThirdParty",
+    "startDate": "2026-06-04",
+    "endDate": "2027-06-03"
+  },
+  "claims": []
+}

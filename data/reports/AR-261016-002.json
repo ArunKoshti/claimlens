@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261016-002",
+  "accidentAt": "2026-10-16T00:32:00+05:30",
+  "reportedAt": "2026-10-16T04:48:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "RearEnd",
+  "description": "Insured Suzuki Access 125 was waiting at the traffic signal near Goregaon, Mumbai when a Ashok Leyland Dost hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Umang Tagore",
+      "phone": "+91 98008 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20150008000",
+      "drivingLicenceValidUntil": "2039-07-16"
+    },
+    {
+      "fullName": "Ojaswini Varma",
+      "phone": "+91 98008 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20100008002",
+      "drivingLicenceValidUntil": "2040-08-08"
+    },
+    {
+      "fullName": "Suryakantam Pilla",
+      "phone": "+91 98008 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 RU 0080",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98008 10000"
+    },
+    {
+      "plateNo": "MH 03 LA 0082",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2015,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98008 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98008 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 RU 0080",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98008 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 LA 0082",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98008 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-000865",
+    "holderPhone": "+91 98008 10000",
+    "vehiclePlate": "MH 47 RU 0080",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-15",
+    "endDate": "2027-07-14"
+  },
+  "claims": []
+}

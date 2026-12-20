@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260726-001",
+  "accidentAt": "2026-07-26T00:48:00+05:30",
+  "reportedAt": "2026-07-26T06:48:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Insured TVS Jupiter was waiting at the traffic signal near Chembur, Mumbai when a Tata Punch hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Krishnadasa Mehra",
+      "phone": "+91 98051 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20070051000",
+      "drivingLicenceValidUntil": "2030-08-12"
+    },
+    {
+      "fullName": "Rajan Shah",
+      "phone": "+91 98051 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20080051002",
+      "drivingLicenceValidUntil": "2031-12-10"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 GL 0510",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98051 10000"
+    },
+    {
+      "plateNo": "MH 03 HR 0512",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98051 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98051 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 GL 0510",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98051 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 HR 0512",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-005141",
+    "holderPhone": "+91 98051 10000",
+    "vehiclePlate": "MH 01 GL 0510",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-10",
+    "endDate": "2027-07-09"
+  },
+  "claims": []
+}

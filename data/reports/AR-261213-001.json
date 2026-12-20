@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261213-001",
+  "accidentAt": "2026-12-13T00:07:00+05:30",
+  "reportedAt": "2026-12-13T23:07:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Insured Kia Seltos was waiting at the traffic signal near Dadar, Mumbai when a Maruti Suzuki Dzire hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Chinmayanand Bhattathiri",
+      "phone": "+91 98045 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20050045000",
+      "drivingLicenceValidUntil": "2028-06-19"
+    },
+    {
+      "fullName": "Dhanvin Varman",
+      "phone": "+91 98045 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20140045002",
+      "drivingLicenceValidUntil": "2029-07-02"
+    },
+    {
+      "fullName": "Adwitiya Khatri",
+      "phone": "+91 98045 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 YS 0450",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98045 10000"
+    },
+    {
+      "plateNo": "MH 03 NG 0452",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98045 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98045 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 YS 0450",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98045 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 NG 0452",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98045 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004583",
+    "holderPhone": "+91 98045 10000",
+    "vehiclePlate": "MH 47 YS 0450",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-10",
+    "endDate": "2027-08-09"
+  },
+  "claims": []
+}

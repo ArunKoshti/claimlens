@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261128-002",
+  "accidentAt": "2026-11-27T00:47:00+05:30",
+  "reportedAt": "2026-11-28T05:47:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "RearEnd",
+  "description": "Insured Tata Punch was waiting at the traffic signal near Dadar, Mumbai when a Hyundai Creta hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Chaturbhuj Ahluwalia",
+      "phone": "+91 98167 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20200167000",
+      "drivingLicenceValidUntil": "2035-11-24"
+    },
+    {
+      "fullName": "Govinda Singh",
+      "phone": "+91 98167 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050167002",
+      "drivingLicenceValidUntil": "2038-07-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 EX 1670",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98167 10000"
+    },
+    {
+      "plateNo": "MH 01 HT 1672",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98167 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98167 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 EX 1670",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98167 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 HT 1672",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016755",
+    "holderPhone": "+91 98167 10000",
+    "vehiclePlate": "MH 02 EX 1670",
+    "coverType": "Comprehensive",
+    "startDate": "2026-09-15",
+    "endDate": "2027-09-14"
+  },
+  "claims": []
+}

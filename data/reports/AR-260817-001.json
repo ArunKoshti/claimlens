@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260817-001",
+  "accidentAt": "2026-08-17T00:22:00+05:30",
+  "reportedAt": "2026-08-17T05:02:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Insured TVS Jupiter was waiting at the traffic signal near Andheri East, Mumbai when a Honda Activa 6G hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Nagabhushanam Menon",
+      "phone": "+91 98146 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20130146000",
+      "drivingLicenceValidUntil": "2036-02-21"
+    },
+    {
+      "fullName": "Gopaal Arora",
+      "phone": "+91 98146 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090146002",
+      "drivingLicenceValidUntil": "2031-02-21"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 BB 1460",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98146 10000"
+    },
+    {
+      "plateNo": "MH 47 KH 1462",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98146 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98146 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 BB 1460",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98146 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 KH 1462",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014610",
+    "holderPhone": "+91 98146 10000",
+    "vehiclePlate": "MH 03 BB 1460",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-01",
+    "endDate": "2027-06-30"
+  },
+  "claims": []
+}

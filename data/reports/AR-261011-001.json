@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261011-001",
+  "accidentAt": "2026-10-11T00:17:00+05:30",
+  "reportedAt": "2026-10-11T05:21:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Honda City was waiting at the traffic signal near Bandra West, Mumbai when a Hero Splendor Plus hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Kanti Gill",
+      "phone": "+91 98090 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20220090000",
+      "drivingLicenceValidUntil": "2034-12-22"
+    },
+    {
+      "fullName": "Atreyee Mishra",
+      "phone": "+91 98090 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20150090002",
+      "drivingLicenceValidUntil": "2034-08-09"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 JR 0900",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98090 10000"
+    },
+    {
+      "plateNo": "MH 01 AY 0902",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98090 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98090 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 JR 0900",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98090 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 AY 0902",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-009072",
+    "holderPhone": "+91 98090 10000",
+    "vehiclePlate": "MH 01 JR 0900",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-09",
+    "endDate": "2027-03-08"
+  },
+  "claims": []
+}

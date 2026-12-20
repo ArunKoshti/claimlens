@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-260809-001",
+  "accidentAt": "2026-08-09T00:33:00+05:30",
+  "reportedAt": "2026-08-09T04:08:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Mahindra Bolero Pickup was waiting at the traffic signal near Bandra West, Mumbai when a Hero Splendor Plus hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Veda Nayar",
+      "phone": "+91 98104 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20150104000",
+      "drivingLicenceValidUntil": "2038-10-15"
+    },
+    {
+      "fullName": "Gaurang Kaul",
+      "phone": "+91 98104 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20180104002",
+      "drivingLicenceValidUntil": "2030-03-19"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 VM 1040",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2022,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98104 10000"
+    },
+    {
+      "plateNo": "MH 01 PN 1042",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98104 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98104 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 VM 1040",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98104 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 PN 1042",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-010411",
+    "holderPhone": "+91 98104 10000",
+    "vehiclePlate": "MH 03 VM 1040",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-22",
+    "endDate": "2026-08-21"
+  },
+  "claims": []
+}

@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260625-001",
+  "accidentAt": "2026-06-25T00:57:00+05:30",
+  "reportedAt": "2026-06-25T06:14:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Tata Punch behind failed to stop in time and rear-ended the insured Suzuki Access 125.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Acharyanandana Patil",
+      "phone": "+91 98058 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20220058000",
+      "drivingLicenceValidUntil": "2039-07-22"
+    },
+    {
+      "fullName": "Mangala Pothuvaal",
+      "phone": "+91 98058 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20180058002",
+      "drivingLicenceValidUntil": "2028-09-15"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 ZK 0580",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98058 10000"
+    },
+    {
+      "plateNo": "MH 01 RK 0582",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98058 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98058 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 ZK 0580",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98058 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 RK 0582",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-005856",
+    "holderPhone": "+91 98058 10000",
+    "vehiclePlate": "MH 02 ZK 0580",
+    "coverType": "ThirdParty",
+    "startDate": "2025-10-06",
+    "endDate": "2026-10-05"
+  },
+  "claims": []
+}

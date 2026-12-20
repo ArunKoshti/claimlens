@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260617-001",
+  "accidentAt": "2026-06-17T00:07:00+05:30",
+  "reportedAt": "2026-06-17T04:20:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Eicher Pro 2049 was waiting at the traffic signal near Powai, Mumbai when a Tata Nexon hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Shankar Reddy",
+      "phone": "+91 98016 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20060016000",
+      "drivingLicenceValidUntil": "2027-02-16"
+    },
+    {
+      "fullName": "Kanchan Bhattathiri",
+      "phone": "+91 98016 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20090016002",
+      "drivingLicenceValidUntil": "2028-11-13"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 TV 0160",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2013,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98016 10000"
+    },
+    {
+      "plateNo": "MH 02 VR 0162",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98016 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98016 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 TV 0160",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98016 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 VR 0162",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-001657",
+    "holderPhone": "+91 98016 10000",
+    "vehiclePlate": "MH 01 TV 0160",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-18",
+    "endDate": "2026-11-17"
+  },
+  "claims": []
+}

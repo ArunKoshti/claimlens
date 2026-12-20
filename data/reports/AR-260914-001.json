@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260914-001",
+  "accidentAt": "2026-09-14T00:41:00+05:30",
+  "reportedAt": "2026-09-14T04:13:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Honda Activa 6G was waiting at the traffic signal near Bandra West, Mumbai when a Mahindra XUV700 hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Bhuvanesh Ahuja",
+      "phone": "+91 98015 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20120015000",
+      "drivingLicenceValidUntil": "2034-06-26"
+    },
+    {
+      "fullName": "Chandraketu Somayaji",
+      "phone": "+91 98015 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210015002",
+      "drivingLicenceValidUntil": "2038-06-13"
+    },
+    {
+      "fullName": "Gajadhar Nehru",
+      "phone": "+91 98015 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 HS 0150",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98015 10000"
+    },
+    {
+      "plateNo": "MH 01 UV 0152",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98015 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98015 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 HS 0150",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98015 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 UV 0152",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98015 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-001537",
+    "holderPhone": "+91 98015 10000",
+    "vehiclePlate": "MH 01 HS 0150",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-05",
+    "endDate": "2027-05-04"
+  },
+  "claims": []
+}

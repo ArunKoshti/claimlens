@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-260630-001",
+  "accidentAt": "2026-06-30T00:59:00+05:30",
+  "reportedAt": "2026-06-30T03:39:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "parties": [
+    {
+      "fullName": "Anjali Achari",
+      "phone": "+91 98038 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20080038000",
+      "drivingLicenceValidUntil": "2033-07-08"
+    },
+    {
+      "fullName": "Lal Dhawan",
+      "phone": "+91 98038 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20120038002",
+      "drivingLicenceValidUntil": "2039-09-01"
+    },
+    {
+      "fullName": "Vasundhara Asan",
+      "phone": "+91 98038 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 FT 0380",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98038 10000"
+    },
+    {
+      "plateNo": "MH 01 UW 0382",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98038 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98038 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 FT 0380",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98038 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 UW 0382",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98038 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-003859",
+    "holderPhone": "+91 98038 10000",
+    "vehiclePlate": "MH 47 FT 0380",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-13",
+    "endDate": "2026-10-12"
+  },
+  "claims": []
+}

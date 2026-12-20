@@ -1,0 +1,67 @@
+{
+  "accidentNumber": "AR-261214-001",
+  "accidentAt": "2026-12-14T00:00:00+05:30",
+  "reportedAt": "2026-12-14T01:02:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Hero Splendor Plus behind failed to stop in time and rear-ended the insured Maruti Suzuki Baleno.",
+  "parties": [
+    {
+      "fullName": "Apsara Achari",
+      "phone": "+91 98076 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20100076000",
+      "drivingLicenceValidUntil": "2030-02-01"
+    },
+    {
+      "fullName": "Aadinath Patil",
+      "phone": "+91 98076 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20120076002",
+      "drivingLicenceValidUntil": "2039-12-28"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 YV 0760",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98076 10000"
+    },
+    {
+      "plateNo": "MH 02 KH 0762",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98076 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98076 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 YV 0760",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98076 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 KH 0762",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007642",
+    "holderPhone": "+91 98076 10000",
+    "vehiclePlate": "MH 47 YV 0760",
+    "coverType": "ThirdParty",
+    "startDate": "2026-09-25",
+    "endDate": "2027-09-24"
+  },
+  "claims": []
+}

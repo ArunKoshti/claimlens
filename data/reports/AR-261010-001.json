@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261010-001",
+  "accidentAt": "2026-10-10T00:30:00+05:30",
+  "reportedAt": "2026-10-10T01:52:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
+  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Shwet Nayar",
+      "phone": "+91 98028 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20100028000",
+      "drivingLicenceValidUntil": "2031-07-02"
+    },
+    {
+      "fullName": "Dipankar Kaul",
+      "phone": "+91 98028 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20170028002",
+      "drivingLicenceValidUntil": "2030-09-22"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 JK 0280",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2012,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98028 10000"
+    },
+    {
+      "plateNo": "MH 03 HP 0282",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2026,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98028 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98028 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 JK 0280",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98028 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 HP 0282",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-002818",
+    "holderPhone": "+91 98028 10000",
+    "vehiclePlate": "MH 03 JK 0280",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-17",
+    "endDate": "2026-11-16"
+  },
+  "claims": []
+}

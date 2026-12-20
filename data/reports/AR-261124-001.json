@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261124-001",
+  "accidentAt": "2026-11-24T00:13:00+05:30",
+  "reportedAt": "2026-11-24T00:47:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "RearEnd",
+  "description": "Insured Mahindra XUV700 was waiting at the traffic signal near Bandra West, Mumbai when a Mahindra Scorpio-N hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Bandra West police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Paramartha Nehru",
+      "phone": "+91 98043 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20160043000",
+      "drivingLicenceValidUntil": "2028-01-12"
+    },
+    {
+      "fullName": "Subodh Mukhopadhyay",
+      "phone": "+91 98043 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20090043002",
+      "drivingLicenceValidUntil": "2029-09-04"
+    },
+    {
+      "fullName": "Kanti Kaul",
+      "phone": "+91 98043 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 DK 0430",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98043 10000"
+    },
+    {
+      "plateNo": "MH 47 ZZ 0432",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98043 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98043 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 DK 0430",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98043 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 ZZ 0432",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98043 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004313",
+    "holderPhone": "+91 98043 10000",
+    "vehiclePlate": "MH 47 DK 0430",
+    "coverType": "ThirdParty",
+    "startDate": "2026-02-09",
+    "endDate": "2027-02-08"
+  },
+  "claims": []
+}

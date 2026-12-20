@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260623-001",
+  "accidentAt": "2026-06-21T00:34:00+05:30",
+  "reportedAt": "2026-06-23T14:34:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "RearEnd",
+  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Powai, Mumbai when a Toyota Innova Crysta hit it from behind.",
+  "parties": [
+    {
+      "fullName": "Bhagwati Abbott",
+      "phone": "+91 98171 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20160171000",
+      "drivingLicenceValidUntil": "2036-08-10"
+    },
+    {
+      "fullName": "Divya Kaul",
+      "phone": "+91 98171 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20080171002",
+      "drivingLicenceValidUntil": "2031-07-15"
+    },
+    {
+      "fullName": "Chandira Prajapat",
+      "phone": "+91 98171 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 TK 1710",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98171 10000"
+    },
+    {
+      "plateNo": "MH 01 KX 1712",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98171 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98171 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 TK 1710",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Arogya Nursing Home.",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98171 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 01 KX 1712",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98171 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017151",
+    "holderPhone": "+91 98171 10000",
+    "vehiclePlate": "MH 02 TK 1710",
+    "coverType": "Comprehensive",
+    "startDate": "2025-06-28",
+    "endDate": "2026-06-27"
+  },
+  "claims": []
+}
