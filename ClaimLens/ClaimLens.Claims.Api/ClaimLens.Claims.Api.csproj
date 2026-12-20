@@ -18,12 +18,17 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Scalar.AspNetCore" Version="3.6.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\ClaimLens.Domain\ClaimLens.Domain.csproj" />
     <ProjectReference Include="..\ClaimLens.SeedData\ClaimLens.SeedData.csproj" />
     <ProjectReference Include="..\ClaimLens.ServiceDefaults\ClaimLens.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
   </ItemGroup>
 
 </Project>

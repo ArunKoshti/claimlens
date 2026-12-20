@@ -1,6 +1,9 @@
+using System.Text.Json.Serialization;
 using ClaimLens.Claims.Api.Data;
+using ClaimLens.Claims.Api.Features.Accidents;
 using ClaimLens.Claims.Api.Data.Seeding;
 using Microsoft.EntityFrameworkCore;
+using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -17,9 +20,16 @@ builder.AddSqlServerDbContext<ClaimsDbContext>("claimsdb", configureDbContextOpt
 
 // Add services to the container.
 
-builder.Services.AddControllers();
+builder.Services.AddSingleton(TimeProvider.System);
+builder.Services.AddScoped<DailyNumberGenerator>();
+builder.Services.AddAccidentFeature();
+
+builder.Services.AddControllers()
+    .AddJsonOptions(o => o.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+builder.Services.AddProblemDetails();
 
 var app = builder.Build();
 
@@ -29,6 +39,8 @@ app.MapDefaultEndpoints();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+
+    app.MapScalarApiReference();
 
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<ClaimsDbContext>();
