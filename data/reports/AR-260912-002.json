@@ -1,67 +1,69 @@
 {
   "accidentNumber": "AR-260912-002",
-  "accidentAt": "2026-09-10T00:25:00+05:30",
-  "reportedAt": "2026-09-12T04:25:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Tata Ace.",
+  "accidentAt": "2026-09-12T16:21:00+05:30",
+  "reportedAt": "2026-09-12T22:09:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Mayur Vihar",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Suzuki Access 125 was parked outside a shop in Mayur Vihar, Delhi. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 239/2026 registered at Mayur Vihar police station against an unknown vehicle.",
   "parties": [
     {
-      "fullName": "Jagathi Kaul",
-      "phone": "+91 98097 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20180097000",
-      "drivingLicenceValidUntil": "2029-11-04"
+      "fullName": "Shreya Jain",
+      "phone": "+91 98199 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20140199000",
+      "drivingLicenceValidUntil": "2039-04-07"
     },
     {
-      "fullName": "Aaryan Mahajan",
-      "phone": "+91 98097 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20080097002",
-      "drivingLicenceValidUntil": "2032-06-14"
+      "fullName": "Dandak Sinha",
+      "phone": "+91 98199 10001",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20170199001",
+      "drivingLicenceValidUntil": "2038-08-21"
+    },
+    {
+      "fullName": "Hiranmaya Butt",
+      "phone": "+91 98011 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 BP 0970",
-      "make": "Tata",
-      "model": "Ace",
-      "manufacturingYear": 2026,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98097 10000"
-    },
-    {
-      "plateNo": "MH 03 HT 0972",
-      "make": "Maruti Suzuki",
-      "model": "Baleno",
-      "manufacturingYear": 2026,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98097 10002"
+      "plateNo": "DL 04 DP 1990",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98199 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98097 10000",
+      "partyPhone": "+91 98199 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 02 BP 0970",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 04 DP 1990",
+      "statement": "बाज़ार से वापस आया तो साइड दबी हुई थी, कोई बताकर नहीं गया।"
     },
     {
-      "partyPhone": "+91 98097 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 HT 0972",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98199 10000",
+      "role": "Owner",
+      "vehiclePlate": "DL 04 DP 1990"
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "A white tempo hit the vehicle while reversing and drove away quickly."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-009787",
-    "holderPhone": "+91 98097 10000",
-    "vehiclePlate": "MH 02 BP 0970",
+    "policyNumber": "CLP-2025-019929",
+    "holderPhone": "+91 98199 10000",
+    "vehiclePlate": "DL 04 DP 1990",
     "coverType": "Comprehensive",
-    "startDate": "2026-05-27",
-    "endDate": "2027-05-26"
+    "startDate": "2025-12-23",
+    "endDate": "2026-12-22"
   },
   "claims": []
 }

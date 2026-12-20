@@ -1,0 +1,89 @@
+{
+  "accidentNumber": "AR-261018-004",
+  "accidentAt": "2026-10-18T11:24:00+05:30",
+  "reportedAt": "2026-10-18T16:24:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Dwarka",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Dwarka, Delhi. The insured TVS Jupiter braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "FIR No. 2228/2026 registered at Dwarka police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Anand Swarup Pilla",
+      "phone": "+91 98001 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20180001000",
+      "drivingLicenceValidUntil": "2030-08-05"
+    },
+    {
+      "fullName": "Bilva Tagore",
+      "phone": "+91 98001 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 09 XV 0010",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98001 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98001 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 09 XV 0010",
+      "statement": "अचानक जानवर सामने आ गया, बचाने के लिए गाड़ी मोड़ी और टकरा गई।"
+    },
+    {
+      "partyPhone": "+91 98001 10004",
+      "role": "Witness",
+      "statement": "Cattle sit on this road every evening and there is no street light."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-000117",
+    "holderPhone": "+91 98001 10000",
+    "vehiclePlate": "DL 09 XV 0010",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-24",
+    "endDate": "2026-12-23"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261019-002",
+      "claimantPhone": "+91 98001 10000",
+      "claimedAmount": 8000,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-10-19T16:50:00+05:30",
+      "approvedAmount": 7600,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-19T16:50:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-24T18:32:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-05T12:12:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-08T14:06:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-261011-003",
+  "accidentAt": "2026-10-11T14:32:00+05:30",
+  "reportedAt": "2026-10-11T18:48:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Hebbal",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Hebbal, Bengaluru shows a tempo reversing into the parked insured Suzuki Access 125 at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 832/2026 registered at Hebbal police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Umang Tagore",
+      "phone": "+91 98008 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20150008000",
+      "drivingLicenceValidUntil": "2039-07-16"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 53 RU 0080",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98008 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98008 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 53 RU 0080",
+      "statement": "I came back from the market and found the side damaged. Nobody left a note."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-000889",
+    "holderPhone": "+91 98008 10000",
+    "vehiclePlate": "KA 53 RU 0080",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-26",
+    "endDate": "2026-10-25"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261014-003",
+      "claimantPhone": "+91 98008 10000",
+      "claimedAmount": 7000,
+      "damageNotes": "Side panel cracked, mirror broken, side stand bent.",
+      "filedAt": "2026-10-14T16:47:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-14T16:47:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-16T18:44:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260808-002",
+  "accidentAt": "2026-08-08T08:46:00+05:30",
+  "reportedAt": "2026-08-08T14:10:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Chembur, Mumbai. The insured Hero Splendor Plus braked hard, swerved and hit an electric pole.",
+  "parties": [
+    {
+      "fullName": "Bankim Varrier",
+      "phone": "+91 98042 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20220042000",
+      "drivingLicenceValidUntil": "2035-05-22"
+    },
+    {
+      "fullName": "Apsara Saini",
+      "phone": "+91 98042 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20190042001",
+      "drivingLicenceValidUntil": "2031-05-08"
+    },
+    {
+      "fullName": "Chandraswaroopa Kaul",
+      "phone": "+91 98042 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 UG 0420",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98042 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98042 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 UG 0420",
+      "statement": "अचानक जानवर सामने आ गया, बचाने के लिए गाड़ी मोड़ी और टकरा गई।"
+    },
+    {
+      "partyPhone": "+91 98042 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 47 UG 0420"
+    },
+    {
+      "partyPhone": "+91 98042 10004",
+      "role": "Witness",
+      "statement": "यहाँ रोज़ शाम को जानवर बैठे रहते हैं, स्ट्रीट लाइट भी नहीं है।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004228",
+    "holderPhone": "+91 98042 10000",
+    "vehiclePlate": "MH 47 UG 0420",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-26",
+    "endDate": "2027-02-25"
+  },
+  "claims": []
+}

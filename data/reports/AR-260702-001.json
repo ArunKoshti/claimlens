@@ -1,68 +1,86 @@
 {
   "accidentNumber": "AR-260702-001",
-  "accidentAt": "2026-07-02T00:46:00+05:30",
-  "reportedAt": "2026-07-02T01:37:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Toyota Innova Crysta.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-07-01T21:19:00+05:30",
+  "reportedAt": "2026-07-02T02:13:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Salt Lake",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Salt Lake bus stop, Kolkata was hit by the insured Eicher Pro 2049 and taken to hospital.",
+  "policeReportSummary": "FIR No. 471/2026 registered at Salt Lake police station under BNS Sections 281 and 125(a); medical report of the injured person attached. Breath analyser test of the insured driver was positive (80 mg/100 ml).",
   "parties": [
     {
-      "fullName": "Rajiv Namboothiri",
-      "phone": "+91 98100 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20190100000",
-      "drivingLicenceValidUntil": "2037-12-01"
+      "fullName": "Arindam Patil",
+      "phone": "+91 98116 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20060116000",
+      "drivingLicenceValidUntil": "2029-12-28"
     },
     {
-      "fullName": "Urmila Gupta",
-      "phone": "+91 98100 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20100100002",
-      "drivingLicenceValidUntil": "2029-08-16"
+      "fullName": "Jai Sharma",
+      "phone": "+91 98116 10003",
+      "city": "Kolkata"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 FZ 1000",
-      "make": "Toyota",
-      "model": "Innova Crysta",
-      "manufacturingYear": 2022,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98100 10000"
-    },
-    {
-      "plateNo": "MH 03 KE 1002",
-      "make": "Mahindra",
-      "model": "Scorpio-N",
-      "manufacturingYear": 2010,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98100 10002"
+      "plateNo": "WB 06 CR 1160",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2021,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98116 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98100 10000",
+      "partyPhone": "+91 98116 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 FZ 1000",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "WB 06 CR 1160",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Lifeline Trauma Centre.",
+      "statement": "The person crossed suddenly between two buses; I could not stop in time."
     },
     {
-      "partyPhone": "+91 98100 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 KE 1002",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "partyPhone": "+91 98116 10003",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Lifeline Trauma Centre.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-010054",
-    "holderPhone": "+91 98100 10000",
-    "vehiclePlate": "MH 02 FZ 1000",
+    "policyNumber": "CLP-2025-011651",
+    "holderPhone": "+91 98116 10000",
+    "vehiclePlate": "WB 06 CR 1160",
     "coverType": "Comprehensive",
-    "startDate": "2025-08-23",
-    "endDate": "2026-08-22"
+    "startDate": "2025-07-29",
+    "endDate": "2026-07-28"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260707-001",
+      "claimantPhone": "+91 98116 10000",
+      "claimedAmount": 41000,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-07-07T11:46:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-07T11:46:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-08T13:40:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-20T13:57:00+05:30",
+          "changedBy": "surveyor.anand",
+          "reason": "Police report records that the insured driver was under the influence of alcohol."
+        }
+      ]
+    }
+  ]
 }

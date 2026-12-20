@@ -1,0 +1,87 @@
+{
+  "accidentNumber": "AR-260825-002",
+  "accidentAt": "2026-08-25T19:16:00+05:30",
+  "reportedAt": "2026-08-25T19:47:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Hadapsar",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Hadapsar, Pune shows a tempo reversing into the parked insured Honda City at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 2928/2026 registered at Hadapsar police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Chaaruchandra Ahluwalia",
+      "phone": "+91 98148 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20190148000",
+      "drivingLicenceValidUntil": "2037-07-28"
+    },
+    {
+      "fullName": "Bhamini Chopra",
+      "phone": "+91 98148 10001",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20210148001",
+      "drivingLicenceValidUntil": "2040-08-18"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 14 VJ 1480",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98148 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98148 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 14 VJ 1480",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
+      "statement": "Market se wapas aaya toh side pichki hui thi, koi bata ke nahi gaya."
+    },
+    {
+      "partyPhone": "+91 98148 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 14 VJ 1480"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-014894",
+    "holderPhone": "+91 98148 10000",
+    "vehiclePlate": "MH 14 VJ 1480",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-29",
+    "endDate": "2026-11-28"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260901-001",
+      "claimantPhone": "+91 98148 10000",
+      "claimedAmount": 82000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-09-01T15:45:00+05:30",
+      "approvedAmount": 53200,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-01T15:45:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-06T16:44:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-21T18:21:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
+}

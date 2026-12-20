@@ -1,0 +1,100 @@
+{
+  "accidentNumber": "AR-260623-002",
+  "accidentAt": "2026-06-21T09:50:00+05:30",
+  "reportedAt": "2026-06-23T14:50:00+05:30",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "area": "Rau",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Rau, Indore. The insured Honda Activa 6G skidded on a waterlogged pothole and hit the road divider.",
+  "parties": [
+    {
+      "fullName": "Mahendra Menon",
+      "phone": "+91 98089 10000",
+      "city": "Indore",
+      "drivingLicenceNo": "MP09 20090089000",
+      "drivingLicenceValidUntil": "2027-04-04"
+    },
+    {
+      "fullName": "Anang Johar",
+      "phone": "+91 98089 10001",
+      "city": "Indore",
+      "drivingLicenceNo": "MP09 20080089001",
+      "drivingLicenceValidUntil": "2033-05-04"
+    },
+    {
+      "fullName": "Sarada Sinha",
+      "phone": "+91 98089 10004",
+      "city": "Indore"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MP 09 ZM 0890",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98089 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98089 10001",
+      "role": "Driver",
+      "vehiclePlate": "MP 09 ZM 0890",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
+    },
+    {
+      "partyPhone": "+91 98089 10000",
+      "role": "Owner",
+      "vehiclePlate": "MP 09 ZM 0890"
+    },
+    {
+      "partyPhone": "+91 98089 10004",
+      "role": "Witness",
+      "statement": "सुबह से उस गड्ढे पर कई गाड़ियाँ फिसल रही थीं।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-008957",
+    "holderPhone": "+91 98089 10000",
+    "vehiclePlate": "MP 09 ZM 0890",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-03",
+    "endDate": "2027-03-02"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260625-001",
+      "claimantPhone": "+91 98089 10000",
+      "claimedAmount": 25500,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-06-25T15:20:00+05:30",
+      "approvedAmount": 18800,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-25T15:20:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-28T15:47:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-07T16:03:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-07-11T17:22:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

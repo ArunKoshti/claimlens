@@ -1,0 +1,100 @@
+{
+  "accidentNumber": "AR-260730-003",
+  "accidentAt": "2026-07-29T13:27:00+05:30",
+  "reportedAt": "2026-07-30T21:27:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Goregaon bus stop, Mumbai was hit by the insured Ashok Leyland Dost and taken to hospital.",
+  "policeReportSummary": "FIR No. 2859/2026 registered at Goregaon police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Jyotis Kapoor",
+      "phone": "+91 98135 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210135000",
+      "drivingLicenceValidUntil": "2040-06-25"
+    },
+    {
+      "fullName": "Bhima Pillai",
+      "phone": "+91 98135 10003",
+      "city": "Mumbai"
+    },
+    {
+      "fullName": "Adhrit Pandey",
+      "phone": "+91 98135 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 VR 1350",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2016,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98135 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98135 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 VR 1350",
+      "statement": "वह दो बसों के बीच से अचानक सड़क पार करने लगे, मैं रुक नहीं पाया।"
+    },
+    {
+      "partyPhone": "+91 98135 10003",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to City Care Hospital for surgery.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    },
+    {
+      "partyPhone": "+91 98135 10004",
+      "role": "Witness",
+      "statement": "The pedestrian was not on the zebra crossing, but the vehicle was also going fast."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013589",
+    "holderPhone": "+91 98135 10000",
+    "vehiclePlate": "MH 02 VR 1350",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-12",
+    "endDate": "2027-05-11"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260805-001",
+      "claimantPhone": "+91 98135 10000",
+      "claimedAmount": 243500,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-08-05T12:54:00+05:30",
+      "approvedAmount": 172700,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-05T12:54:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-07T13:58:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-10T14:33:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-14T15:37:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

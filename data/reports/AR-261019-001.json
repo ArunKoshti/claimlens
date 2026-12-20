@@ -1,12 +1,12 @@
 {
   "accidentNumber": "AR-261019-001",
-  "accidentAt": "2026-10-19T00:06:00+05:30",
-  "reportedAt": "2026-10-19T00:44:00+05:30",
+  "accidentAt": "2026-10-19T19:06:00+05:30",
+  "reportedAt": "2026-10-19T19:44:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
   "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Honda Activa 6G behind failed to stop in time and rear-ended the insured Suzuki Access 125.",
+  "scenario": "WrongSide",
+  "description": "A Honda Activa 6G coming on the wrong side of the Bandra West flyover, Mumbai hit the insured Suzuki Access 125 head-on at low speed.",
   "parties": [
     {
       "fullName": "Dron Dutta",
@@ -46,13 +46,13 @@
       "partyPhone": "+91 98132 10000",
       "role": "Driver",
       "vehiclePlate": "MH 02 RF 1320",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "statement": "Dusri gaadi U-turn bachane ke liye ulti side se aa rahi thi."
     },
     {
       "partyPhone": "+91 98132 10002",
       "role": "ThirdParty",
       "vehiclePlate": "MH 47 VT 1322",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "statement": "Everyone uses that side at night; there was no traffic."
     }
   ],
   "policy": {

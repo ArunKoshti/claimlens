@@ -1,68 +1,77 @@
 {
   "accidentNumber": "AR-260726-001",
-  "accidentAt": "2026-07-26T00:48:00+05:30",
-  "reportedAt": "2026-07-26T06:48:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Insured TVS Jupiter was waiting at the traffic signal near Chembur, Mumbai when a Tata Punch hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-07-26T10:28:00+05:30",
+  "reportedAt": "2026-07-26T13:46:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Saket",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Saket, Delhi. The insured Honda Activa 6G braked hard, swerved and hit an electric pole.",
   "parties": [
     {
-      "fullName": "Krishnadasa Mehra",
-      "phone": "+91 98051 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20070051000",
-      "drivingLicenceValidUntil": "2030-08-12"
+      "fullName": "Dakshayani Bandopadhyay",
+      "phone": "+91 98144 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20060144000",
+      "drivingLicenceValidUntil": "2035-09-14"
     },
     {
-      "fullName": "Rajan Shah",
-      "phone": "+91 98051 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20080051002",
-      "drivingLicenceValidUntil": "2031-12-10"
+      "fullName": "Bala Khanna",
+      "phone": "+91 98144 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 GL 0510",
-      "make": "TVS",
-      "model": "Jupiter",
-      "manufacturingYear": 2022,
+      "plateNo": "DL 08 GV 1440",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2019,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98051 10000"
-    },
-    {
-      "plateNo": "MH 03 HR 0512",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98051 10002"
+      "ownerPhone": "+91 98144 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98051 10000",
+      "partyPhone": "+91 98144 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 GL 0510",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "DL 08 GV 1440",
+      "statement": "अचानक जानवर सामने आ गया, बचाने के लिए गाड़ी मोड़ी और टकरा गई।"
     },
     {
-      "partyPhone": "+91 98051 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 HR 0512",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98144 10004",
+      "role": "Witness",
+      "statement": "Yahan roz shaam ko jaanwar baithe rehte hain, street light bhi nahi hai."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-005141",
-    "holderPhone": "+91 98051 10000",
-    "vehiclePlate": "MH 01 GL 0510",
+    "policyNumber": "CLP-2026-014470",
+    "holderPhone": "+91 98144 10000",
+    "vehiclePlate": "DL 08 GV 1440",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-10",
-    "endDate": "2027-07-09"
+    "startDate": "2026-03-27",
+    "endDate": "2027-03-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260726-001",
+      "claimantPhone": "+91 98144 10000",
+      "claimedAmount": 29000,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-07-26T14:33:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-26T14:33:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-29T15:55:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

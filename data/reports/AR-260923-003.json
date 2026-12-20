@@ -1,0 +1,106 @@
+{
+  "accidentNumber": "AR-260923-003",
+  "accidentAt": "2026-09-23T16:26:00+05:30",
+  "reportedAt": "2026-09-23T19:47:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Bandra West junction, Mumbai, a Bajaj Pulsar 150 cut in front of the insured Honda Activa 6G. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2145/2026 registered at Bandra West police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Abhaya Pilla",
+      "phone": "+91 98039 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20210039000",
+      "drivingLicenceValidUntil": "2027-04-26"
+    },
+    {
+      "fullName": "Bhaumik Shah",
+      "phone": "+91 98039 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20070039002",
+      "drivingLicenceValidUntil": "2028-01-13"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 RW 0390",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98039 10000"
+    },
+    {
+      "plateNo": "MH 47 SL 0392",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98039 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98039 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 RW 0390",
+      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
+    },
+    {
+      "partyPhone": "+91 98039 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 SL 0392",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
+    },
+    {
+      "partyPhone": "+91 98039 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Sanjeevani Multispeciality."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-003984",
+    "holderPhone": "+91 98039 10000",
+    "vehiclePlate": "MH 47 RW 0390",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-15",
+    "endDate": "2026-12-14"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260929-001",
+      "claimantPhone": "+91 98039 10000",
+      "claimedAmount": 18500,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-09-29T14:33:00+05:30",
+      "approvedAmount": 14800,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-29T14:33:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-01T16:08:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-04T17:46:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-09T16:51:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

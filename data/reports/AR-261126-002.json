@@ -1,0 +1,83 @@
+{
+  "accidentNumber": "AR-261126-002",
+  "accidentAt": "2026-11-26T10:53:00+05:30",
+  "reportedAt": "2026-11-26T14:15:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Salt Lake",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Salt Lake stretch in Kolkata; the Mahindra XUV700 behind failed to stop in time and rear-ended the insured Hyundai Creta.",
+  "policeReportSummary": "FIR No. 1039/2026 registered at Salt Lake police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Geetanjali Desai",
+      "phone": "+91 98136 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB06 20150136000",
+      "drivingLicenceValidUntil": "2033-02-14"
+    },
+    {
+      "fullName": "Brahmabrata Gandhi",
+      "phone": "+91 98136 10002",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20150136002",
+      "drivingLicenceValidUntil": "2036-02-14"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 06 EU 1360",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98136 10000"
+    },
+    {
+      "plateNo": "WB 02 ZA 1362",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98136 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98136 10000",
+      "role": "Driver",
+      "vehiclePlate": "WB 06 EU 1360",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98136 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "WB 02 ZA 1362",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013686",
+    "holderPhone": "+91 98136 10000",
+    "vehiclePlate": "WB 06 EU 1360",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-31",
+    "endDate": "2027-01-30"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261127-003",
+      "claimantPhone": "+91 98136 10000",
+      "claimedAmount": 82500,
+      "damageNotes": "Rear bumper cracked, boot lid dented, left tail lamp broken.",
+      "filedAt": "2026-11-27T15:56:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-27T15:56:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

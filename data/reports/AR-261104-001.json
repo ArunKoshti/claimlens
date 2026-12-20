@@ -1,78 +1,105 @@
 {
   "accidentNumber": "AR-261104-001",
-  "accidentAt": "2026-11-04T00:26:00+05:30",
-  "reportedAt": "2026-11-04T06:04:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Hyundai Creta behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
-  "policeReportSummary": "FIR No. 1304/2026 registered at Andheri East police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-10-23T17:10:00+05:30",
+  "reportedAt": "2026-11-04T22:10:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Anna Nagar",
+  "scenario": "WrongSide",
+  "description": "A Hyundai i20 coming on the wrong side of the Anna Nagar flyover, Chennai hit the insured Tata Nexon head-on at low speed.",
+  "policeReportSummary": "Complaint recorded at Anna Nagar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Ekdant Iyer",
-      "phone": "+91 98010 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20220010000",
-      "drivingLicenceValidUntil": "2039-12-23"
+      "fullName": "Gemine Kapoor",
+      "phone": "+91 98026 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN22 20090026000",
+      "drivingLicenceValidUntil": "2029-10-05"
     },
     {
-      "fullName": "Atmanand Khanna",
-      "phone": "+91 98010 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20060010002",
-      "drivingLicenceValidUntil": "2033-06-09"
+      "fullName": "Suresh Gupta",
+      "phone": "+91 98026 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN22 20170026002",
+      "drivingLicenceValidUntil": "2039-09-26"
     },
     {
-      "fullName": "Niro Gandhi",
-      "phone": "+91 98010 10004",
-      "city": "Mumbai"
+      "fullName": "Gorakhanatha Bhat",
+      "phone": "+91 98026 10004",
+      "city": "Chennai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 KA 0100",
-      "make": "Maruti Suzuki",
-      "model": "Dzire",
-      "manufacturingYear": 2021,
+      "plateNo": "TN 09 DN 0260",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2017,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98010 10000"
+      "ownerPhone": "+91 98026 10000"
     },
     {
-      "plateNo": "MH 02 NS 0102",
+      "plateNo": "TN 01 YP 0262",
       "make": "Hyundai",
-      "model": "Creta",
-      "manufacturingYear": 2021,
+      "model": "i20",
+      "manufacturingYear": 2010,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98010 10002"
+      "ownerPhone": "+91 98026 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98010 10000",
+      "partyPhone": "+91 98026 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 KA 0100",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "TN 09 DN 0260",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
     },
     {
-      "partyPhone": "+91 98010 10002",
+      "partyPhone": "+91 98026 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 NS 0102",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "TN 01 YP 0262",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
     },
     {
-      "partyPhone": "+91 98010 10004",
+      "partyPhone": "+91 98026 10004",
       "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+      "statement": "The vehicle was clearly on the wrong side; this happens here often."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-001083",
-    "holderPhone": "+91 98010 10000",
-    "vehiclePlate": "MH 01 KA 0100",
+    "policyNumber": "CLP-2026-002644",
+    "holderPhone": "+91 98026 10000",
+    "vehiclePlate": "TN 09 DN 0260",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-23",
-    "endDate": "2027-07-22"
+    "startDate": "2026-04-13",
+    "endDate": "2027-04-12"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261111-001",
+      "claimantPhone": "+91 98026 10000",
+      "claimedAmount": 80000,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-11-11T14:16:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-11T14:16:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-14T15:17:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-11-29T15:40:00+05:30",
+          "changedBy": "officer.rahul",
+          "reason": "Accident was reported to the insurer too late for a spot survey."
+        }
+      ]
+    }
+  ]
 }

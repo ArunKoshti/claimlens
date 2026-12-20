@@ -1,68 +1,56 @@
 {
   "accidentNumber": "AR-260903-001",
-  "accidentAt": "2026-09-03T00:29:00+05:30",
-  "reportedAt": "2026-09-03T02:49:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Hyundai Creta was waiting at the traffic signal near Powai, Mumbai when a Mahindra XUV700 hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-09-03T17:29:00+05:30",
+  "reportedAt": "2026-09-03T19:49:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Mansarovar",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Mansarovar, Jaipur; the insured Hyundai Creta went into an unmarked pothole at night and lost control.",
   "parties": [
     {
       "fullName": "Gauranga Gupta",
       "phone": "+91 98086 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20080086000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20080086000",
       "drivingLicenceValidUntil": "2033-02-08"
     },
     {
-      "fullName": "Chandak Khan",
-      "phone": "+91 98086 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20070086002",
-      "drivingLicenceValidUntil": "2034-01-07"
+      "fullName": "Dayaanidhi Marar",
+      "phone": "+91 98086 10004",
+      "city": "Jaipur"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 VC 0860",
+      "plateNo": "RJ 14 VC 0860",
       "make": "Hyundai",
       "model": "Creta",
       "manufacturingYear": 2016,
       "vehicleType": "Car",
       "ownerPhone": "+91 98086 10000"
-    },
-    {
-      "plateNo": "MH 47 WR 0862",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2018,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98086 10002"
     }
   ],
   "involvements": [
     {
       "partyPhone": "+91 98086 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 VC 0860",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "RJ 14 VC 0860",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     },
     {
-      "partyPhone": "+91 98086 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 WR 0862",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98086 10004",
+      "role": "Witness",
+      "statement": "Subah se us gaddhe pe kaafi gaadiyan fisal rahi thi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-008625",
+    "policyNumber": "CLP-2026-008686",
     "holderPhone": "+91 98086 10000",
-    "vehiclePlate": "MH 01 VC 0860",
+    "vehiclePlate": "RJ 14 VC 0860",
     "coverType": "ThirdParty",
-    "startDate": "2026-03-10",
-    "endDate": "2027-03-09"
+    "startDate": "2026-06-14",
+    "endDate": "2027-06-13"
   },
   "claims": []
 }

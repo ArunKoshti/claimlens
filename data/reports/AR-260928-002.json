@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-260928-002",
+  "accidentAt": "2026-09-26T08:05:00+05:30",
+  "reportedAt": "2026-09-28T07:05:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Indiranagar",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Indiranagar, Bengaluru. The insured Royal Enfield Classic 350 braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "Complaint recorded at Indiranagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Aanjaneya Mukhopadhyay",
+      "phone": "+91 98161 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20180161000",
+      "drivingLicenceValidUntil": "2033-08-03"
+    },
+    {
+      "fullName": "Chitramala Agarwal",
+      "phone": "+91 98161 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 01 WB 1610",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98161 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98161 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 01 WB 1610",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
+    },
+    {
+      "partyPhone": "+91 98161 10004",
+      "role": "Witness",
+      "statement": "Cattle sit on this road every evening and there is no street light."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016118",
+    "holderPhone": "+91 98161 10000",
+    "vehiclePlate": "KA 01 WB 1610",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-25",
+    "endDate": "2027-07-24"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260928-002",
+      "claimantPhone": "+91 98161 10000",
+      "claimedAmount": 5500,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-09-28T10:33:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-28T10:33:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-30T11:25:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
+}

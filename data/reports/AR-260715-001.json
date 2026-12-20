@@ -1,77 +1,111 @@
 {
   "accidentNumber": "AR-260715-001",
-  "accidentAt": "2026-07-15T00:37:00+05:30",
-  "reportedAt": "2026-07-15T05:27:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Insured TVS Jupiter was waiting at the traffic signal near Andheri East, Mumbai when a Mahindra XUV700 hit it from behind.",
+  "accidentAt": "2026-07-15T09:24:00+05:30",
+  "reportedAt": "2026-07-15T12:25:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Whitefield",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Whitefield main road, Bengaluru: the insured Hero Splendor Plus and a Mahindra Scorpio-N collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "FIR No. 1109/2026 registered at Whitefield police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Adwitiya Somayaji",
-      "phone": "+91 98122 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20220122000",
-      "drivingLicenceValidUntil": "2029-05-21"
+      "fullName": "Nimit Marar",
+      "phone": "+91 98184 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20150184000",
+      "drivingLicenceValidUntil": "2033-09-13"
     },
     {
-      "fullName": "Prayag Kakkar",
-      "phone": "+91 98122 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20120122002",
-      "drivingLicenceValidUntil": "2040-06-04"
+      "fullName": "Deeptimay Patel",
+      "phone": "+91 98184 10001",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20210184001",
+      "drivingLicenceValidUntil": "2031-07-18"
     },
     {
-      "fullName": "Mukesh Johar",
-      "phone": "+91 98122 10004",
-      "city": "Mumbai"
+      "fullName": "Baala Ahuja",
+      "phone": "+91 98184 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20090184002",
+      "drivingLicenceValidUntil": "2028-03-13"
+    },
+    {
+      "fullName": "Arya Reddy",
+      "phone": "+91 98184 10004",
+      "city": "Bengaluru"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 UX 1220",
-      "make": "TVS",
-      "model": "Jupiter",
-      "manufacturingYear": 2013,
+      "plateNo": "KA 51 UD 1840",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2016,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98122 10000"
+      "ownerPhone": "+91 98184 10000"
     },
     {
-      "plateNo": "MH 02 JL 1222",
+      "plateNo": "KA 51 NF 1842",
       "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2010,
+      "model": "Scorpio-N",
+      "manufacturingYear": 2012,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98122 10002"
+      "ownerPhone": "+91 98184 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98122 10000",
+      "partyPhone": "+91 98184 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 01 UX 1220",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "KA 51 UD 1840",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
     },
     {
-      "partyPhone": "+91 98122 10002",
+      "partyPhone": "+91 98184 10000",
+      "role": "Owner",
+      "vehiclePlate": "KA 51 UD 1840"
+    },
+    {
+      "partyPhone": "+91 98184 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 JL 1222",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "KA 51 NF 1842",
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
     },
     {
-      "partyPhone": "+91 98122 10004",
+      "partyPhone": "+91 98184 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "Dono gaadiyan tez thi, pehle kaun muda yeh dikha nahi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-012278",
-    "holderPhone": "+91 98122 10000",
-    "vehiclePlate": "MH 01 UX 1220",
-    "coverType": "ThirdParty",
-    "startDate": "2026-06-28",
-    "endDate": "2027-06-27"
+    "policyNumber": "CLP-2025-018434",
+    "holderPhone": "+91 98184 10000",
+    "vehiclePlate": "KA 51 UD 1840",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-03",
+    "endDate": "2026-11-02"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260722-001",
+      "claimantPhone": "+91 98184 10000",
+      "claimedAmount": 4000,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-07-22T12:49:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-22T12:49:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-27T14:31:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

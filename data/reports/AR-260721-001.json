@@ -1,68 +1,98 @@
 {
   "accidentNumber": "AR-260721-001",
-  "accidentAt": "2026-07-21T00:39:00+05:30",
-  "reportedAt": "2026-07-21T02:52:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
+  "accidentAt": "2026-07-19T15:46:00+05:30",
+  "reportedAt": "2026-07-21T05:46:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Karol Bagh",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Toyota Innova Crysta behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
+  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Karol Bagh, Delhi when a Mahindra Scorpio-N hit it from behind.",
   "parties": [
     {
-      "fullName": "Dayaananda Bhattathiri",
-      "phone": "+91 98102 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20080102000",
-      "drivingLicenceValidUntil": "2038-05-08"
+      "fullName": "Kamala Gill",
+      "phone": "+91 98071 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20210071000",
+      "drivingLicenceValidUntil": "2036-08-25"
     },
     {
-      "fullName": "Chandrabhan Achari",
-      "phone": "+91 98102 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20120102002",
-      "drivingLicenceValidUntil": "2035-06-15"
+      "fullName": "Rupinder Gupta",
+      "phone": "+91 98071 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20150071002",
+      "drivingLicenceValidUntil": "2034-12-24"
+    },
+    {
+      "fullName": "Ekaksh Dubashi",
+      "phone": "+91 98071 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 AF 1020",
+      "plateNo": "DL 08 AC 0710",
       "make": "Maruti Suzuki",
-      "model": "Dzire",
-      "manufacturingYear": 2015,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98102 10000"
-    },
-    {
-      "plateNo": "MH 47 KB 1022",
-      "make": "Toyota",
-      "model": "Innova Crysta",
+      "model": "Swift",
       "manufacturingYear": 2021,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98102 10002"
+      "ownerPhone": "+91 98071 10000"
+    },
+    {
+      "plateNo": "DL 08 EE 0712",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98071 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98102 10000",
+      "partyPhone": "+91 98071 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 AF 1020",
-      "injuryNotes": "Head injury; admitted to Sanjeevani Multispeciality for 2 days for observation.",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 08 AC 0710",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98102 10002",
+      "partyPhone": "+91 98071 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 KB 1022",
+      "vehiclePlate": "DL 08 EE 0712",
       "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98071 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-010274",
-    "holderPhone": "+91 98102 10000",
-    "vehiclePlate": "MH 03 AF 1020",
+    "policyNumber": "CLP-2025-007131",
+    "holderPhone": "+91 98071 10000",
+    "vehiclePlate": "DL 08 AC 0710",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-15",
-    "endDate": "2027-04-14"
+    "startDate": "2025-11-02",
+    "endDate": "2026-11-01"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260727-003",
+      "claimantPhone": "+91 98071 10000",
+      "claimedAmount": 22000,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-07-27T15:26:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-27T15:26:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-31T15:44:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
 }

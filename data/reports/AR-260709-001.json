@@ -1,78 +1,97 @@
 {
   "accidentNumber": "AR-260709-001",
-  "accidentAt": "2026-07-09T00:35:00+05:30",
-  "reportedAt": "2026-07-09T02:31:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured Tata Ace.",
-  "policeReportSummary": "Complaint recorded at Bandra West police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-07-09T20:50:00+05:30",
+  "reportedAt": "2026-07-09T21:58:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Vastrapur",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Vastrapur bus stop, Ahmedabad was hit by the insured Maruti Suzuki Dzire and taken to hospital.",
+  "policeReportSummary": "FIR No. 2503/2026 registered at Vastrapur police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Aagam Mukhopadhyay",
-      "phone": "+91 98142 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20170142000",
-      "drivingLicenceValidUntil": "2035-05-07"
+      "fullName": "Dharani Deshpande",
+      "phone": "+91 98060 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20100060000",
+      "drivingLicenceValidUntil": "2040-12-01"
     },
     {
-      "fullName": "Ramaa Varman",
-      "phone": "+91 98142 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20190142002",
-      "drivingLicenceValidUntil": "2030-07-18"
+      "fullName": "Suma Menon",
+      "phone": "+91 98060 10001",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20100060001",
+      "drivingLicenceValidUntil": "2033-04-22"
     },
     {
-      "fullName": "Kashyapi Verma",
-      "phone": "+91 98142 10004",
-      "city": "Mumbai"
+      "fullName": "Bhupen Malik",
+      "phone": "+91 98060 10003",
+      "city": "Ahmedabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 MN 1420",
-      "make": "Tata",
-      "model": "Ace",
-      "manufacturingYear": 2012,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98142 10000"
-    },
-    {
-      "plateNo": "MH 02 FA 1422",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2021,
+      "plateNo": "GJ 01 US 0600",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2025,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98142 10002"
+      "ownerPhone": "+91 98060 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98142 10000",
+      "partyPhone": "+91 98060 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 03 MN 1420",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "GJ 01 US 0600",
+      "statement": "Woh do buson ke beech se achanak road cross karne lage, main ruk nahi paaya."
     },
     {
-      "partyPhone": "+91 98142 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 FA 1422",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "partyPhone": "+91 98060 10000",
+      "role": "Owner",
+      "vehiclePlate": "GJ 01 US 0600"
     },
     {
-      "partyPhone": "+91 98142 10004",
-      "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "partyPhone": "+91 98060 10003",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to Arogya Nursing Home for surgery.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-014274",
-    "holderPhone": "+91 98142 10000",
-    "vehiclePlate": "MH 03 MN 1420",
+    "policyNumber": "CLP-2026-006028",
+    "holderPhone": "+91 98060 10000",
+    "vehiclePlate": "GJ 01 US 0600",
     "coverType": "Comprehensive",
-    "startDate": "2026-03-03",
-    "endDate": "2027-03-02"
+    "startDate": "2026-04-02",
+    "endDate": "2027-04-01"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260714-002",
+      "claimantPhone": "+91 98060 10000",
+      "claimedAmount": 46500,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-07-14T11:35:00+05:30",
+      "approvedAmount": 36000,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-14T11:35:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-16T12:47:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-31T13:45:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

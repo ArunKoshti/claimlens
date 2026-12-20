@@ -1,0 +1,105 @@
+{
+  "accidentNumber": "AR-261106-001",
+  "accidentAt": "2026-11-04T08:55:00+05:30",
+  "reportedAt": "2026-11-06T08:55:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Chembur",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Chembur junction, Mumbai, a Hero Splendor Plus cut in front of the insured Kia Seltos. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1244/2026 registered at Chembur police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Avadhesh Shah",
+      "phone": "+91 98145 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20180145000",
+      "drivingLicenceValidUntil": "2029-06-03"
+    },
+    {
+      "fullName": "Kamalesh Desai",
+      "phone": "+91 98145 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050145002",
+      "drivingLicenceValidUntil": "2037-09-13"
+    },
+    {
+      "fullName": "Mahesh Menon",
+      "phone": "+91 98145 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 SY 1450",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98145 10000"
+    },
+    {
+      "plateNo": "MH 02 MT 1452",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98145 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98145 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 SY 1450",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
+    },
+    {
+      "partyPhone": "+91 98145 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 MT 1452",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
+    },
+    {
+      "partyPhone": "+91 98145 10002",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Shanti Memorial Hospital for 2 days for observation."
+    },
+    {
+      "partyPhone": "+91 98145 10004",
+      "role": "Witness",
+      "statement": "The bike rider was weaving between vehicles before the junction."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014559",
+    "holderPhone": "+91 98145 10000",
+    "vehiclePlate": "MH 03 SY 1450",
+    "coverType": "Comprehensive",
+    "startDate": "2026-10-28",
+    "endDate": "2027-10-27"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261109-003",
+      "claimantPhone": "+91 98145 10000",
+      "claimedAmount": 56000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-11-09T15:24:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-09T15:24:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-11-10T15:54:00+05:30",
+          "changedBy": "officer.rahul",
+          "reason": "Claimant chose to keep the no-claim bonus and withdrew."
+        }
+      ]
+    }
+  ]
+}

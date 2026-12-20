@@ -1,79 +1,105 @@
 {
   "accidentNumber": "AR-260823-001",
-  "accidentAt": "2026-08-22T00:31:00+05:30",
-  "reportedAt": "2026-08-23T11:31:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Bajaj Pulsar 150 behind failed to stop in time and rear-ended the insured Kia Seltos.",
+  "accidentAt": "2026-08-20T20:09:00+05:30",
+  "reportedAt": "2026-08-23T10:09:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Vaishali Nagar",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Vaishali Nagar junction, Jaipur, a Suzuki Access 125 cut in front of the insured Toyota Innova Crysta. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2071/2026 registered at Vaishali Nagar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Aasha Achari",
-      "phone": "+91 98095 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20120095000",
-      "drivingLicenceValidUntil": "2029-06-25"
+      "fullName": "Anamika Sinha",
+      "phone": "+91 98179 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20070179000",
+      "drivingLicenceValidUntil": "2038-03-10"
     },
     {
-      "fullName": "Brahmdev Achari",
-      "phone": "+91 98095 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20110095001",
-      "drivingLicenceValidUntil": "2029-01-27"
-    },
-    {
-      "fullName": "Bishnu Desai",
-      "phone": "+91 98095 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20160095002",
-      "drivingLicenceValidUntil": "2039-09-04"
+      "fullName": "Chapal Chopra",
+      "phone": "+91 98179 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20150179002",
+      "drivingLicenceValidUntil": "2033-01-12"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 GH 0950",
-      "make": "Kia",
-      "model": "Seltos",
-      "manufacturingYear": 2019,
+      "plateNo": "RJ 45 WL 1790",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2013,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98095 10000"
+      "ownerPhone": "+91 98179 10000"
     },
     {
-      "plateNo": "MH 47 RE 0952",
-      "make": "Bajaj",
-      "model": "Pulsar 150",
-      "manufacturingYear": 2013,
+      "plateNo": "RJ 45 HW 1792",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2021,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98095 10002"
+      "ownerPhone": "+91 98179 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98095 10001",
+      "partyPhone": "+91 98179 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 GH 0950",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "RJ 45 WL 1790",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
     },
     {
-      "partyPhone": "+91 98095 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 02 GH 0950"
-    },
-    {
-      "partyPhone": "+91 98095 10002",
+      "partyPhone": "+91 98179 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 RE 0952",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "RJ 45 HW 1792",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
+    },
+    {
+      "partyPhone": "+91 98179 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Sanjeevani Multispeciality."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-009547",
-    "holderPhone": "+91 98095 10000",
-    "vehiclePlate": "MH 02 GH 0950",
+    "policyNumber": "CLP-2025-017956",
+    "holderPhone": "+91 98179 10000",
+    "vehiclePlate": "RJ 45 WL 1790",
     "coverType": "Comprehensive",
-    "startDate": "2026-05-26",
-    "endDate": "2027-05-25"
+    "startDate": "2025-12-12",
+    "endDate": "2026-12-11"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260823-001",
+      "claimantPhone": "+91 98179 10000",
+      "claimedAmount": 28500,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-08-23T11:09:00+05:30",
+      "approvedAmount": 28000,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-23T11:09:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-26T12:34:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-05T13:40:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-15T15:04:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

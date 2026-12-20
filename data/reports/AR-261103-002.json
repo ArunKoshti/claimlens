@@ -1,0 +1,99 @@
+{
+  "accidentNumber": "AR-261103-002",
+  "accidentAt": "2026-11-03T06:18:00+05:30",
+  "reportedAt": "2026-11-03T07:09:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "C-Scheme",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the C-Scheme stretch in Jaipur; the Honda Activa 6G behind failed to stop in time and rear-ended the insured Kia Seltos.",
+  "parties": [
+    {
+      "fullName": "Dipali Deshpande",
+      "phone": "+91 98003 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20070003000",
+      "drivingLicenceValidUntil": "2030-01-12"
+    },
+    {
+      "fullName": "Diksha Menon",
+      "phone": "+91 98003 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20130003002",
+      "drivingLicenceValidUntil": "2036-08-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "RJ 45 SB 0030",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98003 10000"
+    },
+    {
+      "plateNo": "RJ 45 FW 0032",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98003 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98003 10000",
+      "role": "Driver",
+      "vehiclePlate": "RJ 45 SB 0030",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98003 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "RJ 45 FW 0032",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-000375",
+    "holderPhone": "+91 98003 10000",
+    "vehiclePlate": "RJ 45 SB 0030",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-26",
+    "endDate": "2027-01-25"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261103-001",
+      "claimantPhone": "+91 98003 10000",
+      "claimedAmount": 76500,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-11-03T14:03:00+05:30",
+      "approvedAmount": 58900,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-03T14:03:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-06T15:44:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-19T17:01:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-27T12:51:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

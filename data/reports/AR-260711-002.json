@@ -1,0 +1,94 @@
+{
+  "accidentNumber": "AR-260711-002",
+  "accidentAt": "2026-07-11T19:57:00+05:30",
+  "reportedAt": "2026-07-11T22:00:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Bandra West junction, Mumbai, a Bajaj Pulsar 150 cut in front of the insured Toyota Innova Crysta. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2587/2026 registered at Bandra West police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Gajabahu Iyer",
+      "phone": "+91 98029 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050029000",
+      "drivingLicenceValidUntil": "2038-04-19"
+    },
+    {
+      "fullName": "Darshan Dubashi",
+      "phone": "+91 98029 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20190029002",
+      "drivingLicenceValidUntil": "2027-06-03"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 03 UN 0290",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98029 10000"
+    },
+    {
+      "plateNo": "MH 47 YJ 0292",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98029 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98029 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 03 UN 0290",
+      "statement": "Bike achanak left se aayi aur aage ghus gayi, brake lagaya phir bhi lag gayi."
+    },
+    {
+      "partyPhone": "+91 98029 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 YJ 0292",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
+    },
+    {
+      "partyPhone": "+91 98029 10002",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Sanjeevani Multispeciality for 2 days for observation."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-002948",
+    "holderPhone": "+91 98029 10000",
+    "vehiclePlate": "MH 03 UN 0290",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-23",
+    "endDate": "2026-10-22"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260719-001",
+      "claimantPhone": "+91 98029 10000",
+      "claimedAmount": 37500,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-07-19T12:58:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-19T12:58:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-22T13:21:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
+}

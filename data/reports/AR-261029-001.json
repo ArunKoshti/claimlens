@@ -1,80 +1,99 @@
 {
   "accidentNumber": "AR-261029-001",
-  "accidentAt": "2026-10-29T00:24:00+05:30",
-  "reportedAt": "2026-10-29T03:08:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
+  "accidentAt": "2026-10-29T09:26:00+05:30",
+  "reportedAt": "2026-10-29T15:04:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Navrangpura",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured TVS Jupiter.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "description": "Slow-moving traffic on the Navrangpura stretch in Ahmedabad; the Hyundai Creta behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
+  "policeReportSummary": "FIR No. 1304/2026 registered at Navrangpura police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Bhavani Bharadwaj",
-      "phone": "+91 98030 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170030000",
-      "drivingLicenceValidUntil": "2031-12-09"
+      "fullName": "Ekdant Iyer",
+      "phone": "+91 98010 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20220010000",
+      "drivingLicenceValidUntil": "2039-12-23"
     },
     {
-      "fullName": "Mohan Nayar",
-      "phone": "+91 98030 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20130030001",
-      "drivingLicenceValidUntil": "2039-01-17"
+      "fullName": "Atmanand Khanna",
+      "phone": "+91 98010 10002",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20060010002",
+      "drivingLicenceValidUntil": "2033-06-09"
     },
     {
-      "fullName": "Sarisha Iyengar",
-      "phone": "+91 98030 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20100030002",
-      "drivingLicenceValidUntil": "2037-10-07"
+      "fullName": "Niro Gandhi",
+      "phone": "+91 98010 10004",
+      "city": "Ahmedabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 DS 0300",
-      "make": "TVS",
-      "model": "Jupiter",
-      "manufacturingYear": 2020,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98030 10000"
+      "plateNo": "GJ 01 KA 0100",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98010 10000"
     },
     {
-      "plateNo": "MH 47 KW 0302",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2026,
+      "plateNo": "GJ 01 NS 0102",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2021,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98030 10002"
+      "ownerPhone": "+91 98010 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98030 10001",
+      "partyPhone": "+91 98010 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 DS 0300",
+      "vehiclePlate": "GJ 01 KA 0100",
       "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98030 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 03 DS 0300"
+      "partyPhone": "+91 98010 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "GJ 01 NS 0102",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
     },
     {
-      "partyPhone": "+91 98030 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 KW 0302",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "partyPhone": "+91 98010 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-003026",
-    "holderPhone": "+91 98030 10000",
-    "vehiclePlate": "MH 03 DS 0300",
-    "coverType": "ThirdParty",
-    "startDate": "2025-11-24",
-    "endDate": "2026-11-23"
+    "policyNumber": "CLP-2025-001035",
+    "holderPhone": "+91 98010 10000",
+    "vehiclePlate": "GJ 01 KA 0100",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-16",
+    "endDate": "2026-11-15"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261104-002",
+      "claimantPhone": "+91 98010 10000",
+      "claimedAmount": 147000,
+      "damageNotes": "Rear bumper cracked, boot lid dented, left tail lamp broken.",
+      "filedAt": "2026-11-04T16:33:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-04T16:33:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-08T17:36:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
 }

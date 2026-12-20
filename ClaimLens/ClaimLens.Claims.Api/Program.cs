@@ -1,10 +1,19 @@
 using ClaimLens.Claims.Api.Data;
+using ClaimLens.Claims.Api.Data.Seeding;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddServiceDefaults();
-builder.AddSqlServerDbContext<ClaimsDbContext>("claimsdb");
+
+var seedPath = builder.Configuration["SeedData:ReportsPath"];
+var filingWindowDays = builder.Configuration.GetValue("Claims:FilingWindowDays", 30);
+
+builder.AddSqlServerDbContext<ClaimsDbContext>("claimsdb", configureDbContextOptions: options =>
+{
+    if (!string.IsNullOrWhiteSpace(seedPath))
+        options.UseAsyncSeeding((ctx, _, ct) => ReportSeeder.SeedAsync(ctx, seedPath, filingWindowDays, ct));
+});
 
 // Add services to the container.
 

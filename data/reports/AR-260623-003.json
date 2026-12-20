@@ -1,0 +1,88 @@
+{
+  "accidentNumber": "AR-260623-003",
+  "accidentAt": "2026-06-20T18:56:00+05:30",
+  "reportedAt": "2026-06-23T17:56:00+05:30",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "area": "Gomti Nagar",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Gomti Nagar, Lucknow. The insured Eicher Pro 2049 skidded on a waterlogged pothole and hit the road divider.",
+  "parties": [
+    {
+      "fullName": "Jagadish Bhattathiri",
+      "phone": "+91 98187 10000",
+      "city": "Lucknow",
+      "drivingLicenceNo": "UP32 20050187000",
+      "drivingLicenceValidUntil": "2026-05-29"
+    },
+    {
+      "fullName": "Achalesvara Adiga",
+      "phone": "+91 98187 10004",
+      "city": "Lucknow"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "UP 32 NB 1870",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2021,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98187 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98187 10000",
+      "role": "Driver",
+      "vehiclePlate": "UP 32 NB 1870",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
+    },
+    {
+      "partyPhone": "+91 98187 10004",
+      "role": "Witness",
+      "statement": "Many vehicles were slipping at that pothole since morning."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018728",
+    "holderPhone": "+91 98187 10000",
+    "vehiclePlate": "UP 32 NB 1870",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-05",
+    "endDate": "2027-05-04"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260626-001",
+      "claimantPhone": "+91 98187 10000",
+      "claimedAmount": 215000,
+      "damageNotes": "Front bumper torn, lower grille broken, front right wheel rim bent.",
+      "filedAt": "2026-06-26T12:14:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-26T12:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-29T13:45:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-04T14:00:00+05:30",
+          "changedBy": "officer.rahul",
+          "reason": "Driver's licence had expired on the accident date."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-07-08T14:21:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
+}

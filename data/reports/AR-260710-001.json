@@ -1,67 +1,79 @@
 {
   "accidentNumber": "AR-260710-001",
-  "accidentAt": "2026-07-09T00:41:00+05:30",
-  "reportedAt": "2026-07-10T10:41:00+05:30",
+  "accidentAt": "2026-07-06T13:24:00+05:30",
+  "reportedAt": "2026-07-10T13:24:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
   "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Goregaon, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Goregaon, Mumbai; the insured Honda Activa 6G went into an unmarked pothole at night and lost control.",
+  "policeReportSummary": "Traffic police attended the spot at Goregaon. Breath analyser test of the insured driver was positive (114 mg/100 ml).",
   "parties": [
     {
-      "fullName": "Tej Rana",
-      "phone": "+91 98111 10000",
+      "fullName": "Mahesh Desai",
+      "phone": "+91 98164 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20120111000",
-      "drivingLicenceValidUntil": "2033-08-25"
-    },
-    {
-      "fullName": "Balamani Jha",
-      "phone": "+91 98111 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20110111002",
-      "drivingLicenceValidUntil": "2028-01-24"
+      "drivingLicenceNo": "MH47 20050164000",
+      "drivingLicenceValidUntil": "2037-12-05"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 ML 1110",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2018,
+      "plateNo": "MH 01 LK 1640",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2022,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98111 10000"
-    },
-    {
-      "plateNo": "MH 03 XH 1112",
-      "make": "Maruti Suzuki",
-      "model": "Baleno",
-      "manufacturingYear": 2018,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98111 10002"
+      "ownerPhone": "+91 98164 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98111 10000",
+      "partyPhone": "+91 98164 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 ML 1110",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
-    },
-    {
-      "partyPhone": "+91 98111 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 XH 1112",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "MH 01 LK 1640",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-011126",
-    "holderPhone": "+91 98111 10000",
-    "vehiclePlate": "MH 47 ML 1110",
+    "policyNumber": "CLP-2026-016443",
+    "holderPhone": "+91 98164 10000",
+    "vehiclePlate": "MH 01 LK 1640",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-09",
-    "endDate": "2026-11-08"
+    "startDate": "2026-06-11",
+    "endDate": "2027-06-10"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260711-001",
+      "claimantPhone": "+91 98164 10000",
+      "claimedAmount": 14000,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-07-11T13:43:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-11T13:43:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-12T14:04:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-27T15:21:00+05:30",
+          "changedBy": "officer.joseph",
+          "reason": "Police report records that the insured driver was under the influence of alcohol."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-08-10T16:10:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
 }

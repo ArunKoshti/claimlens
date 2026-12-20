@@ -1,31 +1,31 @@
 {
   "accidentNumber": "AR-261026-001",
-  "accidentAt": "2026-10-26T00:55:00+05:30",
-  "reportedAt": "2026-10-26T02:38:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Honda Activa 6G behind failed to stop in time and rear-ended the insured Kia Seltos.",
+  "accidentAt": "2026-10-26T15:55:00+05:30",
+  "reportedAt": "2026-10-26T17:38:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Karol Bagh",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Karol Bagh main road, Delhi: the insured Kia Seltos and a Honda Activa 6G collided while changing lanes. Both drivers blame each other.",
   "parties": [
     {
       "fullName": "Harita Desai",
       "phone": "+91 98174 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20170174000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20170174000",
       "drivingLicenceValidUntil": "2030-09-07"
     },
     {
       "fullName": "Chandrakin Saini",
       "phone": "+91 98174 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20150174002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20150174002",
       "drivingLicenceValidUntil": "2036-05-12"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 XV 1740",
+      "plateNo": "DL 04 XV 1740",
       "make": "Kia",
       "model": "Seltos",
       "manufacturingYear": 2025,
@@ -33,7 +33,7 @@
       "ownerPhone": "+91 98174 10000"
     },
     {
-      "plateNo": "MH 03 RM 1742",
+      "plateNo": "DL 08 RM 1742",
       "make": "Honda",
       "model": "Activa 6G",
       "manufacturingYear": 2017,
@@ -45,20 +45,20 @@
     {
       "partyPhone": "+91 98174 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 XV 1740",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "DL 04 XV 1740",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
     },
     {
       "partyPhone": "+91 98174 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 RM 1742",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "DL 08 RM 1742",
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
     }
   ],
   "policy": {
     "policyNumber": "CLP-2025-017469",
     "holderPhone": "+91 98174 10000",
-    "vehiclePlate": "MH 02 XV 1740",
+    "vehiclePlate": "DL 04 XV 1740",
     "coverType": "ThirdParty",
     "startDate": "2025-12-11",
     "endDate": "2026-12-10"

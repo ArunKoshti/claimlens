@@ -1,0 +1,89 @@
+{
+  "accidentNumber": "AR-260720-001",
+  "accidentAt": "2026-07-19T12:22:00+05:30",
+  "reportedAt": "2026-07-20T17:22:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Powai",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Bajaj Pulsar 150 was parked outside a shop in Powai, Mumbai. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 2915/2026 registered at Powai police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Bhuvanesh Trivedi",
+      "phone": "+91 98175 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20110175000",
+      "drivingLicenceValidUntil": "2037-06-24"
+    },
+    {
+      "fullName": "Draupadi Panicker",
+      "phone": "+91 98175 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 GY 1750",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98175 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98175 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 GY 1750",
+      "statement": "बाज़ार से वापस आया तो साइड दबी हुई थी, कोई बताकर नहीं गया।"
+    },
+    {
+      "partyPhone": "+91 98175 10004",
+      "role": "Witness",
+      "statement": "A white tempo hit the vehicle while reversing and drove away quickly."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017581",
+    "holderPhone": "+91 98175 10000",
+    "vehiclePlate": "MH 02 GY 1750",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-08",
+    "endDate": "2026-08-07"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260724-003",
+      "claimantPhone": "+91 98175 10000",
+      "claimedAmount": 4500,
+      "damageNotes": "Side panel cracked, mirror broken, side stand bent.",
+      "filedAt": "2026-07-24T16:30:00+05:30",
+      "approvedAmount": 3600,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-24T16:30:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-27T16:57:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-02T17:52:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-05T16:04:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

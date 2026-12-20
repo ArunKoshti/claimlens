@@ -1,0 +1,110 @@
+{
+  "accidentNumber": "AR-260908-002",
+  "accidentAt": "2026-09-08T18:41:00+05:30",
+  "reportedAt": "2026-09-08T23:52:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Saket",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Saket main road, Delhi: the insured Hero Splendor Plus and a Honda Activa 6G collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "Complaint recorded at Saket police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Dhara Ahuja",
+      "phone": "+91 98133 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20050133000",
+      "drivingLicenceValidUntil": "2034-12-02"
+    },
+    {
+      "fullName": "Anasooya Nehru",
+      "phone": "+91 98133 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20140133002",
+      "drivingLicenceValidUntil": "2033-11-26"
+    },
+    {
+      "fullName": "Hiranmaya Butt",
+      "phone": "+91 98011 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 04 JA 1330",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98133 10000"
+    },
+    {
+      "plateNo": "DL 04 GW 1332",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98133 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98133 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 04 JA 1330",
+      "statement": "दूसरी गाड़ी ने बिना इंडिकेटर दिए लेन बदली और साइड में टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98133 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 04 GW 1332",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "Both vehicles were moving fast; I could not see who moved first."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-013353",
+    "holderPhone": "+91 98133 10000",
+    "vehiclePlate": "DL 04 JA 1330",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-28",
+    "endDate": "2027-04-27"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260911-002",
+      "claimantPhone": "+91 98133 10000",
+      "claimedAmount": 13000,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-09-11T13:55:00+05:30",
+      "approvedAmount": 11800,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-11T13:55:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-13T14:09:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-16T15:49:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-25T17:10:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

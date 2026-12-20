@@ -1,68 +1,99 @@
 {
   "accidentNumber": "AR-260813-001",
-  "accidentAt": "2026-08-13T00:49:00+05:30",
-  "reportedAt": "2026-08-13T03:36:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Mahindra XUV700.",
+  "accidentAt": "2026-08-13T07:27:00+05:30",
+  "reportedAt": "2026-08-13T12:24:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "C-Scheme",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the C-Scheme main road, Jaipur: the insured Royal Enfield Classic 350 and a Eicher Pro 2049 collided while changing lanes. Both drivers blame each other.",
   "parties": [
     {
-      "fullName": "Devasree Deshpande",
-      "phone": "+91 98022 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20080022000",
-      "drivingLicenceValidUntil": "2029-05-09"
+      "fullName": "Chandraswaroopa Banerjee",
+      "phone": "+91 98106 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20220106000",
+      "drivingLicenceValidUntil": "2039-02-22"
     },
     {
-      "fullName": "Draupadi Kaul",
-      "phone": "+91 98022 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20090022002",
-      "drivingLicenceValidUntil": "2035-07-02"
+      "fullName": "Umang Adiga",
+      "phone": "+91 98106 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20130106002",
+      "drivingLicenceValidUntil": "2037-01-21"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 AR 0220",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98022 10000"
+      "plateNo": "RJ 45 NU 1060",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98106 10000"
     },
     {
-      "plateNo": "MH 03 XJ 0222",
+      "plateNo": "RJ 45 SE 1062",
       "make": "Eicher",
       "model": "Pro 2049",
-      "manufacturingYear": 2014,
+      "manufacturingYear": 2012,
       "vehicleType": "Commercial",
-      "ownerPhone": "+91 98022 10002"
+      "ownerPhone": "+91 98106 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98022 10000",
+      "partyPhone": "+91 98106 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 AR 0220",
-      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "RJ 45 NU 1060",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
     },
     {
-      "partyPhone": "+91 98022 10002",
+      "partyPhone": "+91 98106 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 XJ 0222",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "RJ 45 SE 1062",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-002252",
-    "holderPhone": "+91 98022 10000",
-    "vehiclePlate": "MH 02 AR 0220",
+    "policyNumber": "CLP-2026-010612",
+    "holderPhone": "+91 98106 10000",
+    "vehiclePlate": "RJ 45 NU 1060",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-24",
-    "endDate": "2027-07-23"
+    "startDate": "2026-03-07",
+    "endDate": "2027-03-06"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260819-001",
+      "claimantPhone": "+91 98106 10000",
+      "claimedAmount": 13500,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-08-19T13:43:00+05:30",
+      "approvedAmount": 10400,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-19T13:43:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-22T15:22:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-29T16:19:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-04T17:42:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

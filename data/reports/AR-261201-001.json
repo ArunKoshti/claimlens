@@ -1,79 +1,68 @@
 {
   "accidentNumber": "AR-261201-001",
-  "accidentAt": "2026-12-01T00:02:00+05:30",
-  "reportedAt": "2026-12-01T20:02:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Insured Ashok Leyland Dost was waiting at the traffic signal near Andheri East, Mumbai when a Tata Ace hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Andheri East police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-12-01T11:58:00+05:30",
+  "reportedAt": "2026-12-01T15:37:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Mansarovar",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Mansarovar, Jaipur. The insured TVS Jupiter skidded on a waterlogged pothole and hit the road divider.",
+  "policeReportSummary": "Complaint recorded at Mansarovar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Vaishnavi Nayar",
-      "phone": "+91 98085 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20140085000",
-      "drivingLicenceValidUntil": "2040-06-18"
-    },
-    {
-      "fullName": "Rajan Patil",
-      "phone": "+91 98085 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20150085002",
-      "drivingLicenceValidUntil": "2029-07-22"
-    },
-    {
-      "fullName": "Rajinder Ahluwalia",
-      "phone": "+91 98085 10004",
-      "city": "Mumbai"
+      "fullName": "Aditeya Patil",
+      "phone": "+91 98096 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20060096000",
+      "drivingLicenceValidUntil": "2036-02-15"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 KZ 0850",
-      "make": "Ashok Leyland",
-      "model": "Dost",
-      "manufacturingYear": 2012,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98085 10000"
-    },
-    {
-      "plateNo": "MH 47 VD 0852",
-      "make": "Tata",
-      "model": "Ace",
-      "manufacturingYear": 2010,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98085 10002"
+      "plateNo": "RJ 14 SL 0960",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98096 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98085 10000",
+      "partyPhone": "+91 98096 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 KZ 0850",
-      "injuryNotes": "Minor bruises on the left arm; first aid given at Sanjeevani Multispeciality.",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
-    },
-    {
-      "partyPhone": "+91 98085 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 VD 0852",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98085 10004",
-      "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+      "vehiclePlate": "RJ 14 SL 0960",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-008551",
-    "holderPhone": "+91 98085 10000",
-    "vehiclePlate": "MH 01 KZ 0850",
-    "coverType": "ThirdParty",
-    "startDate": "2026-04-18",
-    "endDate": "2027-04-17"
+    "policyNumber": "CLP-2026-009682",
+    "holderPhone": "+91 98096 10000",
+    "vehiclePlate": "RJ 14 SL 0960",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-03",
+    "endDate": "2027-03-02"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261202-001",
+      "claimantPhone": "+91 98096 10000",
+      "claimedAmount": 9000,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-12-02T15:49:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-12-02T15:49:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-12-03T16:28:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
 }

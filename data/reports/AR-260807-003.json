@@ -1,0 +1,109 @@
+{
+  "accidentNumber": "AR-260807-003",
+  "accidentAt": "2026-08-07T12:38:00+05:30",
+  "reportedAt": "2026-08-07T16:30:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Rohini",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Rohini stretch in Delhi; the Ashok Leyland Dost behind failed to stop in time and rear-ended the insured Mahindra Scorpio-N.",
+  "parties": [
+    {
+      "fullName": "Daiwik Bhattathiri",
+      "phone": "+91 98064 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20060064000",
+      "drivingLicenceValidUntil": "2027-10-15"
+    },
+    {
+      "fullName": "Swapnil Johar",
+      "phone": "+91 98064 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20220064002",
+      "drivingLicenceValidUntil": "2037-02-19"
+    },
+    {
+      "fullName": "Sudeva Gandhi",
+      "phone": "+91 98064 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 04 GE 0640",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98064 10000"
+    },
+    {
+      "plateNo": "DL 03 XK 0642",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2018,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98064 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98064 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 04 GE 0640",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98064 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 03 XK 0642",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98064 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006421",
+    "holderPhone": "+91 98064 10000",
+    "vehiclePlate": "DL 04 GE 0640",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-06",
+    "endDate": "2027-04-05"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260807-003",
+      "claimantPhone": "+91 98064 10000",
+      "claimedAmount": 59500,
+      "damageNotes": "Rear bumper cracked, boot lid dented, left tail lamp broken.",
+      "filedAt": "2026-08-07T18:14:00+05:30",
+      "approvedAmount": 51400,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-07T18:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-12T11:24:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-23T12:53:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-31T14:31:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

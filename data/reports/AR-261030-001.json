@@ -1,12 +1,12 @@
 {
   "accidentNumber": "AR-261030-001",
-  "accidentAt": "2026-10-30T00:11:00+05:30",
-  "reportedAt": "2026-10-30T01:06:00+05:30",
+  "accidentAt": "2026-10-30T20:11:00+05:30",
+  "reportedAt": "2026-10-30T21:06:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
   "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Dadar main road, Mumbai: the insured Hero Splendor Plus and a Eicher Pro 2049 collided while changing lanes. Both drivers blame each other.",
   "parties": [
     {
       "fullName": "Swami Rana",
@@ -46,22 +46,37 @@
       "partyPhone": "+91 98092 10000",
       "role": "Driver",
       "vehiclePlate": "MH 01 DX 0920",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
     },
     {
       "partyPhone": "+91 98092 10002",
       "role": "ThirdParty",
       "vehiclePlate": "MH 47 CP 0922",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-009250",
+    "policyNumber": "CLP-2025-009268",
     "holderPhone": "+91 98092 10000",
     "vehiclePlate": "MH 01 DX 0920",
     "coverType": "Comprehensive",
-    "startDate": "2026-03-09",
-    "endDate": "2027-03-08"
+    "startDate": "2025-12-27",
+    "endDate": "2026-12-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261103-003",
+      "claimantPhone": "+91 98092 10000",
+      "claimedAmount": 14000,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-11-03T16:01:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-03T16:01:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

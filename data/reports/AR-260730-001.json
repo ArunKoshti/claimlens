@@ -1,81 +1,84 @@
 {
   "accidentNumber": "AR-260730-001",
-  "accidentAt": "2026-07-28T00:35:00+05:30",
-  "reportedAt": "2026-07-30T03:35:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Andheri East, Mumbai when a Toyota Innova Crysta hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Andheri East police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-07-28T09:35:00+05:30",
+  "reportedAt": "2026-07-30T12:35:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Navrangpura",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Navrangpura, Ahmedabad; the insured Hero Splendor Plus went into an unmarked pothole at night and lost control.",
   "parties": [
     {
       "fullName": "Dinesh Dutta",
       "phone": "+91 98113 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20180113000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20180113000",
       "drivingLicenceValidUntil": "2034-01-04"
     },
     {
       "fullName": "Mayoor Pothuvaal",
       "phone": "+91 98113 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20200113001",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20200113001",
       "drivingLicenceValidUntil": "2031-12-13"
     },
     {
-      "fullName": "Vidhya Sinha",
-      "phone": "+91 98113 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20210113002",
-      "drivingLicenceValidUntil": "2040-12-26"
+      "fullName": "Yoginder Varman",
+      "phone": "+91 98113 10004",
+      "city": "Ahmedabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 GT 1130",
+      "plateNo": "GJ 27 GT 1130",
       "make": "Hero",
       "model": "Splendor Plus",
       "manufacturingYear": 2025,
       "vehicleType": "TwoWheeler",
       "ownerPhone": "+91 98113 10000"
-    },
-    {
-      "plateNo": "MH 01 TY 1132",
-      "make": "Toyota",
-      "model": "Innova Crysta",
-      "manufacturingYear": 2010,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98113 10002"
     }
   ],
   "involvements": [
     {
       "partyPhone": "+91 98113 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 47 GT 1130",
+      "vehiclePlate": "GJ 27 GT 1130",
       "injuryNotes": "Head injury; admitted to Shanti Memorial Hospital for 2 days for observation.",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "statement": "बहुत बारिश हो रही थी, गड्ढा पानी से भरा था, दिखा ही नहीं।"
     },
     {
       "partyPhone": "+91 98113 10000",
       "role": "Owner",
-      "vehiclePlate": "MH 47 GT 1130"
+      "vehiclePlate": "GJ 27 GT 1130"
     },
     {
-      "partyPhone": "+91 98113 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 TY 1132",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "partyPhone": "+91 98113 10004",
+      "role": "Witness",
+      "statement": "सुबह से उस गड्ढे पर कई गाड़ियाँ फिसल रही थीं।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-011314",
+    "policyNumber": "CLP-2025-011392",
     "holderPhone": "+91 98113 10000",
-    "vehiclePlate": "MH 47 GT 1130",
+    "vehiclePlate": "GJ 27 GT 1130",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-30",
-    "endDate": "2027-04-29"
+    "startDate": "2025-08-25",
+    "endDate": "2026-08-24"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260731-001",
+      "claimantPhone": "+91 98113 10000",
+      "claimedAmount": 56500,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-07-31T14:05:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-31T14:05:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

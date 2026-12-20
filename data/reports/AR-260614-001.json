@@ -1,67 +1,105 @@
 {
   "accidentNumber": "AR-260614-001",
-  "accidentAt": "2026-06-12T00:58:00+05:30",
-  "reportedAt": "2026-06-14T23:58:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "accidentAt": "2026-06-13T09:51:00+05:30",
+  "reportedAt": "2026-06-14T09:51:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Kukatpally",
+  "scenario": "WrongSide",
+  "description": "A Mahindra Scorpio-N coming on the wrong side of the Kukatpally flyover, Hyderabad hit the insured Tata Punch head-on at low speed.",
   "parties": [
     {
-      "fullName": "Gati Iyer",
-      "phone": "+91 98067 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20070067000",
-      "drivingLicenceValidUntil": "2035-11-12"
+      "fullName": "Adityanandana Nehru",
+      "phone": "+91 98139 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS10 20050139000",
+      "drivingLicenceValidUntil": "2026-01-26"
     },
     {
-      "fullName": "Kama Dubashi",
-      "phone": "+91 98067 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20060067002",
-      "drivingLicenceValidUntil": "2034-05-21"
+      "fullName": "Anilaabh Gandhi",
+      "phone": "+91 98139 10002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS10 20110139002",
+      "drivingLicenceValidUntil": "2028-07-18"
+    },
+    {
+      "fullName": "Adityanandana Shah",
+      "phone": "+91 98139 10004",
+      "city": "Hyderabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 LP 0670",
+      "plateNo": "TS 09 DG 1390",
       "make": "Tata",
       "model": "Punch",
-      "manufacturingYear": 2021,
+      "manufacturingYear": 2019,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98067 10000"
+      "ownerPhone": "+91 98139 10000"
     },
     {
-      "plateNo": "MH 01 AX 0672",
+      "plateNo": "TS 09 SX 1392",
       "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2019,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98067 10002"
+      "model": "Scorpio-N",
+      "manufacturingYear": 2012,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98139 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98067 10000",
+      "partyPhone": "+91 98139 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 LP 0670",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "TS 09 DG 1390",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Lifeline Trauma Centre.",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
     },
     {
-      "partyPhone": "+91 98067 10002",
+      "partyPhone": "+91 98139 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 AX 0672",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "TS 09 SX 1392",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
+    },
+    {
+      "partyPhone": "+91 98139 10004",
+      "role": "Witness",
+      "statement": "गाड़ी साफ़ उलटी तरफ़ थी, यहाँ ऐसा अक्सर होता है।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-006749",
-    "holderPhone": "+91 98067 10000",
-    "vehiclePlate": "MH 03 LP 0670",
-    "coverType": "ThirdParty",
-    "startDate": "2025-12-23",
-    "endDate": "2026-12-22"
+    "policyNumber": "CLP-2025-013915",
+    "holderPhone": "+91 98139 10000",
+    "vehiclePlate": "TS 09 DG 1390",
+    "coverType": "Comprehensive",
+    "startDate": "2025-09-19",
+    "endDate": "2026-09-18"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260617-001",
+      "claimantPhone": "+91 98139 10000",
+      "claimedAmount": 53000,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-06-17T13:44:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-17T13:44:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-19T15:14:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-01T16:20:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Driver's licence had expired on the accident date."
+        }
+      ]
+    }
+  ]
 }

@@ -1,77 +1,110 @@
 {
   "accidentNumber": "AR-260907-001",
-  "accidentAt": "2026-09-07T00:45:00+05:30",
-  "reportedAt": "2026-09-07T02:17:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
+  "accidentAt": "2026-09-07T20:25:00+05:30",
+  "reportedAt": "2026-09-07T21:30:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Electronic City",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
+  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Electronic City, Bengaluru when a Maruti Suzuki Baleno hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Electronic City police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Balgopal Varma",
-      "phone": "+91 98004 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20200004000",
-      "drivingLicenceValidUntil": "2038-10-02"
+      "fullName": "Chandani Banerjee",
+      "phone": "+91 98068 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20190068000",
+      "drivingLicenceValidUntil": "2028-07-01"
     },
     {
-      "fullName": "Gudakesa Sharma",
-      "phone": "+91 98004 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20200004002",
-      "drivingLicenceValidUntil": "2039-01-05"
+      "fullName": "Adityanandana Kocchar",
+      "phone": "+91 98068 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20130068002",
+      "drivingLicenceValidUntil": "2037-10-22"
     },
     {
-      "fullName": "Priyala Nayar",
-      "phone": "+91 98004 10004",
-      "city": "Mumbai"
+      "fullName": "Abhaidev Johar",
+      "phone": "+91 98068 10004",
+      "city": "Bengaluru"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 BF 0040",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2014,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98004 10000"
+      "plateNo": "KA 05 WT 0680",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98068 10000"
     },
     {
-      "plateNo": "MH 01 GS 0042",
+      "plateNo": "KA 05 BT 0682",
       "make": "Maruti Suzuki",
       "model": "Baleno",
-      "manufacturingYear": 2020,
+      "manufacturingYear": 2013,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98004 10002"
+      "ownerPhone": "+91 98068 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98004 10000",
+      "partyPhone": "+91 98068 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 BF 0040",
+      "vehiclePlate": "KA 05 WT 0680",
       "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
-      "partyPhone": "+91 98004 10002",
+      "partyPhone": "+91 98068 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 GS 0042",
+      "vehiclePlate": "KA 05 BT 0682",
       "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
     },
     {
-      "partyPhone": "+91 98004 10004",
+      "partyPhone": "+91 98068 10004",
       "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-000430",
-    "holderPhone": "+91 98004 10000",
-    "vehiclePlate": "MH 47 BF 0040",
+    "policyNumber": "CLP-2025-006826",
+    "holderPhone": "+91 98068 10000",
+    "vehiclePlate": "KA 05 WT 0680",
     "coverType": "Comprehensive",
-    "startDate": "2026-06-28",
-    "endDate": "2027-06-27"
+    "startDate": "2025-12-30",
+    "endDate": "2026-12-29"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260911-001",
+      "claimantPhone": "+91 98068 10000",
+      "claimedAmount": 22500,
+      "damageNotes": "Rear mudguard broken, number plate bent, tail lamp cracked.",
+      "filedAt": "2026-09-11T12:39:00+05:30",
+      "approvedAmount": 19900,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-11T12:39:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-16T14:06:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-20T16:01:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-22T17:28:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

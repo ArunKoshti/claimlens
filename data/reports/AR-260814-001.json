@@ -1,67 +1,99 @@
 {
   "accidentNumber": "AR-260814-001",
-  "accidentAt": "2026-08-14T00:42:00+05:30",
-  "reportedAt": "2026-08-14T22:42:00+05:30",
-  "city": "Mumbai",
+  "accidentAt": "2026-08-06T19:19:00+05:30",
+  "reportedAt": "2026-08-14T23:19:00+05:30",
+  "city": "Pune",
   "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Honda Activa 6G behind failed to stop in time and rear-ended the insured Suzuki Access 125.",
+  "area": "Shivajinagar",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Shivajinagar main road, Pune: the insured Toyota Innova Crysta and a Hyundai i20 collided while changing lanes. Both drivers blame each other.",
   "parties": [
     {
-      "fullName": "Brajesh Ahuja",
-      "phone": "+91 98053 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20140053000",
-      "drivingLicenceValidUntil": "2031-01-19"
+      "fullName": "Tej Ganaka",
+      "phone": "+91 98118 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20070118000",
+      "drivingLicenceValidUntil": "2034-03-24"
     },
     {
-      "fullName": "Devangana Iyengar",
-      "phone": "+91 98053 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20210053002",
-      "drivingLicenceValidUntil": "2038-09-11"
+      "fullName": "Tanushree Kapoor",
+      "phone": "+91 98118 10002",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20210118002",
+      "drivingLicenceValidUntil": "2039-01-01"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 AT 0530",
-      "make": "Suzuki",
-      "model": "Access 125",
-      "manufacturingYear": 2014,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98053 10000"
+      "plateNo": "MH 12 JD 1180",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98118 10000"
     },
     {
-      "plateNo": "MH 02 KG 0532",
-      "make": "Honda",
-      "model": "Activa 6G",
-      "manufacturingYear": 2026,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98053 10002"
+      "plateNo": "MH 12 CG 1182",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98118 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98053 10000",
+      "partyPhone": "+91 98118 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 AT 0530",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "MH 12 JD 1180",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
     },
     {
-      "partyPhone": "+91 98053 10002",
+      "partyPhone": "+91 98118 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 KG 0532",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "MH 12 CG 1182",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-005319",
-    "holderPhone": "+91 98053 10000",
-    "vehiclePlate": "MH 01 AT 0530",
+    "policyNumber": "CLP-2026-011841",
+    "holderPhone": "+91 98118 10000",
+    "vehiclePlate": "MH 12 JD 1180",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-10",
-    "endDate": "2027-07-09"
+    "startDate": "2026-03-27",
+    "endDate": "2027-03-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260820-002",
+      "claimantPhone": "+91 98118 10000",
+      "claimedAmount": 85000,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-08-20T16:49:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-20T16:49:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-22T17:04:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-06T14:27:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Accident was reported to the insurer too late for a spot survey."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-09-20T15:17:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

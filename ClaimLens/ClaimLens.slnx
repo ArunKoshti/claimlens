@@ -1,6 +1,8 @@
 <Solution>
+  <Project Path="ClaimLens.AppHost/ClaimLens.AppHost.csproj" />
   <Project Path="ClaimLens.Claims.Api/ClaimLens.Claims.Api.csproj" />
-  <Project Path="D:/Projects/ClaimLens/ClaimLens/ClaimLens.AppHost/ClaimLens.AppHost.csproj" />
-  <Project Path="D:/Projects/ClaimLens/ClaimLens/ClaimLens.Domain/ClaimLens.Domain.csproj" />
-  <Project Path="D:/Projects/ClaimLens/ClaimLens/ClaimLens.ServiceDefaults/ClaimLens.ServiceDefaults.csproj" />
+  <Project Path="ClaimLens.DataGenerator/ClaimLens.DataGenerator.csproj" Id="9302f782-b726-468e-aea2-10bbd7465197" />
+  <Project Path="ClaimLens.Domain/ClaimLens.Domain.csproj" />
+  <Project Path="ClaimLens.SeedData/ClaimLens.SeedData.csproj" Id="e36eab66-09e8-4954-88e5-da3b34df0dd3" />
+  <Project Path="ClaimLens.ServiceDefaults/ClaimLens.ServiceDefaults.csproj" />
 </Solution>

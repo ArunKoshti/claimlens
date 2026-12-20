@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260621-002",
+  "accidentAt": "2026-06-21T11:43:00+05:30",
+  "reportedAt": "2026-06-21T15:11:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Behala",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Behala, Kolkata shows a tempo reversing into the parked insured Tata Nexon at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 1932/2026 registered at Behala police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Agnimitra Abbott",
+      "phone": "+91 98103 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20150103000",
+      "drivingLicenceValidUntil": "2039-04-02"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 20 PD 1200",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98103 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98103 10000",
+      "role": "Driver",
+      "vehiclePlate": "WB 20 PD 1200",
+      "statement": "I came back from the market and found the side damaged. Nobody left a note."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-012034",
+    "holderPhone": "+91 98103 10000",
+    "vehiclePlate": "WB 20 PD 1200",
+    "coverType": "ThirdParty",
+    "startDate": "2025-11-06",
+    "endDate": "2026-11-05"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260623-002",
+      "claimantPhone": "+91 98103 10000",
+      "claimedAmount": 86000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-06-23T16:12:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-23T16:12:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-27T17:14:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-01T15:04:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Policy is third-party only; own damage is not covered."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-07-07T16:40:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

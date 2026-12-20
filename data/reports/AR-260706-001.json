@@ -1,80 +1,90 @@
 {
   "accidentNumber": "AR-260706-001",
-  "accidentAt": "2026-07-06T00:01:00+05:30",
-  "reportedAt": "2026-07-06T05:35:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "accidentAt": "2026-07-06T18:42:00+05:30",
+  "reportedAt": "2026-07-06T22:20:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Electronic City",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Electronic City bus stop, Bengaluru was hit by the insured Honda Activa 6G and taken to hospital.",
+  "policeReportSummary": "FIR No. 1224/2026 registered at Electronic City police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Devadatt Dwivedi",
-      "phone": "+91 98018 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20130018000",
-      "drivingLicenceValidUntil": "2028-07-23"
+      "fullName": "Bala Mahajan",
+      "phone": "+91 98053 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20100053000",
+      "drivingLicenceValidUntil": "2027-08-15"
     },
     {
-      "fullName": "Devdan Kaniyar",
-      "phone": "+91 98018 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20080018001",
-      "drivingLicenceValidUntil": "2033-09-27"
-    },
-    {
-      "fullName": "Sanya Butt",
-      "phone": "+91 98018 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20220018002",
-      "drivingLicenceValidUntil": "2027-07-16"
+      "fullName": "Prasanna Bharadwaj",
+      "phone": "+91 98053 10003",
+      "city": "Bengaluru"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 MB 0180",
-      "make": "Hero",
-      "model": "Splendor Plus",
-      "manufacturingYear": 2021,
+      "plateNo": "KA 01 TE 0530",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2026,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98018 10000"
-    },
-    {
-      "plateNo": "MH 02 RG 0182",
-      "make": "Kia",
-      "model": "Seltos",
-      "manufacturingYear": 2021,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98018 10002"
+      "ownerPhone": "+91 98053 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98018 10001",
+      "partyPhone": "+91 98053 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 MB 0180",
-      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "KA 01 TE 0530",
+      "statement": "Woh do buson ke beech se achanak road cross karne lage, main ruk nahi paaya."
     },
     {
-      "partyPhone": "+91 98018 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 01 MB 0180"
-    },
-    {
-      "partyPhone": "+91 98018 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 RG 0182",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98053 10003",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at City Care Hospital.",
+      "statement": "मैं ज़ेबरा क्रॉसिंग पर था, गाड़ी तेज़ आई।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-001812",
-    "holderPhone": "+91 98018 10000",
-    "vehiclePlate": "MH 01 MB 0180",
+    "policyNumber": "CLP-2026-005345",
+    "holderPhone": "+91 98053 10000",
+    "vehiclePlate": "KA 01 TE 0530",
     "coverType": "Comprehensive",
-    "startDate": "2025-08-22",
-    "endDate": "2026-08-21"
+    "startDate": "2026-03-07",
+    "endDate": "2027-03-06"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260709-001",
+      "claimantPhone": "+91 98053 10000",
+      "claimedAmount": 18500,
+      "damageNotes": "Front mudguard broken, headlamp cracked.",
+      "filedAt": "2026-07-09T17:00:00+05:30",
+      "surveyorNotes": "Rust and old paint repair found on the damaged panel; the damage is older than the reported accident.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-09T17:00:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-13T10:36:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-17T11:51:00+05:30",
+          "changedBy": "surveyor.anand",
+          "reason": "Surveyor found that the damage is older than the reported accident."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-08-01T12:03:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
 }

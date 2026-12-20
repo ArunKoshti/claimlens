@@ -1,0 +1,104 @@
+{
+  "accidentNumber": "AR-261118-001",
+  "accidentAt": "2026-11-16T16:17:00+05:30",
+  "reportedAt": "2026-11-18T19:17:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Saket",
+  "scenario": "WrongSide",
+  "description": "A Eicher Pro 2049 coming on the wrong side of the Saket flyover, Delhi hit the insured Maruti Suzuki Baleno head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Guru Chattopadhyay",
+      "phone": "+91 98033 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20220033000",
+      "drivingLicenceValidUntil": "2037-11-02"
+    },
+    {
+      "fullName": "Balamani Patil",
+      "phone": "+91 98033 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20050033002",
+      "drivingLicenceValidUntil": "2034-07-20"
+    },
+    {
+      "fullName": "Hiranmaya Butt",
+      "phone": "+91 98011 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 04 RG 0330",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98033 10000"
+    },
+    {
+      "plateNo": "DL 09 HN 0332",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2022,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98033 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98033 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 04 RG 0330",
+      "statement": "दूसरी गाड़ी यू-टर्न बचाने के लिए उलटी तरफ़ से आ रही थी।"
+    },
+    {
+      "partyPhone": "+91 98033 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 09 HN 0332",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "The vehicle was clearly on the wrong side; this happens here often."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003325",
+    "holderPhone": "+91 98033 10000",
+    "vehiclePlate": "DL 04 RG 0330",
+    "coverType": "Comprehensive",
+    "startDate": "2026-09-20",
+    "endDate": "2027-09-19"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261123-001",
+      "claimantPhone": "+91 98033 10000",
+      "claimedAmount": 43000,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-11-23T13:28:00+05:30",
+      "approvedAmount": 31700,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-23T13:28:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-25T14:17:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-28T14:39:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
+}

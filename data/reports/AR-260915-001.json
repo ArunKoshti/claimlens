@@ -1,31 +1,32 @@
 {
   "accidentNumber": "AR-260915-001",
-  "accidentAt": "2026-09-15T00:34:00+05:30",
-  "reportedAt": "2026-09-15T03:11:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Dzire behind failed to stop in time and rear-ended the insured TVS Jupiter.",
+  "accidentAt": "2026-09-15T17:34:00+05:30",
+  "reportedAt": "2026-09-15T20:11:00+05:30",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "area": "Alambagh",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Alambagh junction, Lucknow, a Honda Activa 6G cut in front of the insured TVS Jupiter. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1794/2026 registered at Alambagh police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
       "fullName": "Vijay Tagore",
       "phone": "+91 98046 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20170046000",
+      "city": "Lucknow",
+      "drivingLicenceNo": "UP32 20170046000",
       "drivingLicenceValidUntil": "2036-02-08"
     },
     {
-      "fullName": "Jagmeet Kaniyar",
+      "fullName": "Mohini Prajapat",
       "phone": "+91 98046 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20110046002",
-      "drivingLicenceValidUntil": "2040-12-06"
+      "city": "Lucknow",
+      "drivingLicenceNo": "UP32 20130046002",
+      "drivingLicenceValidUntil": "2031-12-26"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 HV 0460",
+      "plateNo": "UP 32 HV 0460",
       "make": "TVS",
       "model": "Jupiter",
       "manufacturingYear": 2019,
@@ -33,11 +34,11 @@
       "ownerPhone": "+91 98046 10000"
     },
     {
-      "plateNo": "MH 47 CM 0462",
-      "make": "Maruti Suzuki",
-      "model": "Dzire",
-      "manufacturingYear": 2013,
-      "vehicleType": "Car",
+      "plateNo": "UP 32 XC 0462",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
       "ownerPhone": "+91 98046 10002"
     }
   ],
@@ -45,23 +46,43 @@
     {
       "partyPhone": "+91 98046 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 HV 0460",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "UP 32 HV 0460",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
     },
     {
       "partyPhone": "+91 98046 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 CM 0462",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "UP 32 XC 0462",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
+    },
+    {
+      "partyPhone": "+91 98046 10002",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Shanti Memorial Hospital."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-004694",
+    "policyNumber": "CLP-2026-004645",
     "holderPhone": "+91 98046 10000",
-    "vehiclePlate": "MH 47 HV 0460",
+    "vehiclePlate": "UP 32 HV 0460",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-23",
-    "endDate": "2027-04-22"
+    "startDate": "2026-01-25",
+    "endDate": "2027-01-24"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260923-001",
+      "claimantPhone": "+91 98046 10000",
+      "claimedAmount": 6000,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-09-23T11:27:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-23T11:27:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

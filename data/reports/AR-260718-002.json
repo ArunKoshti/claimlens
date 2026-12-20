@@ -1,0 +1,110 @@
+{
+  "accidentNumber": "AR-260718-002",
+  "accidentAt": "2026-07-18T17:46:00+05:30",
+  "reportedAt": "2026-07-18T20:01:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Tonk Road",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Tonk Road junction, Jaipur, a TVS Jupiter cut in front of the insured Honda Activa 6G. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 677/2026 registered at Tonk Road police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Bhima Prajapat",
+      "phone": "+91 98093 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20060093000",
+      "drivingLicenceValidUntil": "2027-08-09"
+    },
+    {
+      "fullName": "Sanka Joshi",
+      "phone": "+91 98093 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20170093002",
+      "drivingLicenceValidUntil": "2031-10-11"
+    },
+    {
+      "fullName": "Anish Varrier",
+      "phone": "+91 98093 10004",
+      "city": "Jaipur"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "RJ 45 BA 0930",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98093 10000"
+    },
+    {
+      "plateNo": "RJ 14 DK 0932",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98093 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98093 10000",
+      "role": "Driver",
+      "vehiclePlate": "RJ 45 BA 0930",
+      "statement": "Bike achanak left se aayi aur aage ghus gayi, brake lagaya phir bhi lag gayi."
+    },
+    {
+      "partyPhone": "+91 98093 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "RJ 14 DK 0932",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
+    },
+    {
+      "partyPhone": "+91 98093 10002",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Lifeline Trauma Centre for 2 days for observation."
+    },
+    {
+      "partyPhone": "+91 98093 10004",
+      "role": "Witness",
+      "statement": "The bike rider was weaving between vehicles before the junction."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-009393",
+    "holderPhone": "+91 98093 10000",
+    "vehiclePlate": "RJ 45 BA 0930",
+    "coverType": "ThirdParty",
+    "startDate": "2025-12-19",
+    "endDate": "2026-12-18"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260724-001",
+      "claimantPhone": "+91 98093 10000",
+      "claimedAmount": 18500,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-07-24T12:45:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-24T12:45:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-29T14:34:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-08-03T14:51:00+05:30",
+          "changedBy": "surveyor.kavya",
+          "reason": "Policy is third-party only; own damage is not covered."
+        }
+      ]
+    }
+  ]
+}

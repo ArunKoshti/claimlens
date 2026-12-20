@@ -1,0 +1,104 @@
+{
+  "accidentNumber": "AR-261009-001",
+  "accidentAt": "2026-10-07T09:10:00+05:30",
+  "reportedAt": "2026-10-09T11:10:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Hebbal",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Hebbal junction, Bengaluru, a TVS Jupiter cut in front of the insured Maruti Suzuki Swift. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2977/2026 registered at Hebbal police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Deepankar Bhattacharya",
+      "phone": "+91 98121 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20090121000",
+      "drivingLicenceValidUntil": "2036-08-04"
+    },
+    {
+      "fullName": "Garuda Dubashi",
+      "phone": "+91 98121 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20210121002",
+      "drivingLicenceValidUntil": "2027-09-03"
+    },
+    {
+      "fullName": "Divya Kaur",
+      "phone": "+91 98121 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 01 JU 1210",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98121 10000"
+    },
+    {
+      "plateNo": "KA 01 BH 1212",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98121 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98121 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 01 JU 1210",
+      "statement": "Bike achanak left se aayi aur aage ghus gayi, brake lagaya phir bhi lag gayi."
+    },
+    {
+      "partyPhone": "+91 98121 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 01 BH 1212",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
+    },
+    {
+      "partyPhone": "+91 98121 10002",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Lifeline Trauma Centre."
+    },
+    {
+      "partyPhone": "+91 98121 10004",
+      "role": "Witness",
+      "statement": "The bike rider was weaving between vehicles before the junction."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012111",
+    "holderPhone": "+91 98121 10000",
+    "vehiclePlate": "KA 01 JU 1210",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-17",
+    "endDate": "2027-01-16"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261014-001",
+      "claimantPhone": "+91 98121 10000",
+      "claimedAmount": 124000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-10-14T12:02:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-14T12:02:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-17T12:44:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

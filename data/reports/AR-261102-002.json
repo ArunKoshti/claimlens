@@ -1,0 +1,117 @@
+{
+  "accidentNumber": "AR-261102-002",
+  "accidentAt": "2026-11-01T18:58:00+05:30",
+  "reportedAt": "2026-11-02T10:58:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Goregaon",
+  "scenario": "WrongSide",
+  "description": "A Honda Activa 6G coming on the wrong side of the Goregaon flyover, Mumbai hit the insured Bajaj Pulsar 150 head-on at low speed.",
+  "policeReportSummary": "FIR No. 2294/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Chatura Banerjee",
+      "phone": "+91 98125 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20050125000",
+      "drivingLicenceValidUntil": "2037-06-18"
+    },
+    {
+      "fullName": "Anasuya Varrier",
+      "phone": "+91 98125 10001",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20080125001",
+      "drivingLicenceValidUntil": "2037-04-04"
+    },
+    {
+      "fullName": "Aanand Khanna",
+      "phone": "+91 98125 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20060125002",
+      "drivingLicenceValidUntil": "2027-09-05"
+    },
+    {
+      "fullName": "Bhagwati Agarwal",
+      "phone": "+91 98125 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 01 YG 1250",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98125 10000"
+    },
+    {
+      "plateNo": "MH 02 VP 1252",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2010,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98125 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98125 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 01 YG 1250",
+      "statement": "Dusri gaadi U-turn bachane ke liye ulti side se aa rahi thi."
+    },
+    {
+      "partyPhone": "+91 98125 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 01 YG 1250"
+    },
+    {
+      "partyPhone": "+91 98125 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 02 VP 1252",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
+    },
+    {
+      "partyPhone": "+91 98125 10004",
+      "role": "Witness",
+      "statement": "गाड़ी साफ़ उलटी तरफ़ थी, यहाँ ऐसा अक्सर होता है।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012550",
+    "holderPhone": "+91 98125 10000",
+    "vehiclePlate": "MH 01 YG 1250",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-27",
+    "endDate": "2027-02-26"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261106-001",
+      "claimantPhone": "+91 98125 10000",
+      "claimedAmount": 64500,
+      "damageNotes": "Front wheel bent, fork damaged, fuel tank dented.",
+      "filedAt": "2026-11-06T12:35:00+05:30",
+      "approvedAmount": 59900,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-06T12:35:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-09T12:50:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-16T13:09:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
+}

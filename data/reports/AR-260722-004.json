@@ -1,0 +1,80 @@
+{
+  "accidentNumber": "AR-260722-004",
+  "accidentAt": "2026-07-22T17:44:00+05:30",
+  "reportedAt": "2026-07-22T20:14:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Bandra West",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Bandra West, Mumbai; the insured Tata Nexon went into an unmarked pothole at night and lost control.",
+  "policeReportSummary": "Complaint recorded at Bandra West police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Prayag Nehru",
+      "phone": "+91 98062 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20170062000",
+      "drivingLicenceValidUntil": "2040-05-08"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 NY 0620",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98062 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98062 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 NY 0620",
+      "injuryNotes": "Fracture of the left leg; admitted to Lifeline Trauma Centre for surgery.",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006241",
+    "holderPhone": "+91 98062 10000",
+    "vehiclePlate": "MH 02 NY 0620",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-10",
+    "endDate": "2027-05-09"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260727-001",
+      "claimantPhone": "+91 98062 10000",
+      "claimedAmount": 60500,
+      "damageNotes": "Front bumper torn, lower grille broken, front right wheel rim bent.",
+      "filedAt": "2026-07-27T13:18:00+05:30",
+      "approvedAmount": 37100,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-27T13:18:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-31T14:52:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-08T16:34:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-15T16:54:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

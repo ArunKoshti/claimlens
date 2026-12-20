@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260815-003",
+  "accidentAt": "2026-08-15T20:35:00+05:30",
+  "reportedAt": "2026-08-15T21:33:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Mayur Vihar",
+  "scenario": "WrongSide",
+  "description": "A Suzuki Access 125 coming on the wrong side of the Mayur Vihar flyover, Delhi hit the insured Hero Splendor Plus head-on at low speed.",
+  "policeReportSummary": "Complaint recorded at Mayur Vihar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Yogesh Somayaji",
+      "phone": "+91 98084 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20190084000",
+      "drivingLicenceValidUntil": "2032-10-01"
+    },
+    {
+      "fullName": "Suryakantam Varrier",
+      "phone": "+91 98084 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20110084002",
+      "drivingLicenceValidUntil": "2040-03-05"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 03 BW 0840",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98084 10000"
+    },
+    {
+      "plateNo": "DL 03 UZ 0842",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98084 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98084 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 03 BW 0840",
+      "statement": "दूसरी गाड़ी यू-टर्न बचाने के लिए उलटी तरफ़ से आ रही थी।"
+    },
+    {
+      "partyPhone": "+91 98084 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 03 UZ 0842",
+      "statement": "रात को सब वही साइड इस्तेमाल करते हैं, ट्रैफ़िक नहीं था।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-008446",
+    "holderPhone": "+91 98084 10000",
+    "vehiclePlate": "DL 03 BW 0840",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-10",
+    "endDate": "2027-03-09"
+  },
+  "claims": []
+}

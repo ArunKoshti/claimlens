@@ -1,0 +1,90 @@
+{
+  "accidentNumber": "AR-260730-004",
+  "accidentAt": "2026-07-30T17:56:00+05:30",
+  "reportedAt": "2026-07-30T22:23:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Koramangala",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Koramangala bus stop, Bengaluru was hit by the insured Kia Seltos and taken to hospital.",
+  "policeReportSummary": "FIR No. 2412/2026 registered at Koramangala police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Purnima Patel",
+      "phone": "+91 98189 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20050189000",
+      "drivingLicenceValidUntil": "2030-08-19"
+    },
+    {
+      "fullName": "Jaimini Iyengar",
+      "phone": "+91 98189 10003",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 51 VN 1890",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98189 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98189 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 51 VN 1890",
+      "statement": "The person crossed suddenly between two buses; I could not stop in time."
+    },
+    {
+      "partyPhone": "+91 98189 10003",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to Arogya Nursing Home for surgery.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-018936",
+    "holderPhone": "+91 98189 10000",
+    "vehiclePlate": "KA 51 VN 1890",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-08",
+    "endDate": "2026-10-07"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260807-001",
+      "claimantPhone": "+91 98189 10000",
+      "claimedAmount": 211000,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-08-07T14:47:00+05:30",
+      "surveyorNotes": "Rust and old paint repair found on the damaged panel; the damage is older than the reported accident.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-07T14:47:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-12T16:24:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-08-26T18:09:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Surveyor found that the damage is older than the reported accident."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-08-31T12:08:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
+}

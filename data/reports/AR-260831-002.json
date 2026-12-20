@@ -1,0 +1,100 @@
+{
+  "accidentNumber": "AR-260831-002",
+  "accidentAt": "2026-08-31T10:10:00+05:30",
+  "reportedAt": "2026-08-31T15:13:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Malviya Nagar",
+  "scenario": "RearEnd",
+  "description": "Insured TVS Jupiter was waiting at the traffic signal near Malviya Nagar, Jaipur when a Maruti Suzuki Baleno hit it from behind.",
+  "policeReportSummary": "FIR No. 1765/2026 registered at Malviya Nagar police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Charak Bhattacharya",
+      "phone": "+91 98032 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20110032000",
+      "drivingLicenceValidUntil": "2031-07-19"
+    },
+    {
+      "fullName": "Charuchandra Chopra",
+      "phone": "+91 98032 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20100032002",
+      "drivingLicenceValidUntil": "2031-11-28"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "RJ 45 YA 0320",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98032 10000"
+    },
+    {
+      "plateNo": "RJ 14 XS 0322",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98032 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98032 10000",
+      "role": "Driver",
+      "vehiclePlate": "RJ 45 YA 0320",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98032 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "RJ 14 XS 0322",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003265",
+    "holderPhone": "+91 98032 10000",
+    "vehiclePlate": "RJ 45 YA 0320",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-21",
+    "endDate": "2027-08-20"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260903-002",
+      "claimantPhone": "+91 98032 10000",
+      "claimedAmount": 4000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-09-03T16:32:00+05:30",
+      "surveyorNotes": "Rust and old paint repair found on the damaged panel; the damage is older than the reported accident.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-03T16:32:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-07T18:14:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-21T11:32:00+05:30",
+          "changedBy": "surveyor.anand",
+          "reason": "Surveyor found that the damage is older than the reported accident."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-10-01T13:31:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

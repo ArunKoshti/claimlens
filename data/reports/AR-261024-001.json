@@ -1,0 +1,100 @@
+{
+  "accidentNumber": "AR-261024-001",
+  "accidentAt": "2026-10-24T04:13:00+05:30",
+  "reportedAt": "2026-10-24T04:47:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Park Street",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Park Street bus stop, Kolkata was hit by the insured Mahindra XUV700 and taken to hospital.",
+  "policeReportSummary": "FIR No. 2897/2026 registered at Park Street police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Paramartha Nehru",
+      "phone": "+91 98043 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20160043000",
+      "drivingLicenceValidUntil": "2028-01-12"
+    },
+    {
+      "fullName": "Vaishvi Nair",
+      "phone": "+91 98043 10003",
+      "city": "Kolkata"
+    },
+    {
+      "fullName": "Harita Pandey",
+      "phone": "+91 98043 10004",
+      "city": "Kolkata"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 20 DK 0430",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98043 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98043 10000",
+      "role": "Driver",
+      "vehiclePlate": "WB 20 DK 0430",
+      "statement": "वह दो बसों के बीच से अचानक सड़क पार करने लगे, मैं रुक नहीं पाया।"
+    },
+    {
+      "partyPhone": "+91 98043 10003",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to Arogya Nursing Home for surgery.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    },
+    {
+      "partyPhone": "+91 98043 10004",
+      "role": "Witness",
+      "statement": "The pedestrian was not on the zebra crossing, but the vehicle was also going fast."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-004326",
+    "holderPhone": "+91 98043 10000",
+    "vehiclePlate": "WB 20 DK 0430",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-29",
+    "endDate": "2026-10-28"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261031-001",
+      "claimantPhone": "+91 98043 10000",
+      "claimedAmount": 35500,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-10-31T11:14:00+05:30",
+      "approvedAmount": 29600,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-31T11:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-02T11:44:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-05T12:02:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-14T13:21:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

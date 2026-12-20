@@ -1,78 +1,110 @@
 {
   "accidentNumber": "AR-261025-001",
-  "accidentAt": "2026-10-25T00:08:00+05:30",
-  "reportedAt": "2026-10-25T03:40:00+05:30",
+  "accidentAt": "2026-10-25T17:19:00+05:30",
+  "reportedAt": "2026-10-25T23:19:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Chembur",
+  "area": "Goregaon",
   "scenario": "RearEnd",
-  "description": "Insured Tata Nexon was waiting at the traffic signal near Chembur, Mumbai when a Suzuki Access 125 hit it from behind.",
-  "policeReportSummary": "FIR No. 661/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "policeReportSummary": "FIR No. 289/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Sloka Khatri",
-      "phone": "+91 98112 10000",
+      "fullName": "Rameshwar Johar",
+      "phone": "+91 98122 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20060112000",
-      "drivingLicenceValidUntil": "2040-05-14"
+      "drivingLicenceNo": "MH47 20080122000",
+      "drivingLicenceValidUntil": "2026-01-30"
     },
     {
-      "fullName": "Dinkar Namboothiri",
-      "phone": "+91 98112 10002",
+      "fullName": "Divaakar Jain",
+      "phone": "+91 98122 10002",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170112002",
-      "drivingLicenceValidUntil": "2032-06-25"
+      "drivingLicenceNo": "MH47 20130122002",
+      "drivingLicenceValidUntil": "2028-06-11"
     },
     {
-      "fullName": "Gita Naik",
-      "phone": "+91 98112 10004",
+      "fullName": "Vaidehi Devar",
+      "phone": "+91 98122 10004",
       "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 XP 1120",
-      "make": "Tata",
-      "model": "Nexon",
+      "plateNo": "MH 47 XC 1220",
+      "make": "Hero",
+      "model": "Splendor Plus",
       "manufacturingYear": 2021,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98112 10000"
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98122 10000"
     },
     {
-      "plateNo": "MH 47 YD 1122",
-      "make": "Suzuki",
-      "model": "Access 125",
-      "manufacturingYear": 2013,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98112 10002"
+      "plateNo": "MH 02 AM 1222",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2010,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98122 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98112 10000",
+      "partyPhone": "+91 98122 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 XP 1120",
+      "vehiclePlate": "MH 47 XC 1220",
       "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98112 10002",
+      "partyPhone": "+91 98122 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 YD 1122",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "MH 02 AM 1222",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
     },
     {
-      "partyPhone": "+91 98112 10004",
+      "partyPhone": "+91 98122 10004",
       "role": "Witness",
       "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-011280",
-    "holderPhone": "+91 98112 10000",
-    "vehiclePlate": "MH 47 XP 1120",
+    "policyNumber": "CLP-2026-012256",
+    "holderPhone": "+91 98122 10000",
+    "vehiclePlate": "MH 47 XC 1220",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-12",
-    "endDate": "2026-12-11"
+    "startDate": "2026-01-23",
+    "endDate": "2027-01-22"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261101-001",
+      "claimantPhone": "+91 98122 10000",
+      "claimedAmount": 14000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-11-01T12:50:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-01T12:50:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-02T13:42:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-11-11T15:13:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Driver's licence had expired on the accident date."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-11-25T15:33:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
 }

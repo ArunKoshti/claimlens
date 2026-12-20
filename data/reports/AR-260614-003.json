@@ -1,0 +1,94 @@
+{
+  "accidentNumber": "AR-260614-003",
+  "accidentAt": "2026-06-14T15:10:00+05:30",
+  "reportedAt": "2026-06-14T17:35:00+05:30",
+  "city": "Kochi",
+  "state": "Kerala",
+  "area": "Vyttila",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Vyttila main road, Kochi: the insured Tata Punch and a TVS Jupiter collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Dipesh Adiga",
+      "phone": "+91 98028 10000",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL07 20100028000",
+      "drivingLicenceValidUntil": "2034-01-28"
+    },
+    {
+      "fullName": "Avadhesh Verma",
+      "phone": "+91 98028 10002",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL39 20090028002",
+      "drivingLicenceValidUntil": "2036-10-17"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KL 07 KB 0280",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98028 10000"
+    },
+    {
+      "plateNo": "KL 07 PZ 0282",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98028 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98028 10000",
+      "role": "Driver",
+      "vehiclePlate": "KL 07 KB 0280",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
+    },
+    {
+      "partyPhone": "+91 98028 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KL 07 PZ 0282",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-002818",
+    "holderPhone": "+91 98028 10000",
+    "vehiclePlate": "KL 07 KB 0280",
+    "coverType": "ThirdParty",
+    "startDate": "2025-07-22",
+    "endDate": "2026-07-21"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260615-002",
+      "claimantPhone": "+91 98028 10000",
+      "claimedAmount": 93000,
+      "damageNotes": "Left front door and fender scraped, side mirror broken.",
+      "filedAt": "2026-06-15T13:56:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-15T13:56:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-20T14:09:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-02T14:37:00+05:30",
+          "changedBy": "surveyor.kavya",
+          "reason": "Policy is third-party only; own damage is not covered."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "accidentNumber": "AR-261031-001",
+  "accidentAt": "2026-10-30T18:02:00+05:30",
+  "reportedAt": "2026-10-31T14:02:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Hinjewadi",
+  "scenario": "RearEnd",
+  "description": "Insured Ashok Leyland Dost was waiting at the traffic signal near Hinjewadi, Pune when a Tata Ace hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Hinjewadi police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Vaishnavi Nayar",
+      "phone": "+91 98085 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20140085000",
+      "drivingLicenceValidUntil": "2040-06-18"
+    },
+    {
+      "fullName": "Rajan Patil",
+      "phone": "+91 98085 10002",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20150085002",
+      "drivingLicenceValidUntil": "2029-07-22"
+    },
+    {
+      "fullName": "Rajinder Ahluwalia",
+      "phone": "+91 98085 10004",
+      "city": "Pune"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 12 KZ 0850",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2012,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98085 10000"
+    },
+    {
+      "plateNo": "MH 14 VD 0852",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2010,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98085 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98085 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 12 KZ 0850",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Sanjeevani Multispeciality.",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98085 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 14 VD 0852",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98085 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-008566",
+    "holderPhone": "+91 98085 10000",
+    "vehiclePlate": "MH 12 KZ 0850",
+    "coverType": "Comprehensive",
+    "startDate": "2026-09-04",
+    "endDate": "2027-09-03"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261103-002",
+      "claimantPhone": "+91 98085 10000",
+      "claimedAmount": 64000,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-11-03T15:32:00+05:30",
+      "approvedAmount": 52000,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-03T15:32:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-04T15:53:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-19T16:12:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-23T17:31:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

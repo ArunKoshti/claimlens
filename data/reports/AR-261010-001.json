@@ -1,68 +1,94 @@
 {
   "accidentNumber": "AR-261010-001",
-  "accidentAt": "2026-10-10T00:30:00+05:30",
-  "reportedAt": "2026-10-10T01:52:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
+  "accidentAt": "2026-10-08T09:15:00+05:30",
+  "reportedAt": "2026-10-10T14:15:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Dwarka",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "description": "Insured Maruti Suzuki Dzire was waiting at the traffic signal near Dwarka, Delhi when a Mahindra Bolero Pickup hit it from behind.",
   "parties": [
     {
-      "fullName": "Shwet Nayar",
-      "phone": "+91 98028 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20100028000",
-      "drivingLicenceValidUntil": "2031-07-02"
+      "fullName": "Rahul Nehru",
+      "phone": "+91 98081 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20180081000",
+      "drivingLicenceValidUntil": "2039-08-04"
     },
     {
-      "fullName": "Dipankar Kaul",
-      "phone": "+91 98028 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20170028002",
-      "drivingLicenceValidUntil": "2030-09-22"
+      "fullName": "Arindam Bharadwaj",
+      "phone": "+91 98081 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20090081002",
+      "drivingLicenceValidUntil": "2029-12-03"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 JK 0280",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
+      "plateNo": "DL 09 XL 0810",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
       "manufacturingYear": 2012,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98028 10000"
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98081 10000"
     },
     {
-      "plateNo": "MH 03 HP 0282",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2026,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98028 10002"
+      "plateNo": "DL 03 RL 0812",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2011,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98081 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98028 10000",
+      "partyPhone": "+91 98081 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 JK 0280",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 09 XL 0810",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98028 10002",
+      "partyPhone": "+91 98081 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 HP 0282",
+      "vehiclePlate": "DL 03 RL 0812",
       "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-002818",
-    "holderPhone": "+91 98028 10000",
-    "vehiclePlate": "MH 03 JK 0280",
+    "policyNumber": "CLP-2026-008186",
+    "holderPhone": "+91 98081 10000",
+    "vehiclePlate": "DL 09 XL 0810",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-17",
-    "endDate": "2026-11-16"
+    "startDate": "2026-03-03",
+    "endDate": "2027-03-02"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261016-001",
+      "claimantPhone": "+91 98081 10000",
+      "claimedAmount": 61000,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-10-16T14:37:00+05:30",
+      "approvedAmount": 53600,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-16T14:37:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-18T16:06:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-26T16:51:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
 }

@@ -1,78 +1,100 @@
 {
   "accidentNumber": "AR-260904-001",
-  "accidentAt": "2026-09-04T00:23:00+05:30",
-  "reportedAt": "2026-09-04T17:23:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Tata Punch.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-09-04T16:10:00+05:30",
+  "reportedAt": "2026-09-04T18:03:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Gachibowli",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Gachibowli main road, Hyderabad: the insured Toyota Innova Crysta and a Mahindra XUV700 collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "FIR No. 718/2026 registered at Gachibowli police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Eshana Desai",
-      "phone": "+91 98117 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20140117000",
-      "drivingLicenceValidUntil": "2035-11-18"
+      "fullName": "Suma Khatri",
+      "phone": "+91 98150 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20080150000",
+      "drivingLicenceValidUntil": "2037-12-07"
     },
     {
-      "fullName": "Indra Ahuja",
-      "phone": "+91 98117 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20150117002",
-      "drivingLicenceValidUntil": "2036-06-28"
-    },
-    {
-      "fullName": "Akshita Agarwal",
-      "phone": "+91 98117 10004",
-      "city": "Mumbai"
+      "fullName": "Manisha Chattopadhyay",
+      "phone": "+91 98150 10002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20180150002",
+      "drivingLicenceValidUntil": "2032-09-23"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 VF 1170",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2025,
+      "plateNo": "TS 13 PR 1500",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2026,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98117 10000"
+      "ownerPhone": "+91 98150 10000"
     },
     {
-      "plateNo": "MH 03 DG 1172",
+      "plateNo": "TS 07 PR 1502",
       "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2020,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98117 10002"
+      "model": "XUV700",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98150 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98117 10000",
+      "partyPhone": "+91 98150 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 VF 1170",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "TS 13 PR 1500",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
     },
     {
-      "partyPhone": "+91 98117 10002",
+      "partyPhone": "+91 98150 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 DG 1172",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
-    },
-    {
-      "partyPhone": "+91 98117 10004",
-      "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "vehiclePlate": "TS 07 PR 1502",
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-011734",
-    "holderPhone": "+91 98117 10000",
-    "vehiclePlate": "MH 47 VF 1170",
+    "policyNumber": "CLP-2026-015030",
+    "holderPhone": "+91 98150 10000",
+    "vehiclePlate": "TS 13 PR 1500",
     "coverType": "Comprehensive",
-    "startDate": "2025-09-24",
-    "endDate": "2026-09-23"
+    "startDate": "2026-04-06",
+    "endDate": "2027-04-05"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260909-001",
+      "claimantPhone": "+91 98150 10000",
+      "claimedAmount": 24500,
+      "damageNotes": "Left front door and fender scraped, side mirror broken.",
+      "filedAt": "2026-09-09T14:09:00+05:30",
+      "approvedAmount": 22700,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-09T14:09:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-11T15:44:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-20T17:34:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-28T11:35:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

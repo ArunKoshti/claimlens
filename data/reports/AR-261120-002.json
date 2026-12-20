@@ -1,0 +1,94 @@
+{
+  "accidentNumber": "AR-261120-002",
+  "accidentAt": "2026-11-19T19:22:00+05:30",
+  "reportedAt": "2026-11-20T18:22:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "New Town",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the New Town junction, Kolkata, a TVS Jupiter cut in front of the insured TVS Jupiter. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2291/2026 registered at New Town police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Urmila Johar",
+      "phone": "+91 98063 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB06 20120063000",
+      "drivingLicenceValidUntil": "2034-01-26"
+    },
+    {
+      "fullName": "Rudra Kaur",
+      "phone": "+91 98080 10002",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20190080002",
+      "drivingLicenceValidUntil": "2034-04-16"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 20 RB 0800",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98063 10000"
+    },
+    {
+      "plateNo": "WB 02 MW 0802",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98080 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98063 10000",
+      "role": "Driver",
+      "vehiclePlate": "WB 20 RB 0800",
+      "statement": "बाइक अचानक बाईं तरफ़ से आई और आगे घुस गई, ब्रेक लगाया फिर भी लग गई।"
+    },
+    {
+      "partyPhone": "+91 98080 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "WB 02 MW 0802",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
+    },
+    {
+      "partyPhone": "+91 98080 10002",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-008068",
+    "holderPhone": "+91 98063 10000",
+    "vehiclePlate": "WB 20 RB 0800",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-26",
+    "endDate": "2027-04-25"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261124-001",
+      "claimantPhone": "+91 98063 10000",
+      "claimedAmount": 8000,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-11-24T12:04:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-24T12:04:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-12-01T13:40:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Repair cost was below the deductible; claimant withdrew the claim."
+        }
+      ]
+    }
+  ]
+}

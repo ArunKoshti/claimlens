@@ -1,0 +1,101 @@
+{
+  "accidentNumber": "AR-260829-002",
+  "accidentAt": "2026-08-29T20:21:00+05:30",
+  "reportedAt": "2026-08-29T21:09:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Koramangala",
+  "scenario": "WrongSide",
+  "description": "A Mahindra XUV700 coming on the wrong side of the Koramangala flyover, Bengaluru hit the insured Suzuki Access 125 head-on at low speed.",
+  "policeReportSummary": "FIR No. 2011/2026 registered at Koramangala police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Manik Menon",
+      "phone": "+91 98108 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20100108000",
+      "drivingLicenceValidUntil": "2039-07-28"
+    },
+    {
+      "fullName": "Adhiraj Devar",
+      "phone": "+91 98108 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20200108002",
+      "drivingLicenceValidUntil": "2037-07-22"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 51 HA 1080",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2022,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98108 10000"
+    },
+    {
+      "plateNo": "KA 53 MC 1082",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98108 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98108 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 51 HA 1080",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at City Care Hospital.",
+      "statement": "Dusri gaadi U-turn bachane ke liye ulti side se aa rahi thi."
+    },
+    {
+      "partyPhone": "+91 98108 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 53 MC 1082",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-010837",
+    "holderPhone": "+91 98108 10000",
+    "vehiclePlate": "KA 51 HA 1080",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-12",
+    "endDate": "2027-02-11"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260905-001",
+      "claimantPhone": "+91 98108 10000",
+      "claimedAmount": 30000,
+      "damageNotes": "Front wheel bent, fork damaged, fuel tank dented.",
+      "filedAt": "2026-09-05T12:44:00+05:30",
+      "approvedAmount": 21300,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-05T12:44:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-06T14:33:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-10T16:07:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-14T16:32:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

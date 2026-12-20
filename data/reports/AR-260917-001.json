@@ -1,0 +1,104 @@
+{
+  "accidentNumber": "AR-260917-001",
+  "accidentAt": "2026-09-15T10:30:00+05:30",
+  "reportedAt": "2026-09-17T17:30:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Madhapur",
+  "scenario": "WrongSide",
+  "description": "A Mahindra Scorpio-N coming on the wrong side of the Madhapur flyover, Hyderabad hit the insured Hyundai i20 head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Anuja Achari",
+      "phone": "+91 98057 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS10 20090057000",
+      "drivingLicenceValidUntil": "2032-11-05"
+    },
+    {
+      "fullName": "Chidaatma Kaur",
+      "phone": "+91 98057 10002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20120057002",
+      "drivingLicenceValidUntil": "2039-05-14"
+    },
+    {
+      "fullName": "Trilochana Gupta",
+      "phone": "+91 98057 10004",
+      "city": "Hyderabad"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TS 09 PG 0570",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98057 10000"
+    },
+    {
+      "plateNo": "TS 10 PP 0572",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98057 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98057 10000",
+      "role": "Driver",
+      "vehiclePlate": "TS 09 PG 0570",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
+    },
+    {
+      "partyPhone": "+91 98057 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TS 10 PP 0572",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    },
+    {
+      "partyPhone": "+91 98057 10004",
+      "role": "Witness",
+      "statement": "गाड़ी साफ़ उलटी तरफ़ थी, यहाँ ऐसा अक्सर होता है।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-005711",
+    "holderPhone": "+91 98057 10000",
+    "vehiclePlate": "TS 09 PG 0570",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-07",
+    "endDate": "2026-10-06"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260921-003",
+      "claimantPhone": "+91 98057 10000",
+      "claimedAmount": 115500,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-09-21T16:29:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-21T16:29:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-23T17:13:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-09-25T13:57:00+05:30",
+          "changedBy": "officer.joseph",
+          "reason": "Claimant chose to keep the no-claim bonus and withdrew."
+        }
+      ]
+    }
+  ]
+}

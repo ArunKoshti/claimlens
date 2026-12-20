@@ -1,0 +1,98 @@
+{
+  "accidentNumber": "AR-260620-002",
+  "accidentAt": "2026-06-20T19:41:00+05:30",
+  "reportedAt": "2026-06-20T20:15:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Ameerpet",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Ameerpet main road, Hyderabad: the insured Honda City and a Hero Splendor Plus collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Dipesh Bhattacharya",
+      "phone": "+91 98140 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20100140000",
+      "drivingLicenceValidUntil": "2034-12-28"
+    },
+    {
+      "fullName": "Annapurna Johar",
+      "phone": "+91 98140 10002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20050140002",
+      "drivingLicenceValidUntil": "2037-09-16"
+    },
+    {
+      "fullName": "Dhanesh Johar",
+      "phone": "+91 98140 10004",
+      "city": "Hyderabad"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TS 10 TG 1400",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98140 10000"
+    },
+    {
+      "plateNo": "TS 10 DJ 1402",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98140 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98140 10000",
+      "role": "Driver",
+      "vehiclePlate": "TS 10 TG 1400",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
+    },
+    {
+      "partyPhone": "+91 98140 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TS 10 DJ 1402",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    },
+    {
+      "partyPhone": "+91 98140 10004",
+      "role": "Witness",
+      "statement": "Both vehicles were moving fast; I could not see who moved first."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014038",
+    "holderPhone": "+91 98140 10000",
+    "vehiclePlate": "TS 10 TG 1400",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-09",
+    "endDate": "2027-04-08"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260625-002",
+      "claimantPhone": "+91 98140 10000",
+      "claimedAmount": 15000,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-06-25T16:16:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-25T16:16:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-29T17:38:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
+}

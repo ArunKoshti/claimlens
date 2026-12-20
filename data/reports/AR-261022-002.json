@@ -1,77 +1,69 @@
 {
   "accidentNumber": "AR-261022-002",
-  "accidentAt": "2026-10-20T00:59:00+05:30",
-  "reportedAt": "2026-10-22T15:59:00+05:30",
+  "accidentAt": "2026-10-22T06:28:00+05:30",
+  "reportedAt": "2026-10-22T07:12:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "area": "Andheri East",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Andheri East bus stop, Mumbai was hit by the insured Honda City and taken to hospital.",
+  "policeReportSummary": "FIR No. 2502/2026 registered at Andheri East police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Dipali Bandopadhyay",
-      "phone": "+91 98163 10000",
+      "fullName": "Anamika Achari",
+      "phone": "+91 98019 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20070163000",
-      "drivingLicenceValidUntil": "2034-01-10"
+      "drivingLicenceNo": "MH01 20070019000",
+      "drivingLicenceValidUntil": "2035-04-12"
     },
     {
-      "fullName": "Sharda Pothuvaal",
-      "phone": "+91 98163 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20140163002",
-      "drivingLicenceValidUntil": "2038-12-05"
+      "fullName": "Vaidehi Abbott",
+      "phone": "+91 98019 10003",
+      "city": "Mumbai"
     },
     {
-      "fullName": "Sujata Saini",
-      "phone": "+91 98163 10004",
+      "fullName": "Bhisham Kakkar",
+      "phone": "+91 98019 10004",
       "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 RH 1630",
-      "make": "Hero",
-      "model": "Splendor Plus",
-      "manufacturingYear": 2014,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98163 10000"
-    },
-    {
-      "plateNo": "MH 03 DK 1632",
-      "make": "Kia",
-      "model": "Seltos",
-      "manufacturingYear": 2026,
+      "plateNo": "MH 02 XE 0190",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2024,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98163 10002"
+      "ownerPhone": "+91 98019 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98163 10000",
+      "partyPhone": "+91 98019 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 RH 1630",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "MH 02 XE 0190",
+      "injuryNotes": "Head injury; admitted to Shanti Memorial Hospital for 2 days for observation.",
+      "statement": "The person crossed suddenly between two buses; I could not stop in time."
     },
     {
-      "partyPhone": "+91 98163 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 DK 1632",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "partyPhone": "+91 98019 10003",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Sanjeevani Multispeciality for 2 days for observation.",
+      "statement": "मैं ज़ेबरा क्रॉसिंग पर था, गाड़ी तेज़ आई।"
     },
     {
-      "partyPhone": "+91 98163 10004",
+      "partyPhone": "+91 98019 10004",
       "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "statement": "पैदल यात्री ज़ेबरा क्रॉसिंग पर नहीं था, लेकिन गाड़ी भी तेज़ थी।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-016378",
-    "holderPhone": "+91 98163 10000",
-    "vehiclePlate": "MH 01 RH 1630",
-    "coverType": "ThirdParty",
-    "startDate": "2026-02-17",
-    "endDate": "2027-02-16"
+    "policyNumber": "CLP-2026-001980",
+    "holderPhone": "+91 98019 10000",
+    "vehiclePlate": "MH 02 XE 0190",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-05",
+    "endDate": "2027-04-04"
   },
   "claims": []
 }

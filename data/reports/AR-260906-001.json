@@ -1,0 +1,99 @@
+{
+  "accidentNumber": "AR-260906-001",
+  "accidentAt": "2026-09-05T17:03:00+05:30",
+  "reportedAt": "2026-09-06T04:03:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Electronic City",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Electronic City main road, Bengaluru: the insured Maruti Suzuki Dzire and a Hyundai Creta collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Gautam Guneta",
+      "phone": "+91 98181 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20140181000",
+      "drivingLicenceValidUntil": "2039-08-17"
+    },
+    {
+      "fullName": "Ajeet Pilla",
+      "phone": "+91 98181 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20080181002",
+      "drivingLicenceValidUntil": "2034-03-17"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 51 PT 1810",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98181 10000"
+    },
+    {
+      "plateNo": "KA 01 YH 1812",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98181 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98181 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 51 PT 1810",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
+    },
+    {
+      "partyPhone": "+91 98181 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 01 YH 1812",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-018161",
+    "holderPhone": "+91 98181 10000",
+    "vehiclePlate": "KA 51 PT 1810",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-08",
+    "endDate": "2026-10-07"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260912-001",
+      "claimantPhone": "+91 98181 10000",
+      "claimedAmount": 10500,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-09-12T10:58:00+05:30",
+      "approvedAmount": 9000,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-12T10:58:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-17T11:17:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-21T12:51:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-24T13:32:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

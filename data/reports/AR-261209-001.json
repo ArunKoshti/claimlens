@@ -1,67 +1,69 @@
 {
   "accidentNumber": "AR-261209-001",
-  "accidentAt": "2026-12-09T00:45:00+05:30",
-  "reportedAt": "2026-12-09T02:34:00+05:30",
-  "city": "Mumbai",
+  "accidentAt": "2026-12-07T09:05:00+05:30",
+  "reportedAt": "2026-12-09T16:05:00+05:30",
+  "city": "Pune",
   "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Insured Suzuki Access 125 was waiting at the traffic signal near Goregaon, Mumbai when a Tata Punch hit it from behind.",
+  "area": "Shivajinagar",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Shivajinagar main road, Pune: the insured Honda Activa 6G and a Royal Enfield Classic 350 collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "Complaint recorded at Shivajinagar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Rupinder Jha",
-      "phone": "+91 98158 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170158000",
-      "drivingLicenceValidUntil": "2039-07-07"
+      "fullName": "Vishwamitra Somayaji",
+      "phone": "+91 98065 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20180065000",
+      "drivingLicenceValidUntil": "2034-06-05"
     },
     {
-      "fullName": "Indira Iyengar",
-      "phone": "+91 98158 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170158002",
-      "drivingLicenceValidUntil": "2033-12-01"
+      "fullName": "Indra Guneta",
+      "phone": "+91 98065 10002",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20150065002",
+      "drivingLicenceValidUntil": "2036-07-26"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 TS 1580",
-      "make": "Suzuki",
-      "model": "Access 125",
-      "manufacturingYear": 2026,
+      "plateNo": "MH 14 SH 0650",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2013,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98158 10000"
+      "ownerPhone": "+91 98065 10000"
     },
     {
-      "plateNo": "MH 47 YF 1582",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2019,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98158 10002"
+      "plateNo": "MH 12 ET 0652",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98065 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98158 10000",
+      "partyPhone": "+91 98065 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 TS 1580",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "MH 14 SH 0650",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Lifeline Trauma Centre.",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
     },
     {
-      "partyPhone": "+91 98158 10002",
+      "partyPhone": "+91 98065 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 YF 1582",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "MH 12 ET 0652",
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-015861",
-    "holderPhone": "+91 98158 10000",
-    "vehiclePlate": "MH 01 TS 1580",
+    "policyNumber": "CLP-2026-006522",
+    "holderPhone": "+91 98065 10000",
+    "vehiclePlate": "MH 14 SH 0650",
     "coverType": "Comprehensive",
-    "startDate": "2026-06-29",
-    "endDate": "2027-06-28"
+    "startDate": "2026-04-07",
+    "endDate": "2027-04-06"
   },
   "claims": []
 }

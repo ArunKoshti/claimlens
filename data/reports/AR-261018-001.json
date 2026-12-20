@@ -1,79 +1,98 @@
 {
   "accidentNumber": "AR-261018-001",
-  "accidentAt": "2026-10-18T00:12:00+05:30",
-  "reportedAt": "2026-10-18T18:12:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
+  "accidentAt": "2026-10-15T21:59:00+05:30",
+  "reportedAt": "2026-10-18T12:59:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Vastrapur",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Mahindra XUV700 behind failed to stop in time and rear-ended the insured TVS Jupiter.",
+  "description": "Slow-moving traffic on the Vastrapur stretch in Ahmedabad; the Kia Seltos behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
   "parties": [
     {
-      "fullName": "Preity Johar",
-      "phone": "+91 98101 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20140101000",
-      "drivingLicenceValidUntil": "2030-08-18"
+      "fullName": "Dipali Bandopadhyay",
+      "phone": "+91 98163 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20070163000",
+      "drivingLicenceValidUntil": "2034-01-10"
     },
     {
-      "fullName": "Devadatt Mehra",
-      "phone": "+91 98101 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20140101001",
-      "drivingLicenceValidUntil": "2039-08-22"
+      "fullName": "Sharda Pothuvaal",
+      "phone": "+91 98163 10002",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20140163002",
+      "drivingLicenceValidUntil": "2038-12-05"
     },
     {
-      "fullName": "Bhilangana Kapoor",
-      "phone": "+91 98101 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20170101002",
-      "drivingLicenceValidUntil": "2039-02-21"
+      "fullName": "Sujata Saini",
+      "phone": "+91 98163 10004",
+      "city": "Ahmedabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 RC 1010",
-      "make": "TVS",
-      "model": "Jupiter",
-      "manufacturingYear": 2026,
+      "plateNo": "GJ 01 RH 1630",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2014,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98101 10000"
+      "ownerPhone": "+91 98163 10000"
     },
     {
-      "plateNo": "MH 03 BW 1012",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2016,
+      "plateNo": "GJ 27 DK 1632",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2026,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98101 10002"
+      "ownerPhone": "+91 98163 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98101 10001",
+      "partyPhone": "+91 98163 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 RC 1010",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "GJ 01 RH 1630",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98101 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 02 RC 1010"
-    },
-    {
-      "partyPhone": "+91 98101 10002",
+      "partyPhone": "+91 98163 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 BW 1012",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "GJ 27 DK 1632",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98163 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-010180",
-    "holderPhone": "+91 98101 10000",
-    "vehiclePlate": "MH 02 RC 1010",
+    "policyNumber": "CLP-2026-016370",
+    "holderPhone": "+91 98163 10000",
+    "vehiclePlate": "GJ 01 RH 1630",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-13",
-    "endDate": "2026-11-12"
+    "startDate": "2026-10-05",
+    "endDate": "2027-10-04"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261024-001",
+      "claimantPhone": "+91 98163 10000",
+      "claimedAmount": 20500,
+      "damageNotes": "Rear mudguard broken, number plate bent, tail lamp cracked.",
+      "filedAt": "2026-10-24T14:52:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-24T14:52:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-25T15:59:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

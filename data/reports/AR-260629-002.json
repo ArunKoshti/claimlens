@@ -1,0 +1,84 @@
+{
+  "accidentNumber": "AR-260629-002",
+  "accidentAt": "2026-06-29T20:46:00+05:30",
+  "reportedAt": "2026-06-29T21:37:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Kukatpally",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Kukatpally, Hyderabad shows a tempo reversing into the parked insured Toyota Innova Crysta at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 919/2026 registered at Kukatpally police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Rajiv Namboothiri",
+      "phone": "+91 98100 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20190100000",
+      "drivingLicenceValidUntil": "2037-12-01"
+    },
+    {
+      "fullName": "Dhananjay Dhawan",
+      "phone": "+91 98100 10004",
+      "city": "Hyderabad"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TS 09 FZ 1000",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98100 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98100 10000",
+      "role": "Driver",
+      "vehiclePlate": "TS 09 FZ 1000",
+      "statement": "Market se wapas aaya toh side pichki hui thi, koi bata ke nahi gaya."
+    },
+    {
+      "partyPhone": "+91 98100 10004",
+      "role": "Witness",
+      "statement": "A white tempo hit the vehicle while reversing and drove away quickly."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-010067",
+    "holderPhone": "+91 98100 10000",
+    "vehiclePlate": "TS 09 FZ 1000",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-14",
+    "endDate": "2027-04-13"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260704-001",
+      "claimantPhone": "+91 98100 10000",
+      "claimedAmount": 166000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-07-04T15:11:00+05:30",
+      "approvedAmount": 132700,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-04T15:11:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-09T15:56:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-21T17:42:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

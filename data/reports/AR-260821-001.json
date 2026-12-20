@@ -1,77 +1,104 @@
 {
   "accidentNumber": "AR-260821-001",
-  "accidentAt": "2026-08-21T00:38:00+05:30",
-  "reportedAt": "2026-08-21T04:30:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
+  "accidentAt": "2026-08-21T19:47:00+05:30",
+  "reportedAt": "2026-08-21T21:57:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Tonk Road",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Ashok Leyland Dost behind failed to stop in time and rear-ended the insured Mahindra Scorpio-N.",
+  "description": "Slow-moving traffic on the Tonk Road stretch in Jaipur; the Kia Seltos behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
   "parties": [
     {
-      "fullName": "Daiwik Bhattathiri",
-      "phone": "+91 98064 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20060064000",
-      "drivingLicenceValidUntil": "2027-10-15"
+      "fullName": "Karan Mehra",
+      "phone": "+91 98013 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20050013000",
+      "drivingLicenceValidUntil": "2033-01-19"
     },
     {
-      "fullName": "Swapnil Johar",
-      "phone": "+91 98064 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20220064002",
-      "drivingLicenceValidUntil": "2037-02-19"
+      "fullName": "Tanirika Guha",
+      "phone": "+91 98013 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20070013002",
+      "drivingLicenceValidUntil": "2030-08-11"
     },
     {
-      "fullName": "Sudeva Gandhi",
-      "phone": "+91 98064 10004",
-      "city": "Mumbai"
+      "fullName": "Girija Butt",
+      "phone": "+91 98013 10004",
+      "city": "Jaipur"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 GE 0640",
-      "make": "Mahindra",
-      "model": "Scorpio-N",
-      "manufacturingYear": 2025,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98064 10000"
+      "plateNo": "RJ 14 NK 0130",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98013 10000"
     },
     {
-      "plateNo": "MH 01 XK 0642",
-      "make": "Ashok Leyland",
-      "model": "Dost",
-      "manufacturingYear": 2018,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98064 10002"
+      "plateNo": "RJ 14 SD 0132",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2022,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98013 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98064 10000",
+      "partyPhone": "+91 98013 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 GE 0640",
+      "vehiclePlate": "RJ 14 NK 0130",
       "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
     },
     {
-      "partyPhone": "+91 98064 10002",
+      "partyPhone": "+91 98013 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 XK 0642",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "RJ 14 SD 0132",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
     },
     {
-      "partyPhone": "+91 98064 10004",
+      "partyPhone": "+91 98013 10004",
       "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-006418",
-    "holderPhone": "+91 98064 10000",
-    "vehiclePlate": "MH 02 GE 0640",
+    "policyNumber": "CLP-2025-001339",
+    "holderPhone": "+91 98013 10000",
+    "vehiclePlate": "RJ 14 NK 0130",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-03",
-    "endDate": "2027-07-02"
+    "startDate": "2025-09-01",
+    "endDate": "2026-08-31"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260822-001",
+      "claimantPhone": "+91 98013 10000",
+      "claimedAmount": 11500,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-08-22T10:45:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-22T10:45:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-27T12:37:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-08-31T14:31:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Repair cost was below the deductible; claimant withdrew the claim."
+        }
+      ]
+    }
+  ]
 }

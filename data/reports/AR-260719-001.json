@@ -1,68 +1,132 @@
 {
   "accidentNumber": "AR-260719-001",
-  "accidentAt": "2026-07-19T00:59:00+05:30",
-  "reportedAt": "2026-07-19T05:56:00+05:30",
+  "accidentAt": "2026-07-19T07:42:00+05:30",
+  "reportedAt": "2026-07-19T09:39:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Insured Tata Punch was waiting at the traffic signal near Chembur, Mumbai when a Tata Nexon hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "area": "Dadar",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Dadar main road, Mumbai: the insured Royal Enfield Classic 350 and a Bajaj Pulsar 150 collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "Complaint recorded at Dadar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Suryakantam Naik",
-      "phone": "+91 98009 10000",
+      "fullName": "Lakshminath Dubashi",
+      "phone": "+91 98082 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20090009000",
-      "drivingLicenceValidUntil": "2032-04-05"
+      "drivingLicenceNo": "MH02 20080082000",
+      "drivingLicenceValidUntil": "2033-05-10"
     },
     {
-      "fullName": "Nawal Devar",
-      "phone": "+91 98009 10002",
+      "fullName": "Kali Bandopadhyay",
+      "phone": "+91 98082 10002",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170009002",
-      "drivingLicenceValidUntil": "2030-01-08"
+      "drivingLicenceNo": "MH02 20130082002",
+      "drivingLicenceValidUntil": "2035-06-12"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 AX 0090",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2017,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98009 10000"
+      "plateNo": "MH 47 ZG 0820",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98082 10000"
     },
     {
-      "plateNo": "MH 47 MW 0092",
-      "make": "Tata",
-      "model": "Nexon",
-      "manufacturingYear": 2010,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98009 10002"
+      "plateNo": "MH 01 LS 0822",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2015,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98082 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98009 10000",
+      "partyPhone": "+91 98082 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 AX 0090",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "MH 47 ZG 0820",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
     },
     {
-      "partyPhone": "+91 98009 10002",
+      "partyPhone": "+91 98082 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 MW 0092",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "MH 01 LS 0822",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-000942",
-    "holderPhone": "+91 98009 10000",
-    "vehiclePlate": "MH 47 AX 0090",
+    "policyNumber": "CLP-2026-008274",
+    "holderPhone": "+91 98082 10000",
+    "vehiclePlate": "MH 47 ZG 0820",
     "coverType": "Comprehensive",
-    "startDate": "2025-09-01",
-    "endDate": "2026-08-31"
+    "startDate": "2026-05-11",
+    "endDate": "2027-05-10"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260719-002",
+      "claimantPhone": "+91 98082 10000",
+      "claimedAmount": 5500,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-07-19T14:32:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-19T14:32:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-20T15:23:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-23T17:06:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Repair estimate and FIR copy were not submitted within 7 days of the request."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-07-25T14:49:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    },
+    {
+      "claimNumber": "CL-260727-002",
+      "claimantPhone": "+91 98082 10000",
+      "claimedAmount": 5500,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken. Repair estimate and FIR copy now submitted.",
+      "filedAt": "2026-07-27T15:04:00+05:30",
+      "approvedAmount": 4600,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "previousClaimNumber": "CL-260719-002",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-27T15:04:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-29T16:55:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-12T17:44:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-23T15:38:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

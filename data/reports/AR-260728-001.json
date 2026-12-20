@@ -1,12 +1,13 @@
 {
   "accidentNumber": "AR-260728-001",
-  "accidentAt": "2026-07-23T00:20:00+05:30",
-  "reportedAt": "2026-07-28T00:20:00+05:30",
+  "accidentAt": "2026-07-23T20:20:00+05:30",
+  "reportedAt": "2026-07-28T20:20:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
   "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Kia Seltos.",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Dadar, Mumbai. The insured Kia Seltos skidded on a waterlogged pothole and hit the road divider.",
+  "policeReportSummary": "FIR No. 1128/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
   "parties": [
     {
       "fullName": "Siddarth Nambeesan",
@@ -16,11 +17,9 @@
       "drivingLicenceValidUntil": "2029-06-10"
     },
     {
-      "fullName": "Chatura Mishra",
-      "phone": "+91 98195 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20110195002",
-      "drivingLicenceValidUntil": "2030-11-27"
+      "fullName": "Tanushri Banerjee",
+      "phone": "+91 98195 10004",
+      "city": "Mumbai"
     }
   ],
   "vehicles": [
@@ -31,14 +30,6 @@
       "manufacturingYear": 2012,
       "vehicleType": "Car",
       "ownerPhone": "+91 98195 10000"
-    },
-    {
-      "plateNo": "MH 47 NX 1952",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2023,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98195 10002"
     }
   ],
   "involvements": [
@@ -46,22 +37,21 @@
       "partyPhone": "+91 98195 10000",
       "role": "Driver",
       "vehiclePlate": "MH 01 AP 1950",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "statement": "बहुत बारिश हो रही थी, गड्ढा पानी से भरा था, दिखा ही नहीं।"
     },
     {
-      "partyPhone": "+91 98195 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 NX 1952",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "partyPhone": "+91 98195 10004",
+      "role": "Witness",
+      "statement": "Subah se us gaddhe pe kaafi gaadiyan fisal rahi thi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-019524",
+    "policyNumber": "CLP-2025-019592",
     "holderPhone": "+91 98195 10000",
     "vehiclePlate": "MH 01 AP 1950",
     "coverType": "Comprehensive",
-    "startDate": "2025-08-13",
-    "endDate": "2026-08-12"
+    "startDate": "2025-08-15",
+    "endDate": "2026-08-14"
   },
   "claims": []
 }

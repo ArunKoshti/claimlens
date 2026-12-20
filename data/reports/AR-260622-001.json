@@ -1,0 +1,85 @@
+{
+  "accidentNumber": "AR-260622-001",
+  "accidentAt": "2026-06-19T20:34:00+05:30",
+  "reportedAt": "2026-06-22T10:34:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Indiranagar",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Indiranagar, Bengaluru; the insured Maruti Suzuki Swift went into an unmarked pothole at night and lost control.",
+  "policeReportSummary": "Complaint recorded at Indiranagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Bhagwati Abbott",
+      "phone": "+91 98171 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20160171000",
+      "drivingLicenceValidUntil": "2036-08-10"
+    },
+    {
+      "fullName": "Bishnu Butt",
+      "phone": "+91 98171 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 03 TK 1710",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98171 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98171 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 03 TK 1710",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Arogya Nursing Home.",
+      "statement": "Bahut baarish ho rahi thi, gaddha paani se bhara tha, dikha hi nahi."
+    },
+    {
+      "partyPhone": "+91 98171 10004",
+      "role": "Witness",
+      "statement": "Many vehicles were slipping at that pothole since morning."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017156",
+    "holderPhone": "+91 98171 10000",
+    "vehiclePlate": "KA 03 TK 1710",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-08",
+    "endDate": "2026-12-07"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260622-001",
+      "claimantPhone": "+91 98171 10000",
+      "claimedAmount": 140500,
+      "damageNotes": "Front bumper torn, lower grille broken, front right wheel rim bent.",
+      "filedAt": "2026-06-22T11:30:00+05:30",
+      "approvedAmount": 114900,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-22T11:30:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-26T12:13:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-08T13:52:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

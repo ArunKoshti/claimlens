@@ -1,0 +1,94 @@
+{
+  "accidentNumber": "AR-261018-003",
+  "accidentAt": "2026-10-15T21:04:00+05:30",
+  "reportedAt": "2026-10-18T16:04:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Satellite",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Satellite main road, Ahmedabad: the insured Mahindra Bolero Pickup and a Mahindra Bolero Pickup collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Vrund Mukhopadhyay",
+      "phone": "+91 98123 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20160123000",
+      "drivingLicenceValidUntil": "2037-01-11"
+    },
+    {
+      "fullName": "Balachandra Patel",
+      "phone": "+91 98123 10002",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20180123002",
+      "drivingLicenceValidUntil": "2030-11-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "GJ 01 DA 1230",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2017,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98123 10000"
+    },
+    {
+      "plateNo": "GJ 27 KG 1232",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2021,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98123 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98123 10000",
+      "role": "Driver",
+      "vehiclePlate": "GJ 01 DA 1230",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
+    },
+    {
+      "partyPhone": "+91 98123 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "GJ 27 KG 1232",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012399",
+    "holderPhone": "+91 98123 10000",
+    "vehiclePlate": "GJ 01 DA 1230",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-06",
+    "endDate": "2027-06-05"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261024-002",
+      "claimantPhone": "+91 98123 10000",
+      "claimedAmount": 81000,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-10-24T16:59:00+05:30",
+      "approvedAmount": 61000,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-24T16:59:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-28T17:39:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-01T13:48:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
+}

@@ -1,68 +1,77 @@
 {
   "accidentNumber": "AR-261105-001",
-  "accidentAt": "2026-11-05T00:13:00+05:30",
-  "reportedAt": "2026-11-05T04:02:00+05:30",
+  "accidentAt": "2026-11-05T20:15:00+05:30",
+  "reportedAt": "2026-11-05T21:27:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Mahindra XUV700 was waiting at the traffic signal near Powai, Mumbai when a Mahindra XUV700 hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "area": "Andheri East",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Andheri East, Mumbai. The insured Maruti Suzuki Dzire braked hard, swerved and hit an electric pole.",
   "parties": [
     {
-      "fullName": "Chakradhar Ahluwalia",
-      "phone": "+91 98072 10000",
+      "fullName": "Kali Gill",
+      "phone": "+91 98052 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20150072000",
-      "drivingLicenceValidUntil": "2029-05-15"
+      "drivingLicenceNo": "MH47 20190052000",
+      "drivingLicenceValidUntil": "2037-05-01"
     },
     {
-      "fullName": "Ravi Nayar",
-      "phone": "+91 98072 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20220072002",
-      "drivingLicenceValidUntil": "2038-05-25"
+      "fullName": "Abhaya Khan",
+      "phone": "+91 98052 10004",
+      "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 KF 0720",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2024,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98072 10000"
-    },
-    {
-      "plateNo": "MH 47 FA 0722",
-      "make": "Mahindra",
-      "model": "XUV700",
+      "plateNo": "MH 01 SP 0520",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
       "manufacturingYear": 2026,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98072 10002"
+      "ownerPhone": "+91 98052 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98072 10000",
+      "partyPhone": "+91 98052 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 KF 0720",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "MH 01 SP 0520",
+      "statement": "अचानक जानवर सामने आ गया, बचाने के लिए गाड़ी मोड़ी और टकरा गई।"
     },
     {
-      "partyPhone": "+91 98072 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 FA 0722",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "partyPhone": "+91 98052 10004",
+      "role": "Witness",
+      "statement": "Cattle sit on this road every evening and there is no street light."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-007285",
-    "holderPhone": "+91 98072 10000",
-    "vehiclePlate": "MH 03 KF 0720",
+    "policyNumber": "CLP-2026-005242",
+    "holderPhone": "+91 98052 10000",
+    "vehiclePlate": "MH 01 SP 0520",
     "coverType": "Comprehensive",
-    "startDate": "2026-09-24",
-    "endDate": "2027-09-23"
+    "startDate": "2026-07-05",
+    "endDate": "2027-07-04"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261113-001",
+      "claimantPhone": "+91 98052 10000",
+      "claimedAmount": 45500,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-11-13T12:29:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-13T12:29:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-18T12:40:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

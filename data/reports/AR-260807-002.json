@@ -1,0 +1,98 @@
+{
+  "accidentNumber": "AR-260807-002",
+  "accidentAt": "2026-08-04T21:24:00+05:30",
+  "reportedAt": "2026-08-07T13:24:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Andheri East",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Andheri East junction, Mumbai, a Bajaj Pulsar 150 cut in front of the insured Maruti Suzuki Baleno. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2808/2026 registered at Andheri East police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Girija Desai",
+      "phone": "+91 98155 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20160155000",
+      "drivingLicenceValidUntil": "2032-06-10"
+    },
+    {
+      "fullName": "Trilokesh Gill",
+      "phone": "+91 98155 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH03 20090155002",
+      "drivingLicenceValidUntil": "2035-09-22"
+    },
+    {
+      "fullName": "Chatur Trivedi",
+      "phone": "+91 98155 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 NG 1550",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98155 10000"
+    },
+    {
+      "plateNo": "MH 47 YV 1552",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98155 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98155 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 NG 1550",
+      "statement": "बाइक अचानक बाईं तरफ़ से आई और आगे घुस गई, ब्रेक लगाया फिर भी लग गई।"
+    },
+    {
+      "partyPhone": "+91 98155 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 YV 1552",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
+    },
+    {
+      "partyPhone": "+91 98155 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home."
+    },
+    {
+      "partyPhone": "+91 98155 10004",
+      "role": "Witness",
+      "statement": "बाइक वाला जंक्शन से पहले गाड़ियों के बीच से निकल रहा था।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-015559",
+    "holderPhone": "+91 98155 10000",
+    "vehiclePlate": "MH 47 NG 1550",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-17",
+    "endDate": "2027-04-16"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260814-001",
+      "claimantPhone": "+91 98155 10000",
+      "claimedAmount": 187500,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-08-14T15:11:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-14T15:11:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

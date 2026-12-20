@@ -1,0 +1,101 @@
+{
+  "accidentNumber": "AR-260922-002",
+  "accidentAt": "2026-09-22T18:39:00+05:30",
+  "reportedAt": "2026-09-22T21:33:00+05:30",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "area": "Palasia",
+  "scenario": "WrongSide",
+  "description": "A Tata Ace coming on the wrong side of the Palasia flyover, Indore hit the insured Royal Enfield Classic 350 head-on at low speed.",
+  "policeReportSummary": "FIR No. 1337/2026 registered at Palasia police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Manisha Joshi",
+      "phone": "+91 98006 10000",
+      "city": "Indore",
+      "drivingLicenceNo": "MP09 20080006000",
+      "drivingLicenceValidUntil": "2038-02-09"
+    },
+    {
+      "fullName": "Anilabh Embranthiri",
+      "phone": "+91 98006 10001",
+      "city": "Indore",
+      "drivingLicenceNo": "MP09 20200006001",
+      "drivingLicenceValidUntil": "2027-06-08"
+    },
+    {
+      "fullName": "Samir Guneta",
+      "phone": "+91 98006 10002",
+      "city": "Indore",
+      "drivingLicenceNo": "MP09 20220006002",
+      "drivingLicenceValidUntil": "2035-03-23"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MP 09 WM 0060",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98006 10000"
+    },
+    {
+      "plateNo": "MP 09 TC 0062",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2015,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98006 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98006 10001",
+      "role": "Driver",
+      "vehiclePlate": "MP 09 WM 0060",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
+    },
+    {
+      "partyPhone": "+91 98006 10000",
+      "role": "Owner",
+      "vehiclePlate": "MP 09 WM 0060"
+    },
+    {
+      "partyPhone": "+91 98006 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MP 09 TC 0062",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-000621",
+    "holderPhone": "+91 98006 10000",
+    "vehiclePlate": "MP 09 WM 0060",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-08",
+    "endDate": "2027-06-07"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260928-004",
+      "claimantPhone": "+91 98006 10000",
+      "claimedAmount": 9500,
+      "damageNotes": "Front wheel bent, fork damaged, fuel tank dented.",
+      "filedAt": "2026-09-28T13:04:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-28T13:04:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-03T14:47:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260731-001",
+  "accidentAt": "2026-07-31T19:31:00+05:30",
+  "reportedAt": "2026-07-31T20:12:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Lajpat Nagar",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Kia Seltos was parked outside a shop in Lajpat Nagar, Delhi. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 468/2026 registered at Lajpat Nagar police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Girika Gupta",
+      "phone": "+91 98124 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20100124000",
+      "drivingLicenceValidUntil": "2030-10-28"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 03 ND 1240",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98124 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98124 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 03 ND 1240",
+      "statement": "बाज़ार से वापस आया तो साइड दबी हुई थी, कोई बताकर नहीं गया।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-012437",
+    "holderPhone": "+91 98124 10000",
+    "vehiclePlate": "DL 03 ND 1240",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-23",
+    "endDate": "2027-07-22"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260802-001",
+      "claimantPhone": "+91 98124 10000",
+      "claimedAmount": 46000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-08-02T13:40:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-02T13:40:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-08-08T14:08:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Repair cost was below the deductible; claimant withdrew the claim."
+        }
+      ]
+    }
+  ]
+}

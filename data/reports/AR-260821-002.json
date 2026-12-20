@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260821-002",
+  "accidentAt": "2026-08-21T18:11:00+05:30",
+  "reportedAt": "2026-08-21T23:56:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Hinjewadi",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Hinjewadi, Pune; the insured Tata Punch went into an unmarked pothole at night and lost control.",
+  "parties": [
+    {
+      "fullName": "Shwet Khanna",
+      "phone": "+91 98188 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20100188000",
+      "drivingLicenceValidUntil": "2034-07-27"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 14 HS 1880",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98188 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98188 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 14 HS 1880",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-018811",
+    "holderPhone": "+91 98188 10000",
+    "vehiclePlate": "MH 14 HS 1880",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-03",
+    "endDate": "2027-04-02"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260828-001",
+      "claimantPhone": "+91 98188 10000",
+      "claimedAmount": 375000,
+      "damageNotes": "Lower suspension arm damaged, wheel alignment out, front bumper cracked.",
+      "filedAt": "2026-08-28T13:16:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-28T13:16:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-31T14:51:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

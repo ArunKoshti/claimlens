@@ -1,77 +1,79 @@
 {
   "accidentNumber": "AR-260914-001",
-  "accidentAt": "2026-09-14T00:41:00+05:30",
-  "reportedAt": "2026-09-14T04:13:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Insured Honda Activa 6G was waiting at the traffic signal near Bandra West, Mumbai when a Mahindra XUV700 hit it from behind.",
+  "accidentAt": "2026-09-14T16:14:00+05:30",
+  "reportedAt": "2026-09-14T18:24:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Kukatpally",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Kukatpally, Hyderabad. The insured Maruti Suzuki Dzire braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "FIR No. 1412/2026 registered at Kukatpally police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Bhuvanesh Ahuja",
-      "phone": "+91 98015 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20120015000",
-      "drivingLicenceValidUntil": "2034-06-26"
-    },
-    {
-      "fullName": "Chandraketu Somayaji",
-      "phone": "+91 98015 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20210015002",
-      "drivingLicenceValidUntil": "2038-06-13"
-    },
-    {
-      "fullName": "Gajadhar Nehru",
-      "phone": "+91 98015 10004",
-      "city": "Mumbai"
+      "fullName": "Chandrabhan Ahluwalia",
+      "phone": "+91 98110 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20170110000",
+      "drivingLicenceValidUntil": "2040-12-07"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 HS 0150",
-      "make": "Honda",
-      "model": "Activa 6G",
-      "manufacturingYear": 2024,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98015 10000"
-    },
-    {
-      "plateNo": "MH 01 UV 0152",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2011,
+      "plateNo": "TS 10 CG 1100",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2014,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98015 10002"
+      "ownerPhone": "+91 98110 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98015 10000",
+      "partyPhone": "+91 98110 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 HS 0150",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
-    },
-    {
-      "partyPhone": "+91 98015 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 UV 0152",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98015 10004",
-      "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+      "vehiclePlate": "TS 10 CG 1100",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-001537",
-    "holderPhone": "+91 98015 10000",
-    "vehiclePlate": "MH 01 HS 0150",
+    "policyNumber": "CLP-2026-011097",
+    "holderPhone": "+91 98110 10000",
+    "vehiclePlate": "TS 10 CG 1100",
     "coverType": "Comprehensive",
-    "startDate": "2026-05-05",
-    "endDate": "2027-05-04"
+    "startDate": "2026-08-30",
+    "endDate": "2027-08-29"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260921-002",
+      "claimantPhone": "+91 98110 10000",
+      "claimedAmount": 68500,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-09-21T14:35:00+05:30",
+      "approvedAmount": 65300,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-21T14:35:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-24T15:09:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-28T15:41:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-01T16:24:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

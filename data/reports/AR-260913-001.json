@@ -1,0 +1,101 @@
+{
+  "accidentNumber": "AR-260913-001",
+  "accidentAt": "2026-09-12T18:27:00+05:30",
+  "reportedAt": "2026-09-13T14:27:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Anna Nagar",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Anna Nagar bus stop, Chennai was hit by the insured Royal Enfield Classic 350 and taken to hospital.",
+  "policeReportSummary": "FIR No. 1030/2026 registered at Anna Nagar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Adhiraj Patil",
+      "phone": "+91 98077 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20050077000",
+      "drivingLicenceValidUntil": "2037-11-18"
+    },
+    {
+      "fullName": "Rageshwari Dhawan",
+      "phone": "+91 98077 10001",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN01 20210077001",
+      "drivingLicenceValidUntil": "2027-01-13"
+    },
+    {
+      "fullName": "Aadinath Verma",
+      "phone": "+91 98077 10003",
+      "city": "Chennai"
+    },
+    {
+      "fullName": "Himadri Kapoor",
+      "phone": "+91 98077 10004",
+      "city": "Chennai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 22 HY 0770",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98077 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98077 10001",
+      "role": "Driver",
+      "vehiclePlate": "TN 22 HY 0770",
+      "statement": "The person crossed suddenly between two buses; I could not stop in time."
+    },
+    {
+      "partyPhone": "+91 98077 10000",
+      "role": "Owner",
+      "vehiclePlate": "TN 22 HY 0770"
+    },
+    {
+      "partyPhone": "+91 98077 10003",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Lifeline Trauma Centre for 2 days for observation.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    },
+    {
+      "partyPhone": "+91 98077 10004",
+      "role": "Witness",
+      "statement": "The pedestrian was not on the zebra crossing, but the vehicle was also going fast."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007776",
+    "holderPhone": "+91 98077 10000",
+    "vehiclePlate": "TN 22 HY 0770",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-16",
+    "endDate": "2027-07-15"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260914-001",
+      "claimantPhone": "+91 98077 10000",
+      "claimedAmount": 7500,
+      "damageNotes": "Front mudguard broken, headlamp cracked.",
+      "filedAt": "2026-09-14T16:00:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-14T16:00:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-16T17:50:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

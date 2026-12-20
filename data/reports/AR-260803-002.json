@@ -1,68 +1,84 @@
 {
   "accidentNumber": "AR-260803-002",
-  "accidentAt": "2026-08-03T00:37:00+05:30",
-  "reportedAt": "2026-08-03T19:37:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Mahindra XUV700 behind failed to stop in time and rear-ended the insured Mahindra XUV700.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-08-03T06:53:00+05:30",
+  "reportedAt": "2026-08-03T07:41:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Lajpat Nagar",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Lajpat Nagar, Delhi; the insured Royal Enfield Classic 350 went into an unmarked pothole at night and lost control.",
+  "policeReportSummary": "Complaint recorded at Lajpat Nagar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Shrishti Khatri",
-      "phone": "+91 98093 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20050093000",
-      "drivingLicenceValidUntil": "2028-01-18"
+      "fullName": "Bhagwati Bharadwaj",
+      "phone": "+91 98011 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20160011000",
+      "drivingLicenceValidUntil": "2033-08-12"
     },
     {
-      "fullName": "Sanka Joshi",
-      "phone": "+91 98093 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20170093002",
-      "drivingLicenceValidUntil": "2031-10-11"
+      "fullName": "Hiranmaya Butt",
+      "phone": "+91 98011 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 NB 0930",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2012,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98093 10000"
-    },
-    {
-      "plateNo": "MH 02 DK 0932",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2014,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98093 10002"
+      "plateNo": "DL 03 UD 0110",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98011 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98093 10000",
+      "partyPhone": "+91 98011 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 NB 0930",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "DL 03 UD 0110",
+      "statement": "Bahut baarish ho rahi thi, gaddha paani se bhara tha, dikha hi nahi."
     },
     {
-      "partyPhone": "+91 98093 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 DK 0932",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "Many vehicles were slipping at that pothole since morning."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-009340",
-    "holderPhone": "+91 98093 10000",
-    "vehiclePlate": "MH 02 NB 0930",
+    "policyNumber": "CLP-2025-001186",
+    "holderPhone": "+91 98011 10000",
+    "vehiclePlate": "DL 03 UD 0110",
     "coverType": "Comprehensive",
-    "startDate": "2026-05-28",
-    "endDate": "2027-05-27"
+    "startDate": "2025-11-02",
+    "endDate": "2026-11-01"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260805-002",
+      "claimantPhone": "+91 98011 10000",
+      "claimedAmount": 6000,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-08-05T14:38:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-05T14:38:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-08T15:50:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-08-15T16:13:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Claimant settled privately with the other party."
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,92 @@
+{
+  "accidentNumber": "AR-261018-005",
+  "accidentAt": "2026-10-15T23:09:00+05:30",
+  "reportedAt": "2026-10-18T21:09:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "New Town",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in New Town, Kolkata shows a tempo reversing into the parked insured Tata Nexon at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 484/2026 registered at New Town police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Dandapaani Bhattathiri",
+      "phone": "+91 98083 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20070083000",
+      "drivingLicenceValidUntil": "2039-01-11"
+    },
+    {
+      "fullName": "Veda Sethi",
+      "phone": "+91 98083 10001",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20060083001",
+      "drivingLicenceValidUntil": "2037-09-08"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 20 ST 0830",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2020,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98083 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98083 10001",
+      "role": "Driver",
+      "vehiclePlate": "WB 20 ST 0830",
+      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
+      "statement": "I came back from the market and found the side damaged. Nobody left a note."
+    },
+    {
+      "partyPhone": "+91 98083 10000",
+      "role": "Owner",
+      "vehiclePlate": "WB 20 ST 0830"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-008382",
+    "holderPhone": "+91 98083 10000",
+    "vehiclePlate": "WB 20 ST 0830",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-05",
+    "endDate": "2027-05-04"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261026-001",
+      "claimantPhone": "+91 98083 10000",
+      "claimedAmount": 36500,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-10-26T16:27:00+05:30",
+      "approvedAmount": 33900,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-26T16:27:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-30T17:23:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-07T11:37:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-15T12:00:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

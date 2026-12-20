@@ -1,78 +1,127 @@
 {
   "accidentNumber": "AR-261013-001",
-  "accidentAt": "2026-10-13T00:04:00+05:30",
-  "reportedAt": "2026-10-13T03:19:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-10-12T18:46:00+05:30",
+  "reportedAt": "2026-10-13T00:28:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Gariahat",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Gariahat junction, Kolkata, a Honda Activa 6G cut in front of the insured TVS Jupiter. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2483/2026 registered at Gariahat police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Bela Abbott",
-      "phone": "+91 98152 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20150152000",
-      "drivingLicenceValidUntil": "2038-05-14"
+      "fullName": "Shakti Jha",
+      "phone": "+91 98196 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20190196000",
+      "drivingLicenceValidUntil": "2036-02-27"
     },
     {
-      "fullName": "Anish Patil",
-      "phone": "+91 98152 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20130152002",
-      "drivingLicenceValidUntil": "2039-07-25"
+      "fullName": "Manik Tagore",
+      "phone": "+91 98196 10001",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20080196001",
+      "drivingLicenceValidUntil": "2037-11-09"
     },
     {
-      "fullName": "Puneet Pillai",
-      "phone": "+91 98152 10004",
-      "city": "Mumbai"
+      "fullName": "Ujjwal Dubashi",
+      "phone": "+91 98196 10002",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB06 20180196002",
+      "drivingLicenceValidUntil": "2033-02-02"
+    },
+    {
+      "fullName": "Vimal Embranthiri",
+      "phone": "+91 98196 10004",
+      "city": "Kolkata"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 JX 1520",
-      "make": "Maruti Suzuki",
-      "model": "Dzire",
-      "manufacturingYear": 2019,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98152 10000"
+      "plateNo": "WB 02 KT 1960",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98196 10000"
     },
     {
-      "plateNo": "MH 47 SG 1522",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2017,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98152 10002"
+      "plateNo": "WB 20 ZK 1962",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2020,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98196 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98152 10000",
+      "partyPhone": "+91 98196 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 47 JX 1520",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "WB 02 KT 1960",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
     },
     {
-      "partyPhone": "+91 98152 10002",
+      "partyPhone": "+91 98196 10000",
+      "role": "Owner",
+      "vehiclePlate": "WB 02 KT 1960"
+    },
+    {
+      "partyPhone": "+91 98196 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 SG 1522",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "WB 20 ZK 1962",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
     },
     {
-      "partyPhone": "+91 98152 10004",
+      "partyPhone": "+91 98196 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Sanjeevani Multispeciality."
+    },
+    {
+      "partyPhone": "+91 98196 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "The bike rider was weaving between vehicles before the junction."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-015272",
-    "holderPhone": "+91 98152 10000",
-    "vehiclePlate": "MH 47 JX 1520",
+    "policyNumber": "CLP-2026-019670",
+    "holderPhone": "+91 98196 10000",
+    "vehiclePlate": "WB 02 KT 1960",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-12",
-    "endDate": "2027-04-11"
+    "startDate": "2026-08-17",
+    "endDate": "2027-08-16"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261015-002",
+      "claimantPhone": "+91 98196 10000",
+      "claimedAmount": 34000,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-10-15T14:22:00+05:30",
+      "approvedAmount": 31900,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-15T14:22:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-18T15:44:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-02T17:41:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-08T13:52:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

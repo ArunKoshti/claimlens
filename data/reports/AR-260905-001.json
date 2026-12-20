@@ -1,91 +1,77 @@
 {
   "accidentNumber": "AR-260905-001",
-  "accidentAt": "2026-09-05T00:16:00+05:30",
-  "reportedAt": "2026-09-05T00:47:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Tata Punch behind failed to stop in time and rear-ended the insured Honda City.",
-  "policeReportSummary": "FIR No. 1162/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-09-04T22:45:00+05:30",
+  "reportedAt": "2026-09-05T00:17:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Porur",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Porur, Chennai; the insured Mahindra Bolero Pickup went into an unmarked pothole at night and lost control.",
   "parties": [
     {
-      "fullName": "Chaaruchandra Ahluwalia",
-      "phone": "+91 98148 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20190148000",
-      "drivingLicenceValidUntil": "2037-07-28"
+      "fullName": "Balgopal Varma",
+      "phone": "+91 98004 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20200004000",
+      "drivingLicenceValidUntil": "2038-10-02"
     },
     {
-      "fullName": "Bhamini Chopra",
-      "phone": "+91 98148 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20210148001",
-      "drivingLicenceValidUntil": "2040-08-18"
-    },
-    {
-      "fullName": "Upendra Patil",
-      "phone": "+91 98148 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20190148002",
-      "drivingLicenceValidUntil": "2038-08-27"
-    },
-    {
-      "fullName": "Tapan Pothuvaal",
-      "phone": "+91 98148 10004",
-      "city": "Mumbai"
+      "fullName": "Devi Pillai",
+      "phone": "+91 98004 10004",
+      "city": "Chennai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 VJ 1480",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2019,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98148 10000"
-    },
-    {
-      "plateNo": "MH 01 EU 1482",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2025,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98148 10002"
+      "plateNo": "TN 22 BF 0040",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2014,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98004 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98148 10001",
+      "partyPhone": "+91 98004 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 VJ 1480",
-      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "TN 22 BF 0040",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     },
     {
-      "partyPhone": "+91 98148 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 47 VJ 1480"
-    },
-    {
-      "partyPhone": "+91 98148 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 EU 1482",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98148 10004",
+      "partyPhone": "+91 98004 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "सुबह से उस गड्ढे पर कई गाड़ियाँ फिसल रही थीं।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-014821",
-    "holderPhone": "+91 98148 10000",
-    "vehiclePlate": "MH 47 VJ 1480",
+    "policyNumber": "CLP-2026-000424",
+    "holderPhone": "+91 98004 10000",
+    "vehiclePlate": "TN 22 BF 0040",
     "coverType": "Comprehensive",
-    "startDate": "2026-01-11",
-    "endDate": "2027-01-10"
+    "startDate": "2026-08-20",
+    "endDate": "2027-08-19"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260906-001",
+      "claimantPhone": "+91 98004 10000",
+      "claimedAmount": 48000,
+      "damageNotes": "Front bumper torn, lower grille broken, front right wheel rim bent.",
+      "filedAt": "2026-09-06T11:55:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-06T11:55:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-10T13:06:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
 }

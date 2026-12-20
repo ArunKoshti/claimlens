@@ -1,67 +1,61 @@
 {
   "accidentNumber": "AR-261107-001",
-  "accidentAt": "2026-11-07T00:00:00+05:30",
-  "reportedAt": "2026-11-07T02:00:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Dadar, Mumbai when a Eicher Pro 2049 hit it from behind.",
+  "accidentAt": "2026-11-07T16:00:00+05:30",
+  "reportedAt": "2026-11-07T18:00:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Rohini",
+  "scenario": "StrayAnimal",
+  "description": "Stray dogs ran across the road at Rohini, Delhi; the insured Hero Splendor Plus swerved and hit a parked handcart.",
   "parties": [
     {
       "fullName": "Agnimitra Patil",
       "phone": "+91 98134 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20080134000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20080134000",
       "drivingLicenceValidUntil": "2033-10-07"
-    },
-    {
-      "fullName": "Sitara Pillai",
-      "phone": "+91 98134 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20200134002",
-      "drivingLicenceValidUntil": "2029-04-12"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 KM 1340",
+      "plateNo": "DL 04 KM 1340",
       "make": "Hero",
       "model": "Splendor Plus",
       "manufacturingYear": 2012,
       "vehicleType": "TwoWheeler",
       "ownerPhone": "+91 98134 10000"
-    },
-    {
-      "plateNo": "MH 03 XJ 1342",
-      "make": "Eicher",
-      "model": "Pro 2049",
-      "manufacturingYear": 2013,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98134 10002"
     }
   ],
   "involvements": [
     {
       "partyPhone": "+91 98134 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 KM 1340",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
-    },
-    {
-      "partyPhone": "+91 98134 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 XJ 1342",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "DL 04 KM 1340",
+      "statement": "अचानक जानवर सामने आ गया, बचाने के लिए गाड़ी मोड़ी और टकरा गई।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-013449",
+    "policyNumber": "CLP-2026-013485",
     "holderPhone": "+91 98134 10000",
-    "vehiclePlate": "MH 02 KM 1340",
+    "vehiclePlate": "DL 04 KM 1340",
     "coverType": "Comprehensive",
-    "startDate": "2026-01-24",
-    "endDate": "2027-01-23"
+    "startDate": "2026-06-28",
+    "endDate": "2027-06-27"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261109-002",
+      "claimantPhone": "+91 98134 10000",
+      "claimedAmount": 7500,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-11-09T12:08:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-09T12:08:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

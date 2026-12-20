@@ -1,0 +1,95 @@
+{
+  "accidentNumber": "AR-260901-001",
+  "accidentAt": "2026-09-01T15:47:00+05:30",
+  "reportedAt": "2026-09-01T16:35:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Electronic City",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Electronic City stretch in Bengaluru; the Maruti Suzuki Swift behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "policeReportSummary": "FIR No. 645/2026 registered at Electronic City police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Adwitiya Guha",
+      "phone": "+91 98095 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20070095000",
+      "drivingLicenceValidUntil": "2026-08-16"
+    },
+    {
+      "fullName": "Swami Johar",
+      "phone": "+91 98095 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20160095002",
+      "drivingLicenceValidUntil": "2033-12-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 03 HM 0950",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98095 10000"
+    },
+    {
+      "plateNo": "KA 01 RW 0952",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98095 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98095 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 03 HM 0950",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98095 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 01 RW 0952",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-009589",
+    "holderPhone": "+91 98095 10000",
+    "vehiclePlate": "KA 03 HM 0950",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-25",
+    "endDate": "2027-07-24"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260905-002",
+      "claimantPhone": "+91 98095 10000",
+      "claimedAmount": 4500,
+      "damageNotes": "Rear mudguard broken, number plate bent, tail lamp cracked.",
+      "filedAt": "2026-09-05T16:58:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-05T16:58:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-08T17:40:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-19T11:50:00+05:30",
+          "changedBy": "surveyor.anand",
+          "reason": "Driver's licence had expired on the accident date."
+        }
+      ]
+    }
+  ]
+}

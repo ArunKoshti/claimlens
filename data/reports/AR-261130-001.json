@@ -1,79 +1,83 @@
 {
   "accidentNumber": "AR-261130-001",
-  "accidentAt": "2026-11-30T00:09:00+05:30",
-  "reportedAt": "2026-11-30T02:43:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
+  "accidentAt": "2026-11-30T16:16:00+05:30",
+  "reportedAt": "2026-11-30T19:44:00+05:30",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "area": "Sanganer",
+  "scenario": "WrongSide",
+  "description": "A Tata Nexon coming on the wrong side of the Sanganer flyover, Jaipur hit the insured Honda Activa 6G head-on at low speed.",
+  "policeReportSummary": "Complaint recorded at Sanganer police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Subhash Rana",
-      "phone": "+91 98054 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20080054000",
-      "drivingLicenceValidUntil": "2038-10-08"
+      "fullName": "Balaaditya Varma",
+      "phone": "+91 98023 10000",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ14 20210023000",
+      "drivingLicenceValidUntil": "2036-01-26"
     },
     {
-      "fullName": "Minakshi Verma",
-      "phone": "+91 98054 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20070054001",
-      "drivingLicenceValidUntil": "2037-09-27"
-    },
-    {
-      "fullName": "Dhanapati Joshi",
-      "phone": "+91 98054 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20170054002",
-      "drivingLicenceValidUntil": "2038-06-19"
+      "fullName": "Bhoopati Banerjee",
+      "phone": "+91 98023 10002",
+      "city": "Jaipur",
+      "drivingLicenceNo": "RJ45 20200023002",
+      "drivingLicenceValidUntil": "2039-09-18"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 KW 0540",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2018,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98054 10000"
+      "plateNo": "RJ 14 KU 0230",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2024,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98023 10000"
     },
     {
-      "plateNo": "MH 03 DN 0542",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2020,
+      "plateNo": "RJ 45 CK 0232",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2019,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98054 10002"
+      "ownerPhone": "+91 98023 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98054 10001",
+      "partyPhone": "+91 98023 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 KW 0540",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "RJ 14 KU 0230",
+      "statement": "दूसरी गाड़ी यू-टर्न बचाने के लिए उलटी तरफ़ से आ रही थी।"
     },
     {
-      "partyPhone": "+91 98054 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 01 KW 0540"
-    },
-    {
-      "partyPhone": "+91 98054 10002",
+      "partyPhone": "+91 98023 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 DN 0542",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "vehiclePlate": "RJ 45 CK 0232",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-005466",
-    "holderPhone": "+91 98054 10000",
-    "vehiclePlate": "MH 01 KW 0540",
+    "policyNumber": "CLP-2026-002334",
+    "holderPhone": "+91 98023 10000",
+    "vehiclePlate": "RJ 14 KU 0230",
     "coverType": "Comprehensive",
-    "startDate": "2026-03-01",
-    "endDate": "2027-02-28"
+    "startDate": "2026-11-11",
+    "endDate": "2027-11-10"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261206-001",
+      "claimantPhone": "+91 98023 10000",
+      "claimedAmount": 30000,
+      "damageNotes": "Front wheel bent, fork damaged, fuel tank dented.",
+      "filedAt": "2026-12-06T12:41:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-12-06T12:41:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

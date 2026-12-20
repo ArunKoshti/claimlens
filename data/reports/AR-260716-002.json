@@ -1,0 +1,110 @@
+{
+  "accidentNumber": "AR-260716-002",
+  "accidentAt": "2026-07-16T21:55:00+05:30",
+  "reportedAt": "2026-07-16T23:20:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Satellite",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Satellite stretch in Ahmedabad; the Suzuki Access 125 behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
+  "policeReportSummary": "FIR No. 2094/2026 registered at Satellite police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Aatmaj Pilla",
+      "phone": "+91 98020 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20190020000",
+      "drivingLicenceValidUntil": "2028-12-02"
+    },
+    {
+      "fullName": "Digambar Dwivedi",
+      "phone": "+91 98020 10002",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20180020002",
+      "drivingLicenceValidUntil": "2028-06-16"
+    },
+    {
+      "fullName": "Bhooshit Asan",
+      "phone": "+91 98020 10004",
+      "city": "Ahmedabad"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "GJ 01 GH 0200",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98020 10000"
+    },
+    {
+      "plateNo": "GJ 27 ZY 0202",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98020 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98020 10000",
+      "role": "Driver",
+      "vehiclePlate": "GJ 01 GH 0200",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98020 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "GJ 27 ZY 0202",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98020 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002049",
+    "holderPhone": "+91 98020 10000",
+    "vehiclePlate": "GJ 01 GH 0200",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-04",
+    "endDate": "2027-03-03"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260723-001",
+      "claimantPhone": "+91 98020 10000",
+      "claimedAmount": 3500,
+      "damageNotes": "Rear mudguard broken, number plate bent, tail lamp cracked.",
+      "filedAt": "2026-07-23T10:14:00+05:30",
+      "approvedAmount": 2100,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-23T10:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-26T11:44:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-05T12:10:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-09T13:57:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

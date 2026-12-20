@@ -1,0 +1,78 @@
+{
+  "accidentNumber": "AR-261031-002",
+  "accidentAt": "2026-10-30T19:17:00+05:30",
+  "reportedAt": "2026-10-31T17:17:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Karol Bagh",
+  "scenario": "RearEnd",
+  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Karol Bagh, Delhi when a Tata Ace hit it from behind.",
+  "policeReportSummary": "FIR No. 982/2026 registered at Karol Bagh police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Bhagavaan Varrier",
+      "phone": "+91 98061 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20050061000",
+      "drivingLicenceValidUntil": "2033-08-19"
+    },
+    {
+      "fullName": "Bilva Mehrotra",
+      "phone": "+91 98061 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20200061002",
+      "drivingLicenceValidUntil": "2039-12-17"
+    },
+    {
+      "fullName": "Anamika Kaul",
+      "phone": "+91 98061 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 04 DV 0610",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98061 10000"
+    },
+    {
+      "plateNo": "DL 03 UX 0612",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2017,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98061 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98061 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 04 DV 0610",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+    },
+    {
+      "partyPhone": "+91 98061 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 03 UX 0612",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98061 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006181",
+    "holderPhone": "+91 98061 10000",
+    "vehiclePlate": "DL 04 DV 0610",
+    "coverType": "Comprehensive",
+    "startDate": "2026-09-27",
+    "endDate": "2027-09-26"
+  },
+  "claims": []
+}

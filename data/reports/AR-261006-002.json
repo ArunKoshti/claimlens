@@ -1,68 +1,100 @@
 {
   "accidentNumber": "AR-261006-002",
-  "accidentAt": "2026-10-05T00:21:00+05:30",
-  "reportedAt": "2026-10-06T13:21:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Mahindra XUV700 behind failed to stop in time and rear-ended the insured Toyota Innova Crysta.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-10-06T04:57:00+05:30",
+  "reportedAt": "2026-10-06T09:34:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Mayur Vihar",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Mayur Vihar, Delhi; the insured Mahindra Bolero Pickup went into an unmarked pothole at night and lost control.",
   "parties": [
     {
-      "fullName": "Deeksha Desai",
-      "phone": "+91 98079 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20120079000",
-      "drivingLicenceValidUntil": "2038-04-25"
+      "fullName": "Kanak Kapoor",
+      "phone": "+91 98154 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20220154000",
+      "drivingLicenceValidUntil": "2038-09-21"
     },
     {
-      "fullName": "Menka Marar",
-      "phone": "+91 98079 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20140079002",
-      "drivingLicenceValidUntil": "2036-03-02"
+      "fullName": "Gemine Rana",
+      "phone": "+91 98154 10001",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20060154001",
+      "drivingLicenceValidUntil": "2037-04-14"
+    },
+    {
+      "fullName": "Sarvin Menon",
+      "phone": "+91 98154 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 CE 0790",
-      "make": "Toyota",
-      "model": "Innova Crysta",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98079 10000"
-    },
-    {
-      "plateNo": "MH 02 NV 0792",
+      "plateNo": "DL 09 DD 1540",
       "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2022,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98079 10002"
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2026,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98154 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98079 10000",
+      "partyPhone": "+91 98154 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 47 CE 0790",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 09 DD 1540",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     },
     {
-      "partyPhone": "+91 98079 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 NV 0792",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98154 10000",
+      "role": "Owner",
+      "vehiclePlate": "DL 09 DD 1540"
+    },
+    {
+      "partyPhone": "+91 98154 10004",
+      "role": "Witness",
+      "statement": "Subah se us gaddhe pe kaafi gaadiyan fisal rahi thi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-007910",
-    "holderPhone": "+91 98079 10000",
-    "vehiclePlate": "MH 47 CE 0790",
+    "policyNumber": "CLP-2026-015448",
+    "holderPhone": "+91 98154 10000",
+    "vehiclePlate": "DL 09 DD 1540",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-22",
-    "endDate": "2026-12-21"
+    "startDate": "2026-07-22",
+    "endDate": "2027-07-21"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261008-001",
+      "claimantPhone": "+91 98154 10000",
+      "claimedAmount": 53000,
+      "damageNotes": "Lower suspension arm damaged, wheel alignment out, front bumper cracked.",
+      "filedAt": "2026-10-08T12:38:00+05:30",
+      "approvedAmount": 44200,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-08T12:38:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-13T14:10:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-26T14:53:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-30T16:13:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

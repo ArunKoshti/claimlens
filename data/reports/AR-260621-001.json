@@ -1,0 +1,90 @@
+{
+  "accidentNumber": "AR-260621-001",
+  "accidentAt": "2026-06-21T01:15:00+05:30",
+  "reportedAt": "2026-06-21T02:01:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Hinjewadi",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Hinjewadi bus stop, Pune was hit by the insured Honda City and taken to hospital.",
+  "policeReportSummary": "FIR No. 2897/2026 registered at Hinjewadi police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Agrata Khan",
+      "phone": "+91 98076 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20090076000",
+      "drivingLicenceValidUntil": "2029-01-05"
+    },
+    {
+      "fullName": "Annapurna Iyer",
+      "phone": "+91 98076 10003",
+      "city": "Pune"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 14 VW 0760",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98076 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98076 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 14 VW 0760",
+      "statement": "Woh do buson ke beech se achanak road cross karne lage, main ruk nahi paaya."
+    },
+    {
+      "partyPhone": "+91 98076 10003",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to Arogya Nursing Home for surgery.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007645",
+    "holderPhone": "+91 98076 10000",
+    "vehiclePlate": "MH 14 VW 0760",
+    "coverType": "ThirdParty",
+    "startDate": "2026-02-09",
+    "endDate": "2027-02-08"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260623-001",
+      "claimantPhone": "+91 98076 10000",
+      "claimedAmount": 109500,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-06-23T14:43:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-23T14:43:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-24T15:16:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-02T16:00:00+05:30",
+          "changedBy": "surveyor.kavya",
+          "reason": "Policy is third-party only; own damage is not covered."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-07-08T16:58:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
+}

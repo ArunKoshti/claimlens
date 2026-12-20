@@ -1,0 +1,72 @@
+{
+  "accidentNumber": "AR-261110-002",
+  "accidentAt": "2026-11-10T19:22:00+05:30",
+  "reportedAt": "2026-11-10T21:28:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Lajpat Nagar",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Lajpat Nagar, Delhi. The insured Maruti Suzuki Swift skidded on a waterlogged pothole and hit the road divider.",
+  "policeReportSummary": "Complaint recorded at Lajpat Nagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Gautam Kaul",
+      "phone": "+91 98021 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20140021000",
+      "drivingLicenceValidUntil": "2036-08-19"
+    },
+    {
+      "fullName": "Giriraj Ganaka",
+      "phone": "+91 98021 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 04 RL 0210",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98021 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98021 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 04 RL 0210",
+      "statement": "Bahut baarish ho rahi thi, gaddha paani se bhara tha, dikha hi nahi."
+    },
+    {
+      "partyPhone": "+91 98021 10004",
+      "role": "Witness",
+      "statement": "Subah se us gaddhe pe kaafi gaadiyan fisal rahi thi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-002162",
+    "holderPhone": "+91 98021 10000",
+    "vehiclePlate": "DL 04 RL 0210",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261112-001",
+      "claimantPhone": "+91 98021 10000",
+      "claimedAmount": 96000,
+      "damageNotes": "Lower suspension arm damaged, wheel alignment out, front bumper cracked.",
+      "filedAt": "2026-11-12T10:04:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-12T10:04:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

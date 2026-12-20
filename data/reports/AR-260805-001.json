@@ -1,78 +1,127 @@
 {
   "accidentNumber": "AR-260805-001",
-  "accidentAt": "2026-08-05T00:18:00+05:30",
-  "reportedAt": "2026-08-05T04:41:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Insured Hyundai Creta was waiting at the traffic signal near Goregaon, Mumbai when a Mahindra XUV700 hit it from behind.",
-  "policeReportSummary": "FIR No. 706/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-07-28T15:20:00+05:30",
+  "reportedAt": "2026-08-05T17:20:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Lajpat Nagar",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Lajpat Nagar junction, Delhi, a Honda Activa 6G cut in front of the insured Kia Seltos. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1059/2026 registered at Lajpat Nagar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Chidaakaash Agarwal",
-      "phone": "+91 98186 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20220186000",
-      "drivingLicenceValidUntil": "2033-02-20"
+      "fullName": "Manisha Gandhi",
+      "phone": "+91 98166 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20080166000",
+      "drivingLicenceValidUntil": "2028-02-07"
     },
     {
-      "fullName": "Bhudev Bhat",
-      "phone": "+91 98186 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20050186002",
-      "drivingLicenceValidUntil": "2038-03-21"
+      "fullName": "Vaishno Varma",
+      "phone": "+91 98166 10001",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20120166001",
+      "drivingLicenceValidUntil": "2029-08-04"
     },
     {
-      "fullName": "Bishnu Desai",
-      "phone": "+91 98186 10004",
-      "city": "Mumbai"
+      "fullName": "Lavanya Pothuvaal",
+      "phone": "+91 98166 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20200166002",
+      "drivingLicenceValidUntil": "2027-01-01"
+    },
+    {
+      "fullName": "Hiranmaya Butt",
+      "phone": "+91 98011 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 NK 1860",
-      "make": "Hyundai",
-      "model": "Creta",
-      "manufacturingYear": 2024,
+      "plateNo": "DL 03 VU 1660",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2025,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98186 10000"
+      "ownerPhone": "+91 98166 10000"
     },
     {
-      "plateNo": "MH 47 DL 1862",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98186 10002"
+      "plateNo": "DL 08 SF 1662",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98166 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98186 10000",
+      "partyPhone": "+91 98166 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 47 NK 1860",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "DL 03 VU 1660",
+      "statement": "Bike achanak left se aayi aur aage ghus gayi, brake lagaya phir bhi lag gayi."
     },
     {
-      "partyPhone": "+91 98186 10002",
+      "partyPhone": "+91 98166 10000",
+      "role": "Owner",
+      "vehiclePlate": "DL 03 VU 1660"
+    },
+    {
+      "partyPhone": "+91 98166 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 DL 1862",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "DL 08 SF 1662",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
     },
     {
-      "partyPhone": "+91 98186 10004",
+      "partyPhone": "+91 98166 10002",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to City Care Hospital for 2 days for observation."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
       "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "statement": "Bike wala junction se pehle gaadiyon ke beech se nikal raha tha."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-018611",
-    "holderPhone": "+91 98186 10000",
-    "vehiclePlate": "MH 47 NK 1860",
+    "policyNumber": "CLP-2025-016631",
+    "holderPhone": "+91 98166 10000",
+    "vehiclePlate": "DL 03 VU 1660",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-18",
-    "endDate": "2027-07-17"
+    "startDate": "2025-09-15",
+    "endDate": "2026-09-14"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260806-001",
+      "claimantPhone": "+91 98166 10000",
+      "claimedAmount": 128000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-08-06T10:14:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-06T10:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-07T10:35:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-08-20T10:56:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Accident was reported to the insurer too late for a spot survey."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-08-30T12:27:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
 }

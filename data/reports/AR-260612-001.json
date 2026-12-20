@@ -1,0 +1,98 @@
+{
+  "accidentNumber": "AR-260612-001",
+  "accidentAt": "2026-06-12T07:52:00+05:30",
+  "reportedAt": "2026-06-12T12:52:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Jayanagar",
+  "scenario": "WrongSide",
+  "description": "A Suzuki Access 125 coming on the wrong side of the Jayanagar flyover, Bengaluru hit the insured Honda City head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Durgeshwari Desai",
+      "phone": "+91 98098 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20130098000",
+      "drivingLicenceValidUntil": "2036-07-22"
+    },
+    {
+      "fullName": "Aishani Saini",
+      "phone": "+91 98098 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20140098002",
+      "drivingLicenceValidUntil": "2036-10-15"
+    },
+    {
+      "fullName": "Agneya Pillai",
+      "phone": "+91 98098 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 05 LT 0980",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98098 10000"
+    },
+    {
+      "plateNo": "KA 01 JN 0982",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98098 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98098 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 05 LT 0980",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
+    },
+    {
+      "partyPhone": "+91 98098 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 01 JN 0982",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    },
+    {
+      "partyPhone": "+91 98098 10004",
+      "role": "Witness",
+      "statement": "The vehicle was clearly on the wrong side; this happens here often."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-009869",
+    "holderPhone": "+91 98098 10000",
+    "vehiclePlate": "KA 05 LT 0980",
+    "coverType": "Comprehensive",
+    "startDate": "2025-07-22",
+    "endDate": "2026-07-21"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260615-001",
+      "claimantPhone": "+91 98098 10000",
+      "claimedAmount": 21000,
+      "damageNotes": "Front bumper, bonnet and both headlamps damaged; radiator leaking.",
+      "filedAt": "2026-06-15T13:40:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-15T13:40:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-16T14:37:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

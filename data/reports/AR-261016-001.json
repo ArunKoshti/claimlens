@@ -1,78 +1,121 @@
 {
   "accidentNumber": "AR-261016-001",
-  "accidentAt": "2026-10-16T00:26:00+05:30",
-  "reportedAt": "2026-10-16T03:47:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
+  "accidentAt": "2026-10-16T20:56:00+05:30",
+  "reportedAt": "2026-10-16T22:46:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Dwarka",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Tata Punch behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "description": "Slow-moving traffic on the Dwarka stretch in Delhi; the Bajaj Pulsar 150 behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
   "parties": [
     {
-      "fullName": "Abhaya Pilla",
-      "phone": "+91 98039 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20210039000",
-      "drivingLicenceValidUntil": "2027-04-26"
+      "fullName": "Shridevi Mehrotra",
+      "phone": "+91 98185 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20220185000",
+      "drivingLicenceValidUntil": "2033-02-28"
     },
     {
-      "fullName": "Manik Pilla",
-      "phone": "+91 98039 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20060039002",
-      "drivingLicenceValidUntil": "2027-06-23"
+      "fullName": "Laxman Nehru",
+      "phone": "+91 98185 10001",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20210185001",
+      "drivingLicenceValidUntil": "2039-06-19"
     },
     {
-      "fullName": "Chanakya Shah",
-      "phone": "+91 98039 10004",
-      "city": "Mumbai"
+      "fullName": "Chatura Mishra",
+      "phone": "+91 98185 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20090185002",
+      "drivingLicenceValidUntil": "2038-03-27"
+    },
+    {
+      "fullName": "Sachin Sethi",
+      "phone": "+91 98185 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 RW 0390",
-      "make": "Honda",
-      "model": "Activa 6G",
-      "manufacturingYear": 2023,
+      "plateNo": "DL 03 GP 1850",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2015,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98039 10000"
+      "ownerPhone": "+91 98185 10000"
     },
     {
-      "plateNo": "MH 03 LG 0392",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2025,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98039 10002"
+      "plateNo": "DL 03 JS 1852",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98185 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98039 10000",
+      "partyPhone": "+91 98185 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 47 RW 0390",
-      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 03 GP 1850",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
     },
     {
-      "partyPhone": "+91 98039 10002",
+      "partyPhone": "+91 98185 10000",
+      "role": "Owner",
+      "vehiclePlate": "DL 03 GP 1850"
+    },
+    {
+      "partyPhone": "+91 98185 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 LG 0392",
+      "vehiclePlate": "DL 03 JS 1852",
       "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
     },
     {
-      "partyPhone": "+91 98039 10004",
+      "partyPhone": "+91 98185 10004",
       "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-003920",
-    "holderPhone": "+91 98039 10000",
-    "vehiclePlate": "MH 47 RW 0390",
-    "coverType": "Comprehensive",
-    "startDate": "2026-03-31",
-    "endDate": "2027-03-30"
+    "policyNumber": "CLP-2026-018530",
+    "holderPhone": "+91 98185 10000",
+    "vehiclePlate": "DL 03 GP 1850",
+    "coverType": "ThirdParty",
+    "startDate": "2026-04-28",
+    "endDate": "2027-04-27"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261019-001",
+      "claimantPhone": "+91 98185 10000",
+      "claimedAmount": 5000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-10-19T10:25:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-19T10:25:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-20T11:39:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-11-02T12:51:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Policy is third-party only; own damage is not covered."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-11-12T13:37:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

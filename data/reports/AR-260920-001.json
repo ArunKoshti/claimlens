@@ -1,79 +1,90 @@
 {
   "accidentNumber": "AR-260920-001",
-  "accidentAt": "2026-09-20T00:31:00+05:30",
-  "reportedAt": "2026-09-20T03:15:00+05:30",
+  "accidentAt": "2026-09-20T10:04:00+05:30",
+  "reportedAt": "2026-09-20T13:19:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Maruti Suzuki Swift.",
-  "policeReportSummary": "FIR No. 801/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "area": "Powai",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Powai bus stop, Mumbai was hit by the insured Maruti Suzuki Dzire and taken to hospital.",
+  "policeReportSummary": "FIR No. 1677/2026 registered at Powai police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Mandaakin Devar",
-      "phone": "+91 98166 10000",
+      "fullName": "Bela Abbott",
+      "phone": "+91 98152 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20190166000",
-      "drivingLicenceValidUntil": "2029-02-05"
+      "drivingLicenceNo": "MH47 20150152000",
+      "drivingLicenceValidUntil": "2038-05-14"
     },
     {
-      "fullName": "Chetanaanand Bharadwaj",
-      "phone": "+91 98166 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20150166002",
-      "drivingLicenceValidUntil": "2029-03-22"
-    },
-    {
-      "fullName": "Arya Nayar",
-      "phone": "+91 98011 10004",
+      "fullName": "Anilaabh Iyer",
+      "phone": "+91 98152 10003",
       "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 FV 1660",
+      "plateNo": "MH 47 JX 1520",
       "make": "Maruti Suzuki",
-      "model": "Swift",
-      "manufacturingYear": 2023,
+      "model": "Dzire",
+      "manufacturingYear": 2019,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98166 10000"
-    },
-    {
-      "plateNo": "MH 02 XA 1662",
-      "make": "Maruti Suzuki",
-      "model": "Baleno",
-      "manufacturingYear": 2010,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98166 10002"
+      "ownerPhone": "+91 98152 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98166 10000",
+      "partyPhone": "+91 98152 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 FV 1660",
-      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Shanti Memorial Hospital.",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "MH 47 JX 1520",
+      "statement": "Woh do buson ke beech se achanak road cross karne lage, main ruk nahi paaya."
     },
     {
-      "partyPhone": "+91 98166 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 XA 1662",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98011 10004",
-      "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "partyPhone": "+91 98152 10003",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Arogya Nursing Home.",
+      "statement": "मैं ज़ेबरा क्रॉसिंग पर था, गाड़ी तेज़ आई।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-016613",
-    "holderPhone": "+91 98166 10000",
-    "vehiclePlate": "MH 47 FV 1660",
+    "policyNumber": "CLP-2025-015290",
+    "holderPhone": "+91 98152 10000",
+    "vehiclePlate": "MH 47 JX 1520",
     "coverType": "Comprehensive",
-    "startDate": "2026-02-06",
-    "endDate": "2027-02-05"
+    "startDate": "2025-11-10",
+    "endDate": "2026-11-09"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260925-001",
+      "claimantPhone": "+91 98152 10000",
+      "claimedAmount": 33500,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-09-25T14:01:00+05:30",
+      "approvedAmount": 26800,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-25T14:01:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-27T15:21:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-03T16:01:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-11T17:04:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

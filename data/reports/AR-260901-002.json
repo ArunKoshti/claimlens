@@ -1,0 +1,117 @@
+{
+  "accidentNumber": "AR-260901-002",
+  "accidentAt": "2026-09-01T15:05:00+05:30",
+  "reportedAt": "2026-09-01T16:41:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Adyar",
+  "scenario": "WrongSide",
+  "description": "A Eicher Pro 2049 coming on the wrong side of the Adyar flyover, Chennai hit the insured Honda City head-on at low speed.",
+  "policeReportSummary": "Complaint recorded at Adyar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Bhavani Abbott",
+      "phone": "+91 98190 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN09 20170190000",
+      "drivingLicenceValidUntil": "2035-12-06"
+    },
+    {
+      "fullName": "Giriraj Gill",
+      "phone": "+91 98190 10001",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN22 20050190001",
+      "drivingLicenceValidUntil": "2027-03-13"
+    },
+    {
+      "fullName": "Elakshi Gill",
+      "phone": "+91 98190 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN22 20110190002",
+      "drivingLicenceValidUntil": "2028-08-02"
+    },
+    {
+      "fullName": "Chandini Iyengar",
+      "phone": "+91 98190 10004",
+      "city": "Chennai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 22 CY 1900",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98190 10000"
+    },
+    {
+      "plateNo": "TN 07 ZY 1902",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2015,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98190 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98190 10001",
+      "role": "Driver",
+      "vehiclePlate": "TN 22 CY 1900",
+      "statement": "दूसरी गाड़ी यू-टर्न बचाने के लिए उलटी तरफ़ से आ रही थी।"
+    },
+    {
+      "partyPhone": "+91 98190 10000",
+      "role": "Owner",
+      "vehiclePlate": "TN 22 CY 1900"
+    },
+    {
+      "partyPhone": "+91 98190 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TN 07 ZY 1902",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
+    },
+    {
+      "partyPhone": "+91 98190 10004",
+      "role": "Witness",
+      "statement": "Gaadi saaf ulti side pe thi, yahan aisa aksar hota hai."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-019052",
+    "holderPhone": "+91 98190 10000",
+    "vehiclePlate": "TN 22 CY 1900",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-03",
+    "endDate": "2026-10-02"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260905-003",
+      "claimantPhone": "+91 98190 10000",
+      "claimedAmount": 97500,
+      "damageNotes": "Front bumper, bonnet and both headlamps damaged; radiator leaking.",
+      "filedAt": "2026-09-05T18:28:00+05:30",
+      "approvedAmount": 92600,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-05T18:28:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-08T15:12:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-12T16:38:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

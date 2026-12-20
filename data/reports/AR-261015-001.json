@@ -1,67 +1,105 @@
 {
   "accidentNumber": "AR-261015-001",
-  "accidentAt": "2026-10-14T00:57:00+05:30",
-  "reportedAt": "2026-10-15T04:57:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Andheri East stretch in Mumbai; the Maruti Suzuki Swift behind failed to stop in time and rear-ended the insured Tata Nexon.",
+  "accidentAt": "2026-10-15T06:02:00+05:30",
+  "reportedAt": "2026-10-15T10:56:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Lajpat Nagar",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Lajpat Nagar junction, Delhi, a Hero Splendor Plus cut in front of the insured Mahindra Scorpio-N. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1522/2026 registered at Lajpat Nagar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Balaaditya Shah",
-      "phone": "+91 98183 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20200183000",
-      "drivingLicenceValidUntil": "2040-01-24"
+      "fullName": "Abani Abbott",
+      "phone": "+91 98114 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20130114000",
+      "drivingLicenceValidUntil": "2027-10-21"
     },
     {
-      "fullName": "Dhruv Ganaka",
-      "phone": "+91 98183 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20210183002",
-      "drivingLicenceValidUntil": "2027-01-19"
+      "fullName": "Ekdant Talwar",
+      "phone": "+91 98114 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20090114002",
+      "drivingLicenceValidUntil": "2033-11-08"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 JA 1830",
-      "make": "Tata",
-      "model": "Nexon",
-      "manufacturingYear": 2013,
+      "plateNo": "DL 09 SW 1140",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "manufacturingYear": 2014,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98183 10000"
+      "ownerPhone": "+91 98114 10000"
     },
     {
-      "plateNo": "MH 03 AZ 1832",
-      "make": "Maruti Suzuki",
-      "model": "Swift",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98183 10002"
+      "plateNo": "DL 09 RA 1142",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98114 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98183 10000",
+      "partyPhone": "+91 98114 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 JA 1830",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "DL 09 SW 1140",
+      "statement": "बाइक अचानक बाईं तरफ़ से आई और आगे घुस गई, ब्रेक लगाया फिर भी लग गई।"
     },
     {
-      "partyPhone": "+91 98183 10002",
+      "partyPhone": "+91 98114 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 AZ 1832",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "vehiclePlate": "DL 09 RA 1142",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
+    },
+    {
+      "partyPhone": "+91 98114 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Lifeline Trauma Centre."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-018363",
-    "holderPhone": "+91 98183 10000",
-    "vehiclePlate": "MH 03 JA 1830",
-    "coverType": "ThirdParty",
-    "startDate": "2026-02-28",
-    "endDate": "2027-02-27"
+    "policyNumber": "CLP-2026-011432",
+    "holderPhone": "+91 98114 10000",
+    "vehiclePlate": "DL 09 SW 1140",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-12",
+    "endDate": "2027-06-11"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261021-001",
+      "claimantPhone": "+91 98114 10000",
+      "claimedAmount": 198500,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-10-21T11:44:00+05:30",
+      "approvedAmount": 137800,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-21T11:44:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-23T12:42:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-02T13:38:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-08T14:02:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

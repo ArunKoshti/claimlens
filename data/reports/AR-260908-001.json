@@ -1,68 +1,110 @@
 {
   "accidentNumber": "AR-260908-001",
-  "accidentAt": "2026-09-08T00:38:00+05:30",
-  "reportedAt": "2026-09-08T01:16:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Ashok Leyland Dost was waiting at the traffic signal near Powai, Mumbai when a Honda City hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-09-05T22:19:00+05:30",
+  "reportedAt": "2026-09-08T19:19:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Karol Bagh",
+  "scenario": "WrongSide",
+  "description": "A Honda City coming on the wrong side of the Karol Bagh flyover, Delhi hit the insured Bajaj Pulsar 150 head-on at low speed.",
+  "policeReportSummary": "Traffic police attended the spot at Karol Bagh. Breath analyser test of the insured driver was positive (93 mg/100 ml).",
   "parties": [
     {
-      "fullName": "Siddarth Rana",
-      "phone": "+91 98035 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20070035000",
-      "drivingLicenceValidUntil": "2040-06-12"
+      "fullName": "Bhaaswar Varrier",
+      "phone": "+91 98099 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20070099000",
+      "drivingLicenceValidUntil": "2030-04-11"
     },
     {
-      "fullName": "Vedanga Johar",
-      "phone": "+91 98035 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20100035002",
-      "drivingLicenceValidUntil": "2028-06-27"
+      "fullName": "Dayaananda Bandopadhyay",
+      "phone": "+91 98099 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20210099002",
+      "drivingLicenceValidUntil": "2040-03-16"
+    },
+    {
+      "fullName": "Hiranmaya Butt",
+      "phone": "+91 98011 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 BH 0350",
-      "make": "Ashok Leyland",
-      "model": "Dost",
-      "manufacturingYear": 2023,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98035 10000"
+      "plateNo": "DL 04 WW 0990",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98099 10000"
     },
     {
-      "plateNo": "MH 01 RJ 0352",
+      "plateNo": "DL 04 KJ 0992",
       "make": "Honda",
       "model": "City",
-      "manufacturingYear": 2022,
+      "manufacturingYear": 2015,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98035 10002"
+      "ownerPhone": "+91 98099 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98035 10000",
+      "partyPhone": "+91 98099 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 BH 0350",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 04 WW 0990",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
     },
     {
-      "partyPhone": "+91 98035 10002",
+      "partyPhone": "+91 98099 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 RJ 0352",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "DL 04 KJ 0992",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
+    },
+    {
+      "partyPhone": "+91 98011 10004",
+      "role": "Witness",
+      "statement": "गाड़ी साफ़ उलटी तरफ़ थी, यहाँ ऐसा अक्सर होता है।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-003533",
-    "holderPhone": "+91 98035 10000",
-    "vehiclePlate": "MH 03 BH 0350",
+    "policyNumber": "CLP-2026-009965",
+    "holderPhone": "+91 98099 10000",
+    "vehiclePlate": "DL 04 WW 0990",
     "coverType": "Comprehensive",
-    "startDate": "2026-02-03",
-    "endDate": "2027-02-02"
+    "startDate": "2026-05-03",
+    "endDate": "2027-05-02"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260910-002",
+      "claimantPhone": "+91 98099 10000",
+      "claimedAmount": 8500,
+      "damageNotes": "Front wheel bent, fork damaged, fuel tank dented.",
+      "filedAt": "2026-09-10T14:43:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-10T14:43:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-12T15:20:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-22T17:20:00+05:30",
+          "changedBy": "officer.rahul",
+          "reason": "Police report records that the insured driver was under the influence of alcohol."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-10-05T10:01:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,109 @@
+{
+  "accidentNumber": "AR-261027-002",
+  "accidentAt": "2026-10-27T15:40:00+05:30",
+  "reportedAt": "2026-10-27T17:12:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Kothrud",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Kothrud main road, Pune: the insured Honda City and a Toyota Innova Crysta collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Anjali Sinha",
+      "phone": "+91 98198 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20080198000",
+      "drivingLicenceValidUntil": "2037-07-06"
+    },
+    {
+      "fullName": "Vasudev Kakkar",
+      "phone": "+91 98198 10002",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20130198002",
+      "drivingLicenceValidUntil": "2027-01-01"
+    },
+    {
+      "fullName": "Kama Kocchar",
+      "phone": "+91 98198 10004",
+      "city": "Pune"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 12 EZ 1980",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98198 10000"
+    },
+    {
+      "plateNo": "MH 14 SK 1982",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98198 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98198 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 12 EZ 1980",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
+    },
+    {
+      "partyPhone": "+91 98198 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 14 SK 1982",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    },
+    {
+      "partyPhone": "+91 98198 10004",
+      "role": "Witness",
+      "statement": "Dono gaadiyan tez thi, pehle kaun muda yeh dikha nahi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-019830",
+    "holderPhone": "+91 98198 10000",
+    "vehiclePlate": "MH 12 EZ 1980",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-28",
+    "endDate": "2026-11-27"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261029-001",
+      "claimantPhone": "+91 98198 10000",
+      "claimedAmount": 31000,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-10-29T13:55:00+05:30",
+      "approvedAmount": 25400,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-29T13:55:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-03T15:41:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-07T15:53:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-15T16:04:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

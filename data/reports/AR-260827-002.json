@@ -1,0 +1,83 @@
+{
+  "accidentNumber": "AR-260827-002",
+  "accidentAt": "2026-08-27T21:40:00+05:30",
+  "reportedAt": "2026-08-27T22:55:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Anna Nagar",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Anna Nagar stretch in Chennai; the Tata Punch behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "policeReportSummary": "Complaint recorded at Anna Nagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Nalini Joshi",
+      "phone": "+91 98044 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN09 20100044000",
+      "drivingLicenceValidUntil": "2035-10-01"
+    },
+    {
+      "fullName": "Bilva Tagore",
+      "phone": "+91 98044 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN22 20150044002",
+      "drivingLicenceValidUntil": "2033-02-05"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 22 NN 0440",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2026,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98044 10000"
+    },
+    {
+      "plateNo": "TN 01 AW 0442",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2024,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98044 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98044 10000",
+      "role": "Driver",
+      "vehiclePlate": "TN 22 NN 0440",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98044 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TN 01 AW 0442",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004440",
+    "holderPhone": "+91 98044 10000",
+    "vehiclePlate": "TN 22 NN 0440",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-27",
+    "endDate": "2027-03-26"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260829-002",
+      "claimantPhone": "+91 98044 10000",
+      "claimedAmount": 24500,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-08-29T13:42:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-29T13:42:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

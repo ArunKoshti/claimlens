@@ -1,68 +1,90 @@
 {
   "accidentNumber": "AR-261110-001",
-  "accidentAt": "2026-11-10T00:22:00+05:30",
-  "reportedAt": "2026-11-10T02:28:00+05:30",
-  "city": "Mumbai",
+  "accidentAt": "2026-11-09T19:07:00+05:30",
+  "reportedAt": "2026-11-10T18:07:00+05:30",
+  "city": "Pune",
   "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Powai, Mumbai when a Honda City hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "area": "Hadapsar",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Hadapsar, Pune; the insured Kia Seltos went into an unmarked pothole at night and lost control.",
+  "policeReportSummary": "FIR No. 1598/2026 registered at Hadapsar police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Gautam Kaul",
-      "phone": "+91 98021 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20140021000",
-      "drivingLicenceValidUntil": "2036-08-19"
+      "fullName": "Chinmayanand Bhattathiri",
+      "phone": "+91 98045 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20050045000",
+      "drivingLicenceValidUntil": "2028-06-19"
     },
     {
-      "fullName": "Sheela Mahajan",
-      "phone": "+91 98021 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20070021002",
-      "drivingLicenceValidUntil": "2032-11-17"
+      "fullName": "Himadri Nambeesan",
+      "phone": "+91 98045 10004",
+      "city": "Pune"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 RL 0210",
-      "make": "Maruti Suzuki",
-      "model": "Swift",
-      "manufacturingYear": 2017,
+      "plateNo": "MH 14 YS 0450",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2015,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98021 10000"
-    },
-    {
-      "plateNo": "MH 01 AU 0212",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2013,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98021 10002"
+      "ownerPhone": "+91 98045 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98021 10000",
+      "partyPhone": "+91 98045 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 RL 0210",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "MH 14 YS 0450",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     },
     {
-      "partyPhone": "+91 98021 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 AU 0212",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98045 10004",
+      "role": "Witness",
+      "statement": "सुबह से उस गड्ढे पर कई गाड़ियाँ फिसल रही थीं।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-002193",
-    "holderPhone": "+91 98021 10000",
-    "vehiclePlate": "MH 02 RL 0210",
+    "policyNumber": "CLP-2026-004514",
+    "holderPhone": "+91 98045 10000",
+    "vehiclePlate": "MH 14 YS 0450",
     "coverType": "Comprehensive",
-    "startDate": "2026-08-21",
-    "endDate": "2027-08-20"
+    "startDate": "2026-04-28",
+    "endDate": "2027-04-27"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261116-001",
+      "claimantPhone": "+91 98045 10000",
+      "claimedAmount": 54500,
+      "damageNotes": "Front bumper torn, lower grille broken, front right wheel rim bent.",
+      "filedAt": "2026-11-16T13:50:00+05:30",
+      "approvedAmount": 37800,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-16T13:50:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-19T15:36:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-12-03T17:17:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-12-09T15:44:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

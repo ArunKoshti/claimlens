@@ -1,68 +1,109 @@
 {
   "accidentNumber": "AR-260617-001",
-  "accidentAt": "2026-06-17T00:07:00+05:30",
-  "reportedAt": "2026-06-17T04:20:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
+  "accidentAt": "2026-06-15T15:01:00+05:30",
+  "reportedAt": "2026-06-17T07:01:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Gachibowli",
   "scenario": "RearEnd",
-  "description": "Insured Eicher Pro 2049 was waiting at the traffic signal near Powai, Mumbai when a Tata Nexon hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "description": "Slow-moving traffic on the Gachibowli stretch in Hyderabad; the Tata Ace behind failed to stop in time and rear-ended the insured Tata Ace.",
   "parties": [
     {
-      "fullName": "Shankar Reddy",
-      "phone": "+91 98016 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20060016000",
-      "drivingLicenceValidUntil": "2027-02-16"
+      "fullName": "Tanya Nayar",
+      "phone": "+91 98047 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS13 20120047000",
+      "drivingLicenceValidUntil": "2029-11-26"
     },
     {
-      "fullName": "Kanchan Bhattathiri",
-      "phone": "+91 98016 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20090016002",
-      "drivingLicenceValidUntil": "2028-11-13"
+      "fullName": "Achyut Patil",
+      "phone": "+91 98047 10002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20170047002",
+      "drivingLicenceValidUntil": "2030-04-07"
+    },
+    {
+      "fullName": "Rita Mehra",
+      "phone": "+91 98047 10004",
+      "city": "Hyderabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 TV 0160",
-      "make": "Eicher",
-      "model": "Pro 2049",
-      "manufacturingYear": 2013,
+      "plateNo": "TS 07 TY 0470",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2022,
       "vehicleType": "Commercial",
-      "ownerPhone": "+91 98016 10000"
+      "ownerPhone": "+91 98047 10000"
     },
     {
-      "plateNo": "MH 02 VR 0162",
+      "plateNo": "TS 07 DH 0472",
       "make": "Tata",
-      "model": "Nexon",
-      "manufacturingYear": 2023,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98016 10002"
+      "model": "Ace",
+      "manufacturingYear": 2025,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98047 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98016 10000",
+      "partyPhone": "+91 98047 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 TV 0160",
+      "vehiclePlate": "TS 07 TY 0470",
       "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
-      "partyPhone": "+91 98016 10002",
+      "partyPhone": "+91 98047 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 VR 0162",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "TS 07 DH 0472",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+    },
+    {
+      "partyPhone": "+91 98047 10004",
+      "role": "Witness",
+      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-001657",
-    "holderPhone": "+91 98016 10000",
-    "vehiclePlate": "MH 01 TV 0160",
+    "policyNumber": "CLP-2025-004787",
+    "holderPhone": "+91 98047 10000",
+    "vehiclePlate": "TS 07 TY 0470",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-18",
-    "endDate": "2026-11-17"
+    "startDate": "2025-11-27",
+    "endDate": "2026-11-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260620-001",
+      "claimantPhone": "+91 98047 10000",
+      "claimedAmount": 77000,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-06-20T14:13:00+05:30",
+      "approvedAmount": 59100,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-20T14:13:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-25T14:32:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-07T16:29:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-07-14T18:25:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

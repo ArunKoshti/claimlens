@@ -1,68 +1,89 @@
 {
   "accidentNumber": "AR-261113-001",
-  "accidentAt": "2026-11-13T00:02:00+05:30",
-  "reportedAt": "2026-11-13T04:56:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Mahindra Scorpio-N.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-11-13T17:04:00+05:30",
+  "reportedAt": "2026-11-13T19:21:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Karol Bagh",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Karol Bagh bus stop, Delhi was hit by the insured Honda Activa 6G and taken to hospital.",
+  "policeReportSummary": "FIR No. 606/2026 registered at Karol Bagh police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Abani Abbott",
-      "phone": "+91 98114 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20130114000",
-      "drivingLicenceValidUntil": "2027-10-21"
+      "fullName": "Dhyaneshwar Dutta",
+      "phone": "+91 98094 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20170094000",
+      "drivingLicenceValidUntil": "2035-10-08"
     },
     {
-      "fullName": "Siddarth Dhawan",
-      "phone": "+91 98114 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20130114002",
-      "drivingLicenceValidUntil": "2039-04-26"
+      "fullName": "Eshana Khanna",
+      "phone": "+91 98094 10003",
+      "city": "Delhi"
+    },
+    {
+      "fullName": "Chinmayananda Desai",
+      "phone": "+91 98094 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 SW 1140",
-      "make": "Mahindra",
-      "model": "Scorpio-N",
-      "manufacturingYear": 2014,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98114 10000"
-    },
-    {
-      "plateNo": "MH 03 AV 1142",
-      "make": "Mahindra",
-      "model": "Scorpio-N",
-      "manufacturingYear": 2019,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98114 10002"
+      "plateNo": "DL 04 YE 0940",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2015,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98094 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98114 10000",
+      "partyPhone": "+91 98094 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 SW 1140",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "DL 04 YE 0940",
+      "statement": "वह दो बसों के बीच से अचानक सड़क पार करने लगे, मैं रुक नहीं पाया।"
     },
     {
-      "partyPhone": "+91 98114 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 AV 1142",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98094 10003",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Arogya Nursing Home for 2 days for observation.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    },
+    {
+      "partyPhone": "+91 98094 10004",
+      "role": "Witness",
+      "statement": "The pedestrian was not on the zebra crossing, but the vehicle was also going fast."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-011484",
-    "holderPhone": "+91 98114 10000",
-    "vehiclePlate": "MH 47 SW 1140",
+    "policyNumber": "CLP-2026-009494",
+    "holderPhone": "+91 98094 10000",
+    "vehiclePlate": "DL 04 YE 0940",
     "coverType": "Comprehensive",
-    "startDate": "2026-08-12",
-    "endDate": "2027-08-11"
+    "startDate": "2026-08-13",
+    "endDate": "2027-08-12"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261119-001",
+      "claimantPhone": "+91 98094 10000",
+      "claimedAmount": 8000,
+      "damageNotes": "Front mudguard broken, headlamp cracked.",
+      "filedAt": "2026-11-19T10:56:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-19T10:56:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-21T12:05:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

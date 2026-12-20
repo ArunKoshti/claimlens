@@ -1,77 +1,89 @@
 {
   "accidentNumber": "AR-260803-001",
-  "accidentAt": "2026-08-03T00:31:00+05:30",
-  "reportedAt": "2026-08-03T01:12:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Kia Seltos was waiting at the traffic signal near Powai, Mumbai when a Hyundai Creta hit it from behind.",
+  "accidentAt": "2026-08-03T00:18:00+05:30",
+  "reportedAt": "2026-08-03T04:41:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "New Town",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the New Town bus stop, Kolkata was hit by the insured Hyundai Creta and taken to hospital.",
+  "policeReportSummary": "FIR No. 569/2026 registered at New Town police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Girika Gupta",
-      "phone": "+91 98124 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20100124000",
-      "drivingLicenceValidUntil": "2030-10-28"
+      "fullName": "Chidaakaash Agarwal",
+      "phone": "+91 98186 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB06 20220186000",
+      "drivingLicenceValidUntil": "2033-02-20"
     },
     {
-      "fullName": "Damayanti Abbott",
-      "phone": "+91 98124 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20070124002",
-      "drivingLicenceValidUntil": "2034-04-05"
+      "fullName": "Sunita Mehrotra",
+      "phone": "+91 98186 10003",
+      "city": "Kolkata"
     },
     {
-      "fullName": "Anjaneya Verma",
-      "phone": "+91 98124 10004",
-      "city": "Mumbai"
+      "fullName": "Marut Desai",
+      "phone": "+91 98186 10004",
+      "city": "Kolkata"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 ND 1240",
-      "make": "Kia",
-      "model": "Seltos",
-      "manufacturingYear": 2021,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98124 10000"
-    },
-    {
-      "plateNo": "MH 01 LC 1242",
+      "plateNo": "WB 20 NK 1860",
       "make": "Hyundai",
       "model": "Creta",
-      "manufacturingYear": 2016,
+      "manufacturingYear": 2024,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98124 10002"
+      "ownerPhone": "+91 98186 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98124 10000",
+      "partyPhone": "+91 98186 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 ND 1240",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "WB 20 NK 1860",
+      "statement": "वह दो बसों के बीच से अचानक सड़क पार करने लगे, मैं रुक नहीं पाया।"
     },
     {
-      "partyPhone": "+91 98124 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 LC 1242",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+      "partyPhone": "+91 98186 10003",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to City Care Hospital for 2 days for observation.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
     },
     {
-      "partyPhone": "+91 98124 10004",
+      "partyPhone": "+91 98186 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "Pedestrian zebra crossing pe nahi tha, par gaadi bhi tez thi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-012495",
-    "holderPhone": "+91 98124 10000",
-    "vehiclePlate": "MH 01 ND 1240",
+    "policyNumber": "CLP-2026-018667",
+    "holderPhone": "+91 98186 10000",
+    "vehiclePlate": "WB 20 NK 1860",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-06",
-    "endDate": "2027-07-05"
+    "startDate": "2026-02-18",
+    "endDate": "2027-02-17"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260806-002",
+      "claimantPhone": "+91 98186 10000",
+      "claimedAmount": 81500,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-08-06T12:36:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-06T12:36:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-08T14:19:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
 }

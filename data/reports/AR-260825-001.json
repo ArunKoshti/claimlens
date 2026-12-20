@@ -1,0 +1,79 @@
+{
+  "accidentNumber": "AR-260825-001",
+  "accidentAt": "2026-08-25T10:14:00+05:30",
+  "reportedAt": "2026-08-25T13:22:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Shivajinagar",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Shivajinagar, Pune. The insured Hero Splendor Plus braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "Complaint recorded at Shivajinagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Umang Prajapat",
+      "phone": "+91 98168 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20150168000",
+      "drivingLicenceValidUntil": "2028-07-14"
+    },
+    {
+      "fullName": "Ekaparnika Patel",
+      "phone": "+91 98168 10004",
+      "city": "Pune"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 12 PA 1680",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98168 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98168 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 12 PA 1680",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
+    },
+    {
+      "partyPhone": "+91 98168 10004",
+      "role": "Witness",
+      "statement": "Cattle sit on this road every evening and there is no street light."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016844",
+    "holderPhone": "+91 98168 10000",
+    "vehiclePlate": "MH 12 PA 1680",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-01",
+    "endDate": "2027-02-28"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260829-003",
+      "claimantPhone": "+91 98168 10000",
+      "claimedAmount": 16500,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-08-29T14:13:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-29T14:13:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-09-04T15:05:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Claimant chose to keep the no-claim bonus and withdrew."
+        }
+      ]
+    }
+  ]
+}

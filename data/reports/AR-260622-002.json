@@ -1,0 +1,95 @@
+{
+  "accidentNumber": "AR-260622-002",
+  "accidentAt": "2026-06-22T08:57:00+05:30",
+  "reportedAt": "2026-06-22T14:14:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Indiranagar",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Indiranagar main road, Bengaluru: the insured Suzuki Access 125 and a Tata Punch collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "Complaint recorded at Indiranagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Acharyanandana Patil",
+      "phone": "+91 98058 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20220058000",
+      "drivingLicenceValidUntil": "2039-07-22"
+    },
+    {
+      "fullName": "Mangala Pothuvaal",
+      "phone": "+91 98058 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20180058002",
+      "drivingLicenceValidUntil": "2028-09-15"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 03 ZK 0580",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98058 10000"
+    },
+    {
+      "plateNo": "KA 01 RK 0582",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98058 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98058 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 03 ZK 0580",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
+    },
+    {
+      "partyPhone": "+91 98058 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 01 RK 0582",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-005875",
+    "holderPhone": "+91 98058 10000",
+    "vehiclePlate": "KA 03 ZK 0580",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-17",
+    "endDate": "2027-06-16"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260626-002",
+      "claimantPhone": "+91 98058 10000",
+      "claimedAmount": 8000,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-06-26T14:56:00+05:30",
+      "approvedAmount": 6900,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-26T14:56:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-29T15:09:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-02T16:09:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

@@ -1,67 +1,106 @@
 {
   "accidentNumber": "AR-260801-001",
-  "accidentAt": "2026-08-01T00:14:00+05:30",
-  "reportedAt": "2026-08-01T03:17:00+05:30",
+  "accidentAt": "2026-08-01T18:49:00+05:30",
+  "reportedAt": "2026-08-01T21:36:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Tata Ace behind failed to stop in time and rear-ended the insured Honda City.",
+  "area": "Goregaon",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Goregaon junction, Mumbai, a Suzuki Access 125 cut in front of the insured Mahindra XUV700. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2252/2026 registered at Goregaon police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Balaaditya Shah",
-      "phone": "+91 98183 10000",
+      "fullName": "Devasree Deshpande",
+      "phone": "+91 98022 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20200183000",
-      "drivingLicenceValidUntil": "2040-01-24"
+      "drivingLicenceNo": "MH02 20080022000",
+      "drivingLicenceValidUntil": "2029-05-09"
     },
     {
-      "fullName": "Trilochana Dubashi",
-      "phone": "+91 98200 10002",
+      "fullName": "Laxman Bhattacharya",
+      "phone": "+91 98022 10002",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20190200002",
-      "drivingLicenceValidUntil": "2030-04-10"
+      "drivingLicenceNo": "MH02 20160022002",
+      "drivingLicenceValidUntil": "2030-08-15"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 HP 2000",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2023,
+      "plateNo": "MH 02 AR 0220",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "manufacturingYear": 2020,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98183 10000"
+      "ownerPhone": "+91 98022 10000"
     },
     {
-      "plateNo": "MH 03 EA 2002",
-      "make": "Tata",
-      "model": "Ace",
-      "manufacturingYear": 2018,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98200 10002"
+      "plateNo": "MH 01 PX 0222",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98022 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98183 10000",
+      "partyPhone": "+91 98022 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 HP 2000",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "MH 02 AR 0220",
+      "injuryNotes": "Fracture of the left leg; admitted to Shanti Memorial Hospital for surgery.",
+      "statement": "Bike achanak left se aayi aur aage ghus gayi, brake lagaya phir bhi lag gayi."
     },
     {
-      "partyPhone": "+91 98200 10002",
+      "partyPhone": "+91 98022 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 EA 2002",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "MH 01 PX 0222",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
+    },
+    {
+      "partyPhone": "+91 98022 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-020026",
-    "holderPhone": "+91 98183 10000",
-    "vehiclePlate": "MH 02 HP 2000",
+    "policyNumber": "CLP-2025-002213",
+    "holderPhone": "+91 98022 10000",
+    "vehiclePlate": "MH 02 AR 0220",
     "coverType": "Comprehensive",
-    "startDate": "2026-07-10",
-    "endDate": "2027-07-09"
+    "startDate": "2025-10-13",
+    "endDate": "2026-10-12"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260805-003",
+      "claimantPhone": "+91 98022 10000",
+      "claimedAmount": 73500,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-08-05T16:56:00+05:30",
+      "approvedAmount": 66500,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-05T16:56:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-10T17:12:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-14T15:51:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-16T17:40:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

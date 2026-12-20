@@ -1,77 +1,95 @@
 {
   "accidentNumber": "AR-260716-001",
-  "accidentAt": "2026-07-14T00:44:00+05:30",
-  "reportedAt": "2026-07-16T21:44:00+05:30",
+  "accidentAt": "2026-07-16T16:39:00+05:30",
+  "reportedAt": "2026-07-16T18:52:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Powai",
+  "area": "Goregaon",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Toyota Innova Crysta behind failed to stop in time and rear-ended the insured Hyundai i20.",
+  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Toyota Innova Crysta behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
   "parties": [
     {
-      "fullName": "Chaanakya Ahluwalia",
-      "phone": "+91 98091 10000",
+      "fullName": "Dayaananda Bhattathiri",
+      "phone": "+91 98102 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20160091000",
-      "drivingLicenceValidUntil": "2027-08-11"
+      "drivingLicenceNo": "MH47 20080102000",
+      "drivingLicenceValidUntil": "2038-05-08"
     },
     {
-      "fullName": "Dhanu Sinha",
-      "phone": "+91 98091 10002",
+      "fullName": "Chandrabhan Achari",
+      "phone": "+91 98102 10002",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20220091002",
-      "drivingLicenceValidUntil": "2038-01-10"
-    },
-    {
-      "fullName": "Avani Saini",
-      "phone": "+91 98091 10004",
-      "city": "Mumbai"
+      "drivingLicenceNo": "MH03 20120102002",
+      "drivingLicenceValidUntil": "2035-06-15"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 UU 0910",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2019,
+      "plateNo": "MH 03 AF 1020",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2015,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98091 10000"
+      "ownerPhone": "+91 98102 10000"
     },
     {
-      "plateNo": "MH 03 BU 0912",
+      "plateNo": "MH 47 KB 1022",
       "make": "Toyota",
       "model": "Innova Crysta",
-      "manufacturingYear": 2025,
+      "manufacturingYear": 2021,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98091 10002"
+      "ownerPhone": "+91 98102 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98091 10000",
+      "partyPhone": "+91 98102 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 UU 0910",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "MH 03 AF 1020",
+      "injuryNotes": "Head injury; admitted to Sanjeevani Multispeciality for 2 days for observation.",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
-      "partyPhone": "+91 98091 10002",
+      "partyPhone": "+91 98102 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 BU 0912",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98091 10004",
-      "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "vehiclePlate": "MH 47 KB 1022",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-009175",
-    "holderPhone": "+91 98091 10000",
-    "vehiclePlate": "MH 01 UU 0910",
+    "policyNumber": "CLP-2026-010233",
+    "holderPhone": "+91 98102 10000",
+    "vehiclePlate": "MH 03 AF 1020",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-26",
-    "endDate": "2026-12-25"
+    "startDate": "2026-04-10",
+    "endDate": "2027-04-09"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260722-002",
+      "claimantPhone": "+91 98102 10000",
+      "claimedAmount": 19500,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-07-22T15:39:00+05:30",
+      "approvedAmount": 15000,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-22T15:39:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-27T16:14:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-30T16:31:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
 }

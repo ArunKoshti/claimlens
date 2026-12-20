@@ -1,90 +1,94 @@
 {
   "accidentNumber": "AR-261007-001",
-  "accidentAt": "2026-10-07T00:01:00+05:30",
-  "reportedAt": "2026-10-07T05:53:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
+  "accidentAt": "2026-10-06T21:42:00+05:30",
+  "reportedAt": "2026-10-07T09:42:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Saket",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Bajaj Pulsar 150 behind failed to stop in time and rear-ended the insured TVS Jupiter.",
-  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "description": "Insured Maruti Suzuki Swift was waiting at the traffic signal near Saket, Delhi when a Ashok Leyland Dost hit it from behind.",
   "parties": [
     {
-      "fullName": "Akshayakeerti Patel",
-      "phone": "+91 98172 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20100172000",
-      "drivingLicenceValidUntil": "2029-05-28"
+      "fullName": "Chitrangada Johar",
+      "phone": "+91 98049 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20080049000",
+      "drivingLicenceValidUntil": "2030-02-23"
     },
     {
-      "fullName": "Anal Malik",
-      "phone": "+91 98172 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20150172001",
-      "drivingLicenceValidUntil": "2039-04-27"
-    },
-    {
-      "fullName": "Param Mahajan",
-      "phone": "+91 98172 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20060172002",
-      "drivingLicenceValidUntil": "2027-06-07"
-    },
-    {
-      "fullName": "Karan Nayar",
-      "phone": "+91 98172 10004",
-      "city": "Mumbai"
+      "fullName": "Sarla Somayaji",
+      "phone": "+91 98049 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20180049002",
+      "drivingLicenceValidUntil": "2028-04-27"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 CN 1720",
-      "make": "TVS",
-      "model": "Jupiter",
-      "manufacturingYear": 2017,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98172 10000"
+      "plateNo": "DL 04 EE 0490",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98049 10000"
     },
     {
-      "plateNo": "MH 02 SX 1722",
-      "make": "Bajaj",
-      "model": "Pulsar 150",
-      "manufacturingYear": 2024,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98172 10002"
+      "plateNo": "DL 03 ZG 0492",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2026,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98049 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98172 10001",
+      "partyPhone": "+91 98049 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 CN 1720",
+      "vehiclePlate": "DL 04 EE 0490",
       "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
-      "partyPhone": "+91 98172 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 02 CN 1720"
-    },
-    {
-      "partyPhone": "+91 98172 10002",
+      "partyPhone": "+91 98049 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 SX 1722",
-      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
-    },
-    {
-      "partyPhone": "+91 98172 10004",
-      "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "vehiclePlate": "DL 03 ZG 0492",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-017266",
-    "holderPhone": "+91 98172 10000",
-    "vehiclePlate": "MH 02 CN 1720",
-    "coverType": "Comprehensive",
-    "startDate": "2025-11-29",
-    "endDate": "2026-11-28"
+    "policyNumber": "CLP-2025-004962",
+    "holderPhone": "+91 98049 10000",
+    "vehiclePlate": "DL 04 EE 0490",
+    "coverType": "ThirdParty",
+    "startDate": "2025-10-18",
+    "endDate": "2026-10-17"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261008-003",
+      "claimantPhone": "+91 98049 10000",
+      "claimedAmount": 105500,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-10-08T16:14:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-08T16:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-09T16:50:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-10-16T17:56:00+05:30",
+          "changedBy": "officer.joseph",
+          "reason": "Policy is third-party only; own damage is not covered."
+        }
+      ]
+    }
+  ]
 }

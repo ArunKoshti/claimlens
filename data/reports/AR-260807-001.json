@@ -1,77 +1,79 @@
 {
   "accidentNumber": "AR-260807-001",
-  "accidentAt": "2026-08-07T00:53:00+05:30",
-  "reportedAt": "2026-08-07T01:41:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Hero Splendor Plus behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
+  "accidentAt": "2026-08-07T07:38:00+05:30",
+  "reportedAt": "2026-08-07T11:28:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Mayur Vihar",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Mayur Vihar, Delhi shows a tempo reversing into the parked insured Toyota Innova Crysta at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 2110/2026 registered at Mayur Vihar police station against an unknown vehicle. Breath analyser test of the insured driver was positive (50 mg/100 ml).",
   "parties": [
     {
-      "fullName": "Bhagwati Bharadwaj",
-      "phone": "+91 98011 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20160011000",
-      "drivingLicenceValidUntil": "2033-08-12"
-    },
-    {
-      "fullName": "Chandraprabha Rana",
-      "phone": "+91 98011 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20120011002",
-      "drivingLicenceValidUntil": "2037-11-10"
-    },
-    {
-      "fullName": "Arya Nayar",
-      "phone": "+91 98011 10004",
-      "city": "Mumbai"
+      "fullName": "Gemini Nayar",
+      "phone": "+91 98007 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20110007000",
+      "drivingLicenceValidUntil": "2038-12-05"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 UD 0110",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2025,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98011 10000"
-    },
-    {
-      "plateNo": "MH 03 PM 0112",
-      "make": "Hero",
-      "model": "Splendor Plus",
-      "manufacturingYear": 2016,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98011 10002"
+      "plateNo": "DL 03 RX 0070",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98007 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98011 10000",
+      "partyPhone": "+91 98007 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 UD 0110",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
-    },
-    {
-      "partyPhone": "+91 98011 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 PM 0112",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98011 10004",
-      "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "vehiclePlate": "DL 03 RX 0070",
+      "statement": "I came back from the market and found the side damaged. Nobody left a note."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-001136",
-    "holderPhone": "+91 98011 10000",
-    "vehiclePlate": "MH 01 UD 0110",
-    "coverType": "ThirdParty",
-    "startDate": "2026-04-17",
-    "endDate": "2027-04-16"
+    "policyNumber": "CLP-2025-000773",
+    "holderPhone": "+91 98007 10000",
+    "vehiclePlate": "DL 03 RX 0070",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-30",
+    "endDate": "2026-08-29"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260808-002",
+      "claimantPhone": "+91 98007 10000",
+      "claimedAmount": 24500,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-08-08T12:04:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-08T12:04:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-12T13:17:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-08-18T13:52:00+05:30",
+          "changedBy": "surveyor.kavya",
+          "reason": "Police report records that the insured driver was under the influence of alcohol."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-08-31T15:08:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

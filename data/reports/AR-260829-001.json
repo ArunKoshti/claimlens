@@ -1,0 +1,84 @@
+{
+  "accidentNumber": "AR-260829-001",
+  "accidentAt": "2026-08-29T05:38:00+05:30",
+  "reportedAt": "2026-08-29T06:16:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Viman Nagar",
+  "scenario": "StrayAnimal",
+  "description": "Stray dogs ran across the road at Viman Nagar, Pune; the insured Ashok Leyland Dost swerved and hit a parked handcart.",
+  "policeReportSummary": "FIR No. 929/2026 registered at Viman Nagar police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Siddarth Rana",
+      "phone": "+91 98035 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20070035000",
+      "drivingLicenceValidUntil": "2040-06-12"
+    },
+    {
+      "fullName": "Jagadish Varman",
+      "phone": "+91 98035 10004",
+      "city": "Pune"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 14 BH 0350",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2023,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98035 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98035 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 14 BH 0350",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
+    },
+    {
+      "partyPhone": "+91 98035 10004",
+      "role": "Witness",
+      "statement": "Cattle sit on this road every evening and there is no street light."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003594",
+    "holderPhone": "+91 98035 10000",
+    "vehiclePlate": "MH 14 BH 0350",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-01",
+    "endDate": "2027-02-28"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260829-004",
+      "claimantPhone": "+91 98035 10000",
+      "claimedAmount": 84500,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-08-29T14:20:00+05:30",
+      "approvedAmount": 66400,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-29T14:20:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-31T15:02:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-10T15:40:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

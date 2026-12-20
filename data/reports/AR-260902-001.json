@@ -1,79 +1,131 @@
 {
   "accidentNumber": "AR-260902-001",
-  "accidentAt": "2026-09-02T00:42:00+05:30",
-  "reportedAt": "2026-09-02T04:51:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
+  "accidentAt": "2026-09-02T02:07:00+05:30",
+  "reportedAt": "2026-09-02T04:53:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Velachery",
   "scenario": "RearEnd",
-  "description": "Insured Kia Seltos was waiting at the traffic signal near Andheri East, Mumbai when a Mahindra XUV700 hit it from behind.",
+  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Velachery, Chennai when a Maruti Suzuki Swift hit it from behind.",
   "parties": [
     {
-      "fullName": "Nimit Nehru",
-      "phone": "+91 98024 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20150024000",
-      "drivingLicenceValidUntil": "2029-10-16"
+      "fullName": "Ganesh Pandey",
+      "phone": "+91 98170 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20210170000",
+      "drivingLicenceValidUntil": "2040-03-27"
     },
     {
-      "fullName": "Gorakhanatha Ahluwalia",
-      "phone": "+91 98024 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20110024001",
-      "drivingLicenceValidUntil": "2029-05-22"
-    },
-    {
-      "fullName": "Kalinda Bhat",
-      "phone": "+91 98024 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20090024002",
-      "drivingLicenceValidUntil": "2036-05-18"
+      "fullName": "Mohan Mishra",
+      "phone": "+91 98170 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN09 20110170002",
+      "drivingLicenceValidUntil": "2028-08-22"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 VX 0240",
-      "make": "Kia",
-      "model": "Seltos",
-      "manufacturingYear": 2013,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98024 10000"
+      "plateNo": "TN 07 JH 1700",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98170 10000"
     },
     {
-      "plateNo": "MH 01 ZD 0242",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2023,
+      "plateNo": "TN 07 EL 1702",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "manufacturingYear": 2013,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98024 10002"
+      "ownerPhone": "+91 98170 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98024 10001",
+      "partyPhone": "+91 98170 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 VX 0240",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "TN 07 JH 1700",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98024 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 02 VX 0240"
-    },
-    {
-      "partyPhone": "+91 98024 10002",
+      "partyPhone": "+91 98170 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 ZD 0242",
+      "vehiclePlate": "TN 07 EL 1702",
       "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-002483",
-    "holderPhone": "+91 98024 10000",
-    "vehiclePlate": "MH 02 VX 0240",
+    "policyNumber": "CLP-2026-017070",
+    "holderPhone": "+91 98170 10000",
+    "vehiclePlate": "TN 07 JH 1700",
     "coverType": "Comprehensive",
-    "startDate": "2026-06-05",
-    "endDate": "2027-06-04"
+    "startDate": "2026-02-21",
+    "endDate": "2027-02-20"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260903-001",
+      "claimantPhone": "+91 98170 10000",
+      "claimedAmount": 14000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-09-03T11:00:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-03T11:00:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-04T11:14:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-07T12:15:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Repair estimate and FIR copy were not submitted within 7 days of the request."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-09-08T12:32:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    },
+    {
+      "claimNumber": "CL-260910-001",
+      "claimantPhone": "+91 98170 10000",
+      "claimedAmount": 14000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged. Repair estimate and FIR copy now submitted.",
+      "filedAt": "2026-09-10T14:12:00+05:30",
+      "approvedAmount": 11600,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "previousClaimNumber": "CL-260903-001",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-10T14:12:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-12T14:39:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-24T15:30:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-01T15:53:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

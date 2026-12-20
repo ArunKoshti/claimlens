@@ -1,68 +1,110 @@
 {
   "accidentNumber": "AR-260802-001",
-  "accidentAt": "2026-08-02T00:44:00+05:30",
-  "reportedAt": "2026-08-02T03:14:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Suzuki Access 125 behind failed to stop in time and rear-ended the insured Tata Nexon.",
+  "accidentAt": "2026-08-02T11:33:00+05:30",
+  "reportedAt": "2026-08-02T15:08:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Dwarka",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Dwarka junction, Delhi, a TVS Jupiter cut in front of the insured Mahindra Bolero Pickup. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 161/2026 registered at Dwarka police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Prayag Nehru",
-      "phone": "+91 98062 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170062000",
-      "drivingLicenceValidUntil": "2040-05-08"
+      "fullName": "Veda Nayar",
+      "phone": "+91 98104 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20150104000",
+      "drivingLicenceValidUntil": "2038-10-15"
     },
     {
-      "fullName": "Vasundhara Dhawan",
-      "phone": "+91 98062 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20110062002",
-      "drivingLicenceValidUntil": "2035-06-23"
+      "fullName": "Chapala Patel",
+      "phone": "+91 98104 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20080104002",
+      "drivingLicenceValidUntil": "2037-04-07"
+    },
+    {
+      "fullName": "Agastya Pillai",
+      "phone": "+91 98104 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 NY 0620",
-      "make": "Tata",
-      "model": "Nexon",
-      "manufacturingYear": 2017,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98062 10000"
+      "plateNo": "DL 08 VM 1040",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2022,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98104 10000"
     },
     {
-      "plateNo": "MH 03 DE 0622",
-      "make": "Suzuki",
-      "model": "Access 125",
-      "manufacturingYear": 2026,
+      "plateNo": "DL 08 DP 1042",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2018,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98062 10002"
+      "ownerPhone": "+91 98104 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98062 10000",
+      "partyPhone": "+91 98104 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 NY 0620",
-      "injuryNotes": "Fracture of the left leg; admitted to Lifeline Trauma Centre for surgery.",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "DL 08 VM 1040",
+      "statement": "बाइक अचानक बाईं तरफ़ से आई और आगे घुस गई, ब्रेक लगाया फिर भी लग गई।"
     },
     {
-      "partyPhone": "+91 98062 10002",
+      "partyPhone": "+91 98104 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 DE 0622",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "DL 08 DP 1042",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
+    },
+    {
+      "partyPhone": "+91 98104 10002",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Shanti Memorial Hospital."
+    },
+    {
+      "partyPhone": "+91 98104 10004",
+      "role": "Witness",
+      "statement": "The bike rider was weaving between vehicles before the junction."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-006218",
-    "holderPhone": "+91 98062 10000",
-    "vehiclePlate": "MH 02 NY 0620",
-    "coverType": "ThirdParty",
-    "startDate": "2025-12-08",
-    "endDate": "2026-12-07"
+    "policyNumber": "CLP-2025-010477",
+    "holderPhone": "+91 98104 10000",
+    "vehiclePlate": "DL 08 VM 1040",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-27",
+    "endDate": "2026-08-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260802-002",
+      "claimantPhone": "+91 98104 10000",
+      "claimedAmount": 64000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-08-02T15:33:00+05:30",
+      "approvedAmount": 44200,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-02T15:33:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-06T16:02:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-12T16:17:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
 }

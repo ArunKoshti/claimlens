@@ -1,0 +1,89 @@
+{
+  "accidentNumber": "AR-261028-001",
+  "accidentAt": "2026-10-17T07:15:00+05:30",
+  "reportedAt": "2026-10-28T09:15:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Salt Lake",
+  "scenario": "StrayAnimal",
+  "description": "Stray dogs ran across the road at Salt Lake, Kolkata; the insured Royal Enfield Classic 350 swerved and hit a parked handcart.",
+  "policeReportSummary": "FIR No. 1121/2026 registered at Salt Lake police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Bhoj Trivedi",
+      "phone": "+91 98074 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20090074000",
+      "drivingLicenceValidUntil": "2037-10-10"
+    },
+    {
+      "fullName": "Dhana Chattopadhyay",
+      "phone": "+91 98074 10004",
+      "city": "Kolkata"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 02 MH 0740",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98074 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98074 10000",
+      "role": "Driver",
+      "vehiclePlate": "WB 02 MH 0740",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
+    },
+    {
+      "partyPhone": "+91 98074 10004",
+      "role": "Witness",
+      "statement": "Cattle sit on this road every evening and there is no street light."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-007469",
+    "holderPhone": "+91 98074 10000",
+    "vehiclePlate": "WB 02 MH 0740",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-21",
+    "endDate": "2026-11-20"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261030-001",
+      "claimantPhone": "+91 98074 10000",
+      "claimedAmount": 11500,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-10-30T14:45:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-30T14:45:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-03T16:25:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-11-13T17:56:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Accident was reported to the insurer too late for a spot survey."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-11-20T10:29:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

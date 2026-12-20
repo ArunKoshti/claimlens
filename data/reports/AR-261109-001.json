@@ -1,0 +1,94 @@
+{
+  "accidentNumber": "AR-261109-001",
+  "accidentAt": "2026-11-08T12:47:00+05:30",
+  "reportedAt": "2026-11-09T17:47:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Rohini",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Rohini main road, Delhi: the insured Tata Punch and a Hyundai Creta collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Chaturbhuj Ahluwalia",
+      "phone": "+91 98167 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20200167000",
+      "drivingLicenceValidUntil": "2035-11-24"
+    },
+    {
+      "fullName": "Govinda Singh",
+      "phone": "+91 98167 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL09 20050167002",
+      "drivingLicenceValidUntil": "2038-07-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 04 EX 1670",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2014,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98167 10000"
+    },
+    {
+      "plateNo": "DL 03 HT 1672",
+      "make": "Hyundai",
+      "model": "Creta",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98167 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98167 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 04 EX 1670",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
+    },
+    {
+      "partyPhone": "+91 98167 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 03 HT 1672",
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016727",
+    "holderPhone": "+91 98167 10000",
+    "vehiclePlate": "DL 04 EX 1670",
+    "coverType": "Comprehensive",
+    "startDate": "2026-07-07",
+    "endDate": "2027-07-06"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261114-001",
+      "claimantPhone": "+91 98167 10000",
+      "claimedAmount": 83500,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-11-14T12:38:00+05:30",
+      "approvedAmount": 75700,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-14T12:38:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-18T13:14:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-24T13:25:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
+}

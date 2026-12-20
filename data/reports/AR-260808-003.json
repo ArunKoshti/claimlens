@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260808-003",
+  "accidentAt": "2026-08-06T09:40:00+05:30",
+  "reportedAt": "2026-08-08T15:40:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Behala",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Mahindra Bolero Pickup was parked outside a shop in Behala, Kolkata. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 1628/2026 registered at Behala police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Suryakant Rana",
+      "phone": "+91 98073 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20090073000",
+      "drivingLicenceValidUntil": "2036-01-04"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "WB 20 VJ 0730",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2013,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98073 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98073 10000",
+      "role": "Driver",
+      "vehiclePlate": "WB 20 VJ 0730",
+      "statement": "बाज़ार से वापस आया तो साइड दबी हुई थी, कोई बताकर नहीं गया।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-007330",
+    "holderPhone": "+91 98073 10000",
+    "vehiclePlate": "WB 20 VJ 0730",
+    "coverType": "Comprehensive",
+    "startDate": "2025-09-07",
+    "endDate": "2026-09-06"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260810-001",
+      "claimantPhone": "+91 98073 10000",
+      "claimedAmount": 120000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-08-10T15:59:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-10T15:59:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-14T16:19:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
+}

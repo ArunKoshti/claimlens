@@ -8,6 +8,8 @@ var claimsDb = sql.AddDatabase("claimsdb");
 
 builder.AddDotnetProject("claims-api", "../ClaimLens.Claims.Api/ClaimLens.Claims.Api.csproj")
        .WithReference(claimsDb)
-       .WaitFor(claimsDb);
+       .WaitFor(claimsDb)
+       .WithEnvironment("SeedData__ReportsPath",
+           Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "..", "..", "data", "reports")));
 
 builder.Build().Run();

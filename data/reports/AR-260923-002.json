@@ -1,0 +1,105 @@
+{
+  "accidentNumber": "AR-260923-002",
+  "accidentAt": "2026-09-23T17:19:00+05:30",
+  "reportedAt": "2026-09-23T19:46:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Naroda",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Naroda junction, Ahmedabad, a Royal Enfield Classic 350 cut in front of the insured Bajaj Pulsar 150. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1016/2026 registered at Naroda police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Lakshmidhar Menon",
+      "phone": "+91 98070 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20080070000",
+      "drivingLicenceValidUntil": "2028-12-08"
+    },
+    {
+      "fullName": "Pran Nair",
+      "phone": "+91 98070 10002",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20190070002",
+      "drivingLicenceValidUntil": "2029-04-16"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "GJ 27 RZ 0700",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98070 10000"
+    },
+    {
+      "plateNo": "GJ 27 GD 0702",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98070 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98070 10000",
+      "role": "Driver",
+      "vehiclePlate": "GJ 27 RZ 0700",
+      "statement": "Bike achanak left se aayi aur aage ghus gayi, brake lagaya phir bhi lag gayi."
+    },
+    {
+      "partyPhone": "+91 98070 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "GJ 27 GD 0702",
+      "statement": "Gaadi bahut tez thi, junction pe jagah hi nahi di."
+    },
+    {
+      "partyPhone": "+91 98070 10002",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Lifeline Trauma Centre for 2 days for observation."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007014",
+    "holderPhone": "+91 98070 10000",
+    "vehiclePlate": "GJ 27 RZ 0700",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-14",
+    "endDate": "2027-05-13"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260924-001",
+      "claimantPhone": "+91 98070 10000",
+      "claimedAmount": 9000,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-09-24T12:37:00+05:30",
+      "approvedAmount": 8400,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-24T12:37:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-26T13:39:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-03T15:34:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-08T16:46:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

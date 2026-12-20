@@ -1,79 +1,94 @@
 {
   "accidentNumber": "AR-260808-001",
-  "accidentAt": "2026-08-08T00:46:00+05:30",
-  "reportedAt": "2026-08-08T06:10:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
+  "accidentAt": "2026-08-08T05:22:00+05:30",
+  "reportedAt": "2026-08-08T10:02:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Salt Lake",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Maruti Suzuki Baleno behind failed to stop in time and rear-ended the insured Hero Splendor Plus.",
+  "description": "Insured TVS Jupiter was waiting at the traffic signal near Salt Lake, Kolkata when a Honda Activa 6G hit it from behind.",
   "parties": [
     {
-      "fullName": "Bankim Varrier",
-      "phone": "+91 98042 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20220042000",
-      "drivingLicenceValidUntil": "2035-05-22"
+      "fullName": "Nagabhushanam Menon",
+      "phone": "+91 98146 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20130146000",
+      "drivingLicenceValidUntil": "2036-02-21"
     },
     {
-      "fullName": "Apsara Saini",
-      "phone": "+91 98042 10001",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20190042001",
-      "drivingLicenceValidUntil": "2031-05-08"
-    },
-    {
-      "fullName": "Arnesh Tagore",
-      "phone": "+91 98042 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20140042002",
-      "drivingLicenceValidUntil": "2038-08-13"
+      "fullName": "Gopaal Arora",
+      "phone": "+91 98146 10002",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20090146002",
+      "drivingLicenceValidUntil": "2031-02-21"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 UG 0420",
-      "make": "Hero",
-      "model": "Splendor Plus",
-      "manufacturingYear": 2019,
+      "plateNo": "WB 20 BB 1460",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2012,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98042 10000"
+      "ownerPhone": "+91 98146 10000"
     },
     {
-      "plateNo": "MH 01 GE 0422",
-      "make": "Maruti Suzuki",
-      "model": "Baleno",
-      "manufacturingYear": 2014,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98042 10002"
+      "plateNo": "WB 20 KH 1462",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2016,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98146 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98042 10001",
+      "partyPhone": "+91 98146 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 UG 0420",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "WB 20 BB 1460",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
-      "partyPhone": "+91 98042 10000",
-      "role": "Owner",
-      "vehiclePlate": "MH 47 UG 0420"
-    },
-    {
-      "partyPhone": "+91 98042 10002",
+      "partyPhone": "+91 98146 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 GE 0422",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "WB 20 KH 1462",
+      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-004291",
-    "holderPhone": "+91 98042 10000",
-    "vehiclePlate": "MH 47 UG 0420",
+    "policyNumber": "CLP-2025-014620",
+    "holderPhone": "+91 98146 10000",
+    "vehiclePlate": "WB 20 BB 1460",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-01",
-    "endDate": "2027-03-31"
+    "startDate": "2025-08-27",
+    "endDate": "2026-08-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260808-001",
+      "claimantPhone": "+91 98146 10000",
+      "claimedAmount": 19500,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-08-08T10:37:00+05:30",
+      "approvedAmount": 15000,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-08T10:37:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-11T12:33:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-19T13:27:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
 }

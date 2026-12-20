@@ -1,67 +1,78 @@
 {
   "accidentNumber": "AR-260816-001",
-  "accidentAt": "2026-08-15T00:19:00+05:30",
-  "reportedAt": "2026-08-16T04:19:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Toyota Innova Crysta behind failed to stop in time and rear-ended the insured Honda Activa 6G.",
+  "accidentAt": "2026-08-14T08:20:00+05:30",
+  "reportedAt": "2026-08-16T09:20:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Velachery",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Velachery, Chennai. The insured Suzuki Access 125 skidded on a waterlogged pothole and hit the road divider.",
   "parties": [
     {
-      "fullName": "Arya Somayaji",
-      "phone": "+91 98103 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20210103000",
-      "drivingLicenceValidUntil": "2031-01-25"
-    },
-    {
-      "fullName": "Vidhya Mukhopadhyay",
-      "phone": "+91 98120 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20090120002",
-      "drivingLicenceValidUntil": "2031-06-25"
+      "fullName": "Bhudeva Trivedi",
+      "phone": "+91 98137 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN01 20090137000",
+      "drivingLicenceValidUntil": "2040-11-04"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 WP 1200",
-      "make": "Honda",
-      "model": "Activa 6G",
-      "manufacturingYear": 2014,
+      "plateNo": "TN 07 PX 1370",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2023,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98103 10000"
-    },
-    {
-      "plateNo": "MH 47 RX 1202",
-      "make": "Toyota",
-      "model": "Innova Crysta",
-      "manufacturingYear": 2011,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98120 10002"
+      "ownerPhone": "+91 98137 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98103 10000",
+      "partyPhone": "+91 98137 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 WP 1200",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
-    },
-    {
-      "partyPhone": "+91 98120 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 RX 1202",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "TN 07 PX 1370",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-012069",
-    "holderPhone": "+91 98103 10000",
-    "vehiclePlate": "MH 02 WP 1200",
+    "policyNumber": "CLP-2025-013794",
+    "holderPhone": "+91 98137 10000",
+    "vehiclePlate": "TN 07 PX 1370",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-05",
-    "endDate": "2026-11-04"
+    "startDate": "2025-11-07",
+    "endDate": "2026-11-06"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260823-002",
+      "claimantPhone": "+91 98137 10000",
+      "claimedAmount": 36000,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-08-23T13:35:00+05:30",
+      "approvedAmount": 35100,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-23T13:35:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-24T14:46:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-03T16:08:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-09-08T16:27:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

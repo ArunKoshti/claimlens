@@ -1,36 +1,37 @@
 {
   "accidentNumber": "AR-260601-001",
-  "accidentAt": "2026-06-01T00:47:00+05:30",
-  "reportedAt": "2026-06-01T05:30:00+05:30",
-  "city": "Mumbai",
+  "accidentAt": "2026-06-01T05:47:00+05:30",
+  "reportedAt": "2026-06-01T10:30:00+05:30",
+  "city": "Pune",
   "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Tata Punch was waiting at the traffic signal near Powai, Mumbai when a Hyundai i20 hit it from behind.",
+  "area": "Viman Nagar",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Viman Nagar junction, Pune, a Bajaj Pulsar 150 cut in front of the insured Tata Punch. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2892/2026 registered at Viman Nagar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
       "fullName": "Rudra Namboothiri",
       "phone": "+91 98138 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20220138000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20220138000",
       "drivingLicenceValidUntil": "2034-07-21"
     },
     {
-      "fullName": "Javas Singh",
+      "fullName": "Swarnalata Rana",
       "phone": "+91 98138 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20100138002",
-      "drivingLicenceValidUntil": "2029-11-15"
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20150138002",
+      "drivingLicenceValidUntil": "2031-03-26"
     },
     {
-      "fullName": "Dhaanyalakshmi Singh",
+      "fullName": "Param Desai",
       "phone": "+91 98138 10004",
-      "city": "Mumbai"
+      "city": "Pune"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 YA 1380",
+      "plateNo": "MH 12 YA 1380",
       "make": "Tata",
       "model": "Punch",
       "manufacturingYear": 2012,
@@ -38,11 +39,11 @@
       "ownerPhone": "+91 98138 10000"
     },
     {
-      "plateNo": "MH 01 BS 1382",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2025,
-      "vehicleType": "Car",
+      "plateNo": "MH 14 AB 1382",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2021,
+      "vehicleType": "TwoWheeler",
       "ownerPhone": "+91 98138 10002"
     }
   ],
@@ -50,28 +51,54 @@
     {
       "partyPhone": "+91 98138 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 YA 1380",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "MH 12 YA 1380",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
     },
     {
       "partyPhone": "+91 98138 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 BS 1382",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "MH 14 AB 1382",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
+    },
+    {
+      "partyPhone": "+91 98138 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at City Care Hospital."
     },
     {
       "partyPhone": "+91 98138 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "The bike rider was weaving between vehicles before the junction."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-013839",
+    "policyNumber": "CLP-2025-013835",
     "holderPhone": "+91 98138 10000",
-    "vehiclePlate": "MH 02 YA 1380",
+    "vehiclePlate": "MH 12 YA 1380",
     "coverType": "Comprehensive",
-    "startDate": "2026-02-15",
-    "endDate": "2027-02-14"
+    "startDate": "2025-11-27",
+    "endDate": "2026-11-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260603-001",
+      "claimantPhone": "+91 98138 10000",
+      "claimedAmount": 29000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-06-03T11:49:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-03T11:49:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-05T12:44:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

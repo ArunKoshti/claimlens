@@ -1,67 +1,79 @@
 {
   "accidentNumber": "AR-261102-001",
-  "accidentAt": "2026-10-31T00:04:00+05:30",
-  "reportedAt": "2026-11-02T19:04:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Bolero Pickup behind failed to stop in time and rear-ended the insured Mahindra Bolero Pickup.",
+  "accidentAt": "2026-11-01T19:42:00+05:30",
+  "reportedAt": "2026-11-02T00:47:00+05:30",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "area": "Alambagh",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Alambagh, Lucknow; the insured Hero Splendor Plus went into an unmarked pothole at night and lost control.",
+  "policeReportSummary": "FIR No. 1590/2026 registered at Alambagh police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Vrund Mukhopadhyay",
-      "phone": "+91 98123 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20160123000",
-      "drivingLicenceValidUntil": "2037-01-11"
-    },
-    {
-      "fullName": "Balachandra Patel",
-      "phone": "+91 98123 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20180123002",
-      "drivingLicenceValidUntil": "2030-11-04"
+      "fullName": "Chandranath Verma",
+      "phone": "+91 98051 10000",
+      "city": "Lucknow",
+      "drivingLicenceNo": "UP32 20090051000",
+      "drivingLicenceValidUntil": "2026-01-20"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 DA 1230",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2017,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98123 10000"
-    },
-    {
-      "plateNo": "MH 47 KG 1232",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
+      "plateNo": "UP 32 LT 0510",
+      "make": "Hero",
+      "model": "Splendor Plus",
       "manufacturingYear": 2021,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98123 10002"
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98051 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98123 10000",
+      "partyPhone": "+91 98051 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 DA 1230",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
-    },
-    {
-      "partyPhone": "+91 98123 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 KG 1232",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "UP 32 LT 0510",
+      "statement": "Bahut baarish ho rahi thi, gaddha paani se bhara tha, dikha hi nahi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-012377",
-    "holderPhone": "+91 98123 10000",
-    "vehiclePlate": "MH 01 DA 1230",
+    "policyNumber": "CLP-2026-005193",
+    "holderPhone": "+91 98051 10000",
+    "vehiclePlate": "UP 32 LT 0510",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-07",
-    "endDate": "2026-11-06"
+    "startDate": "2026-07-15",
+    "endDate": "2027-07-14"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261104-001",
+      "claimantPhone": "+91 98051 10000",
+      "claimedAmount": 9000,
+      "damageNotes": "Front fork bent, headlamp broken, rider footrest damaged.",
+      "filedAt": "2026-11-04T14:24:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-04T14:24:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-06T15:52:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-11-11T16:05:00+05:30",
+          "changedBy": "surveyor.kavya",
+          "reason": "Driver's licence had expired on the accident date."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-11-18T17:55:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

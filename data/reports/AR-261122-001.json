@@ -1,0 +1,94 @@
+{
+  "accidentNumber": "AR-261122-001",
+  "accidentAt": "2026-11-19T16:23:00+05:30",
+  "reportedAt": "2026-11-22T01:23:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Guindy",
+  "scenario": "WrongSide",
+  "description": "A Ashok Leyland Dost coming on the wrong side of the Guindy flyover, Chennai hit the insured Maruti Suzuki Baleno head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Vasundhara Naik",
+      "phone": "+91 98162 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20050162000",
+      "drivingLicenceValidUntil": "2031-09-09"
+    },
+    {
+      "fullName": "Balaaditya Somayaji",
+      "phone": "+91 98162 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN01 20140162002",
+      "drivingLicenceValidUntil": "2034-02-11"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 01 EY 1620",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2017,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98162 10000"
+    },
+    {
+      "plateNo": "TN 01 PG 1622",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2015,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98162 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98162 10000",
+      "role": "Driver",
+      "vehiclePlate": "TN 01 EY 1620",
+      "statement": "दूसरी गाड़ी यू-टर्न बचाने के लिए उलटी तरफ़ से आ रही थी।"
+    },
+    {
+      "partyPhone": "+91 98162 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TN 01 PG 1622",
+      "statement": "Raat ko sab wahi side use karte hain, traffic nahi tha."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-016218",
+    "holderPhone": "+91 98162 10000",
+    "vehiclePlate": "TN 01 EY 1620",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-01",
+    "endDate": "2027-04-30"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261127-001",
+      "claimantPhone": "+91 98162 10000",
+      "claimedAmount": 112000,
+      "damageNotes": "Front bumper, bonnet and both headlamps damaged; radiator leaking.",
+      "filedAt": "2026-11-27T14:38:00+05:30",
+      "surveyorNotes": "Rust and old paint repair found on the damaged panel; the damage is older than the reported accident.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-27T14:38:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-29T16:23:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-12-13T17:16:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Surveyor found that the damage is older than the reported accident."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "accidentNumber": "AR-260630-003",
+  "accidentAt": "2026-06-30T17:59:00+05:30",
+  "reportedAt": "2026-06-30T20:39:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Koramangala",
+  "scenario": "PotholeSkid",
+  "description": "Heavy rain near Koramangala, Bengaluru. The insured Tata Punch skidded on a waterlogged pothole and hit the road divider.",
+  "parties": [
+    {
+      "fullName": "Anjali Achari",
+      "phone": "+91 98038 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20080038000",
+      "drivingLicenceValidUntil": "2033-07-08"
+    },
+    {
+      "fullName": "Vaishno Sethi",
+      "phone": "+91 98038 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 51 FT 0380",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98038 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98038 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 51 FT 0380",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
+    },
+    {
+      "partyPhone": "+91 98038 10004",
+      "role": "Witness",
+      "statement": "Many vehicles were slipping at that pothole since morning."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003818",
+    "holderPhone": "+91 98038 10000",
+    "vehiclePlate": "KA 51 FT 0380",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-21",
+    "endDate": "2027-06-20"
+  },
+  "claims": []
+}

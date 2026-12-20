@@ -1,67 +1,100 @@
 {
   "accidentNumber": "AR-260704-001",
-  "accidentAt": "2026-07-04T00:32:00+05:30",
-  "reportedAt": "2026-07-04T05:05:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Dadar stretch in Mumbai; the Eicher Pro 2049 behind failed to stop in time and rear-ended the insured Tata Nexon.",
+  "accidentAt": "2026-07-03T17:28:00+05:30",
+  "reportedAt": "2026-07-04T05:28:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Naroda",
+  "scenario": "WrongSide",
+  "description": "A Mahindra Bolero Pickup coming on the wrong side of the Naroda flyover, Ahmedabad hit the insured Mahindra Bolero Pickup head-on at low speed.",
+  "policeReportSummary": "FIR No. 1849/2026 registered at Naroda police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Gorakhanatha Gupta",
-      "phone": "+91 98162 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20130162000",
-      "drivingLicenceValidUntil": "2027-05-21"
+      "fullName": "Karan Kapoor",
+      "phone": "+91 98173 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ01 20050173000",
+      "drivingLicenceValidUntil": "2037-01-17"
     },
     {
-      "fullName": "Devi Khan",
-      "phone": "+91 98162 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20080162002",
-      "drivingLicenceValidUntil": "2034-07-04"
+      "fullName": "Arun Kocchar",
+      "phone": "+91 98173 10002",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20090173002",
+      "drivingLicenceValidUntil": "2033-12-12"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 FE 1620",
-      "make": "Tata",
-      "model": "Nexon",
-      "manufacturingYear": 2025,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98162 10000"
+      "plateNo": "GJ 01 MS 1730",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2021,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98173 10000"
     },
     {
-      "plateNo": "MH 02 CP 1622",
-      "make": "Eicher",
-      "model": "Pro 2049",
-      "manufacturingYear": 2014,
+      "plateNo": "GJ 01 PS 1732",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2023,
       "vehicleType": "Commercial",
-      "ownerPhone": "+91 98162 10002"
+      "ownerPhone": "+91 98173 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98162 10000",
+      "partyPhone": "+91 98173 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 FE 1620",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "GJ 01 MS 1730",
+      "statement": "Dusri gaadi U-turn bachane ke liye ulti side se aa rahi thi."
     },
     {
-      "partyPhone": "+91 98162 10002",
+      "partyPhone": "+91 98173 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 CP 1622",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "GJ 01 PS 1732",
+      "statement": "Everyone uses that side at night; there was no traffic."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-016218",
-    "holderPhone": "+91 98162 10000",
-    "vehiclePlate": "MH 01 FE 1620",
+    "policyNumber": "CLP-2026-017341",
+    "holderPhone": "+91 98173 10000",
+    "vehiclePlate": "GJ 01 MS 1730",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-14",
-    "endDate": "2026-12-13"
+    "startDate": "2026-06-23",
+    "endDate": "2027-06-22"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260710-001",
+      "claimantPhone": "+91 98173 10000",
+      "claimedAmount": 118500,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-07-10T12:55:00+05:30",
+      "approvedAmount": 112100,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-10T12:55:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-11T13:56:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-25T15:30:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-07-29T17:10:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

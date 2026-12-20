@@ -1,0 +1,84 @@
+{
+  "accidentNumber": "AR-260918-002",
+  "accidentAt": "2026-09-18T09:59:00+05:30",
+  "reportedAt": "2026-09-18T12:57:00+05:30",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "area": "Rau",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Tata Ace was parked outside a shop in Rau, Indore. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 816/2026 registered at Rau police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Kiran Kapoor",
+      "phone": "+91 98192 10000",
+      "city": "Indore",
+      "drivingLicenceNo": "MP09 20060192000",
+      "drivingLicenceValidUntil": "2035-05-13"
+    },
+    {
+      "fullName": "Gudakesa Dubashi",
+      "phone": "+91 98192 10004",
+      "city": "Indore"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MP 09 WE 1920",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2016,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98192 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98192 10000",
+      "role": "Driver",
+      "vehiclePlate": "MP 09 WE 1920",
+      "statement": "Market se wapas aaya toh side pichki hui thi, koi bata ke nahi gaya."
+    },
+    {
+      "partyPhone": "+91 98192 10004",
+      "role": "Witness",
+      "statement": "Ek safed tempo reverse karte hue thok ke bhaag gaya."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019266",
+    "holderPhone": "+91 98192 10000",
+    "vehiclePlate": "MP 09 WE 1920",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-12",
+    "endDate": "2027-04-11"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260924-002",
+      "claimantPhone": "+91 98192 10000",
+      "claimedAmount": 31000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-09-24T14:42:00+05:30",
+      "approvedAmount": 25000,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-24T14:42:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-27T16:29:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-02T17:20:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
+}

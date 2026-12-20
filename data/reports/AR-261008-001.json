@@ -1,0 +1,85 @@
+{
+  "accidentNumber": "AR-261008-001",
+  "accidentAt": "2026-10-07T19:01:00+05:30",
+  "reportedAt": "2026-10-08T00:53:00+05:30",
+  "city": "Kochi",
+  "state": "Kerala",
+  "area": "Kaloor",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Kaloor junction, Kochi, a TVS Jupiter cut in front of the insured TVS Jupiter. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 459/2026 registered at Kaloor police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Akshayakeerti Patel",
+      "phone": "+91 98172 10000",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL07 20100172000",
+      "drivingLicenceValidUntil": "2029-05-28"
+    },
+    {
+      "fullName": "Anal Malik",
+      "phone": "+91 98172 10001",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL07 20150172001",
+      "drivingLicenceValidUntil": "2039-04-27"
+    },
+    {
+      "fullName": "Varalakshmi Singh",
+      "phone": "+91 98172 10002",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL39 20200172002",
+      "drivingLicenceValidUntil": "2028-01-12"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KL 07 CN 1720",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98172 10000"
+    },
+    {
+      "plateNo": "KL 07 HS 1722",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98172 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98172 10001",
+      "role": "Driver",
+      "vehiclePlate": "KL 07 CN 1720",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
+    },
+    {
+      "partyPhone": "+91 98172 10000",
+      "role": "Owner",
+      "vehiclePlate": "KL 07 CN 1720"
+    },
+    {
+      "partyPhone": "+91 98172 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KL 07 HS 1722",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
+    },
+    {
+      "partyPhone": "+91 98172 10002",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to City Care Hospital for surgery."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-017244",
+    "holderPhone": "+91 98172 10000",
+    "vehiclePlate": "KL 07 CN 1720",
+    "coverType": "Comprehensive",
+    "startDate": "2025-11-02",
+    "endDate": "2026-11-01"
+  },
+  "claims": []
+}

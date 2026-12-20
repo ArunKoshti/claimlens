@@ -1,37 +1,37 @@
 {
   "accidentNumber": "AR-261003-001",
-  "accidentAt": "2026-10-03T00:34:00+05:30",
-  "reportedAt": "2026-10-03T05:27:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Insured Tata Punch was waiting at the traffic signal near Dadar, Mumbai when a Honda Activa 6G hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Dadar police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-10-03T10:34:00+05:30",
+  "reportedAt": "2026-10-03T15:27:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Begumpet",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Begumpet main road, Hyderabad: the insured Tata Punch and a Honda Activa 6G collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "Complaint recorded at Begumpet police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
       "fullName": "Sarala Kocchar",
       "phone": "+91 98017 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20180017000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20180017000",
       "drivingLicenceValidUntil": "2034-11-05"
     },
     {
       "fullName": "Krishna Kakkar",
       "phone": "+91 98017 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20160017002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20160017002",
       "drivingLicenceValidUntil": "2031-04-14"
     },
     {
       "fullName": "Nikita Dubashi",
       "phone": "+91 98017 10004",
-      "city": "Mumbai"
+      "city": "Hyderabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 CY 0170",
+      "plateNo": "TS 07 CY 0170",
       "make": "Tata",
       "model": "Punch",
       "manufacturingYear": 2017,
@@ -39,7 +39,7 @@
       "ownerPhone": "+91 98017 10000"
     },
     {
-      "plateNo": "MH 47 WL 0172",
+      "plateNo": "TS 13 WL 0172",
       "make": "Honda",
       "model": "Activa 6G",
       "manufacturingYear": 2017,
@@ -51,25 +51,25 @@
     {
       "partyPhone": "+91 98017 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 CY 0170",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "TS 07 CY 0170",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
     },
     {
       "partyPhone": "+91 98017 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 WL 0172",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "TS 13 WL 0172",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
     },
     {
       "partyPhone": "+91 98017 10004",
       "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+      "statement": "दोनों गाड़ियाँ तेज़ थीं, पहले कौन मुड़ा यह नहीं दिखा।"
     }
   ],
   "policy": {
     "policyNumber": "CLP-2026-001755",
     "holderPhone": "+91 98017 10000",
-    "vehiclePlate": "MH 01 CY 0170",
+    "vehiclePlate": "TS 07 CY 0170",
     "coverType": "Comprehensive",
     "startDate": "2026-05-13",
     "endDate": "2027-05-12"

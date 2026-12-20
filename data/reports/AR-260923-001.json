@@ -1,77 +1,73 @@
 {
   "accidentNumber": "AR-260923-001",
-  "accidentAt": "2026-09-21T00:30:00+05:30",
-  "reportedAt": "2026-09-23T07:30:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Hyundai i20.",
+  "accidentAt": "2026-09-21T15:21:00+05:30",
+  "reportedAt": "2026-09-23T04:21:00+05:30",
+  "city": "Kochi",
+  "state": "Kerala",
+  "area": "Aluva",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Aluva, Kochi; the insured Toyota Innova Crysta went into an unmarked pothole at night and lost control.",
   "parties": [
     {
-      "fullName": "Anuja Achari",
-      "phone": "+91 98057 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20090057000",
-      "drivingLicenceValidUntil": "2032-11-05"
-    },
-    {
-      "fullName": "Chidaatma Kaur",
-      "phone": "+91 98057 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20120057002",
-      "drivingLicenceValidUntil": "2039-05-14"
-    },
-    {
-      "fullName": "Trilochana Gupta",
-      "phone": "+91 98057 10004",
-      "city": "Mumbai"
+      "fullName": "Deeksha Desai",
+      "phone": "+91 98079 10000",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL39 20120079000",
+      "drivingLicenceValidUntil": "2038-04-25"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 PG 0570",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2014,
+      "plateNo": "KL 39 CE 0790",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2020,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98057 10000"
-    },
-    {
-      "plateNo": "MH 03 PP 0572",
-      "make": "Mahindra",
-      "model": "Scorpio-N",
-      "manufacturingYear": 2022,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98057 10002"
+      "ownerPhone": "+91 98079 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98057 10000",
+      "partyPhone": "+91 98079 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 PG 0570",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
-    },
-    {
-      "partyPhone": "+91 98057 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 PP 0572",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98057 10004",
-      "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+      "vehiclePlate": "KL 39 CE 0790",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-005746",
-    "holderPhone": "+91 98057 10000",
-    "vehiclePlate": "MH 02 PG 0570",
+    "policyNumber": "CLP-2026-007957",
+    "holderPhone": "+91 98079 10000",
+    "vehiclePlate": "KL 39 CE 0790",
     "coverType": "Comprehensive",
-    "startDate": "2026-09-11",
-    "endDate": "2027-09-10"
+    "startDate": "2026-08-25",
+    "endDate": "2027-08-24"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260928-003",
+      "claimantPhone": "+91 98079 10000",
+      "claimedAmount": 57500,
+      "damageNotes": "Lower suspension arm damaged, wheel alignment out, front bumper cracked.",
+      "filedAt": "2026-09-28T11:19:00+05:30",
+      "approvedAmount": 43100,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-28T11:19:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-29T12:37:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-08T13:38:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

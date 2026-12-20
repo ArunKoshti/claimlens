@@ -1,0 +1,83 @@
+{
+  "accidentNumber": "AR-260610-001",
+  "accidentAt": "2026-06-09T19:36:00+05:30",
+  "reportedAt": "2026-06-10T01:24:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Anna Nagar",
+  "scenario": "RearEnd",
+  "description": "Insured TVS Jupiter was waiting at the traffic signal near Anna Nagar, Chennai when a Tata Nexon hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Anna Nagar police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Aatmaj Mukhopadhyay",
+      "phone": "+91 98180 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN09 20190180000",
+      "drivingLicenceValidUntil": "2032-12-28"
+    },
+    {
+      "fullName": "Kiran Kapoor",
+      "phone": "+91 98180 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20190180002",
+      "drivingLicenceValidUntil": "2030-10-17"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 09 EP 1800",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98180 10000"
+    },
+    {
+      "plateNo": "TN 09 XM 1802",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98180 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98180 10000",
+      "role": "Driver",
+      "vehiclePlate": "TN 09 EP 1800",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98180 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TN 09 XM 1802",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-018014",
+    "holderPhone": "+91 98180 10000",
+    "vehiclePlate": "TN 09 EP 1800",
+    "coverType": "Comprehensive",
+    "startDate": "2025-08-21",
+    "endDate": "2026-08-20"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260617-002",
+      "claimantPhone": "+91 98180 10000",
+      "claimedAmount": 3500,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-06-17T15:36:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-17T15:36:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "accidentNumber": "AR-260722-001",
+  "accidentAt": "2026-07-21T23:14:00+05:30",
+  "reportedAt": "2026-07-22T02:17:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "WrongSide",
+  "description": "A Tata Ace coming on the wrong side of the Dadar flyover, Mumbai hit the insured Honda City head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Mohinder Agarwal",
+      "phone": "+91 98183 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20210183000",
+      "drivingLicenceValidUntil": "2027-11-05"
+    },
+    {
+      "fullName": "Trilochana Dubashi",
+      "phone": "+91 98200 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20190200002",
+      "drivingLicenceValidUntil": "2030-04-10"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 02 HP 2000",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98183 10000"
+    },
+    {
+      "plateNo": "MH 03 EA 2002",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2018,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98200 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98183 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 02 HP 2000",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
+    },
+    {
+      "partyPhone": "+91 98200 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 03 EA 2002",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-020014",
+    "holderPhone": "+91 98183 10000",
+    "vehiclePlate": "MH 02 HP 2000",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-16",
+    "endDate": "2026-10-15"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260723-002",
+      "claimantPhone": "+91 98183 10000",
+      "claimedAmount": 81500,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-07-23T15:55:00+05:30",
+      "approvedAmount": 75700,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-23T15:55:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-26T17:07:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-08-02T12:39:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-11T13:51:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

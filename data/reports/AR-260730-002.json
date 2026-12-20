@@ -1,77 +1,98 @@
 {
   "accidentNumber": "AR-260730-002",
-  "accidentAt": "2026-07-29T00:22:00+05:30",
-  "reportedAt": "2026-07-30T05:22:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Insured Bajaj Pulsar 150 was waiting at the traffic signal near Powai, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "accidentAt": "2026-07-30T16:51:00+05:30",
+  "reportedAt": "2026-07-30T20:16:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Rohini",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Rohini main road, Delhi: the insured Maruti Suzuki Dzire and a Bajaj Pulsar 150 collided while changing lanes. Both drivers blame each other.",
   "parties": [
     {
-      "fullName": "Bhuvanesh Trivedi",
-      "phone": "+91 98175 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20110175000",
-      "drivingLicenceValidUntil": "2037-06-24"
+      "fullName": "Amaresh Sharma",
+      "phone": "+91 98031 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20120031000",
+      "drivingLicenceValidUntil": "2038-08-26"
     },
     {
-      "fullName": "Ganesh Asan",
-      "phone": "+91 98175 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20220175002",
-      "drivingLicenceValidUntil": "2040-10-13"
+      "fullName": "Bakula Gandhi",
+      "phone": "+91 98031 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20190031002",
+      "drivingLicenceValidUntil": "2027-11-24"
     },
     {
-      "fullName": "Bhoopat Bhattacharya",
-      "phone": "+91 98175 10004",
-      "city": "Mumbai"
+      "fullName": "Yogesh Butt",
+      "phone": "+91 98031 10004",
+      "city": "Delhi"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 GY 1750",
-      "make": "Bajaj",
-      "model": "Pulsar 150",
-      "manufacturingYear": 2013,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98175 10000"
+      "plateNo": "DL 08 NV 0310",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98031 10000"
     },
     {
-      "plateNo": "MH 47 SH 1752",
-      "make": "Maruti Suzuki",
-      "model": "Baleno",
-      "manufacturingYear": 2012,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98175 10002"
+      "plateNo": "DL 08 LB 0312",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2010,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98031 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98175 10000",
+      "partyPhone": "+91 98031 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 GY 1750",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "DL 08 NV 0310",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
     },
     {
-      "partyPhone": "+91 98175 10002",
+      "partyPhone": "+91 98031 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 SH 1752",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "DL 08 LB 0312",
+      "statement": "वह बाईं तरफ़ से तेज़ी से ओवरटेक कर रहा था, गलती उसकी है।"
     },
     {
-      "partyPhone": "+91 98175 10004",
+      "partyPhone": "+91 98031 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "Both vehicles were moving fast; I could not see who moved first."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-017594",
-    "holderPhone": "+91 98175 10000",
-    "vehiclePlate": "MH 02 GY 1750",
-    "coverType": "ThirdParty",
-    "startDate": "2025-09-20",
-    "endDate": "2026-09-19"
+    "policyNumber": "CLP-2026-003164",
+    "holderPhone": "+91 98031 10000",
+    "vehiclePlate": "DL 08 NV 0310",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-18",
+    "endDate": "2027-06-17"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260806-003",
+      "claimantPhone": "+91 98031 10000",
+      "claimedAmount": 35500,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-08-06T13:25:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-06T13:25:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-08-09T13:45:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
 }

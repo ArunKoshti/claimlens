@@ -1,78 +1,84 @@
 {
   "accidentNumber": "AR-261119-001",
-  "accidentAt": "2026-11-19T00:04:00+05:30",
-  "reportedAt": "2026-11-19T02:21:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
-  "scenario": "RearEnd",
-  "description": "Insured Honda Activa 6G was waiting at the traffic signal near Andheri East, Mumbai when a Tata Punch hit it from behind.",
-  "policeReportSummary": "FIR No. 2139/2026 registered at Andheri East police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-11-18T13:51:00+05:30",
+  "reportedAt": "2026-11-19T22:51:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "T. Nagar",
+  "scenario": "StrayAnimal",
+  "description": "Stray dogs ran across the road at T. Nagar, Chennai; the insured Royal Enfield Classic 350 swerved and hit a parked handcart.",
+  "policeReportSummary": "Complaint recorded at T. Nagar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Dhyaneshwar Dutta",
-      "phone": "+91 98094 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170094000",
-      "drivingLicenceValidUntil": "2035-10-08"
+      "fullName": "Meghnad Menon",
+      "phone": "+91 98127 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20120127000",
+      "drivingLicenceValidUntil": "2038-11-25"
     },
     {
-      "fullName": "Bhima Panicker",
-      "phone": "+91 98094 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20060094002",
-      "drivingLicenceValidUntil": "2035-03-12"
-    },
-    {
-      "fullName": "Vaijayanthi Naik",
-      "phone": "+91 98094 10004",
-      "city": "Mumbai"
+      "fullName": "Prem Varman",
+      "phone": "+91 98127 10004",
+      "city": "Chennai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 YE 0940",
-      "make": "Honda",
-      "model": "Activa 6G",
-      "manufacturingYear": 2015,
+      "plateNo": "TN 01 SN 1270",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2017,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98094 10000"
-    },
-    {
-      "plateNo": "MH 03 EF 0942",
-      "make": "Tata",
-      "model": "Punch",
-      "manufacturingYear": 2025,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98094 10002"
+      "ownerPhone": "+91 98127 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98094 10000",
+      "partyPhone": "+91 98127 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 YE 0940",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "TN 01 SN 1270",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
     },
     {
-      "partyPhone": "+91 98094 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 EF 0942",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
-    },
-    {
-      "partyPhone": "+91 98094 10004",
+      "partyPhone": "+91 98127 10004",
       "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "statement": "यहाँ रोज़ शाम को जानवर बैठे रहते हैं, स्ट्रीट लाइट भी नहीं है।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-009412",
-    "holderPhone": "+91 98094 10000",
-    "vehiclePlate": "MH 02 YE 0940",
+    "policyNumber": "CLP-2026-012731",
+    "holderPhone": "+91 98127 10000",
+    "vehiclePlate": "TN 01 SN 1270",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-16",
-    "endDate": "2027-04-15"
+    "startDate": "2026-05-23",
+    "endDate": "2027-05-22"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261121-001",
+      "claimantPhone": "+91 98127 10000",
+      "claimedAmount": 6000,
+      "damageNotes": "Handlebar bent, front mudguard broken; rider fell on the left side.",
+      "filedAt": "2026-11-21T14:14:00+05:30",
+      "approvedAmount": 5400,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-21T14:14:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-26T16:07:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-30T16:47:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,122 @@
+{
+  "accidentNumber": "AR-261104-002",
+  "accidentAt": "2026-11-04T21:20:00+05:30",
+  "reportedAt": "2026-11-04T22:49:00+05:30",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "area": "Hadapsar",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Hadapsar junction, Pune, a Honda Activa 6G cut in front of the insured Tata Nexon. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 385/2026 registered at Hadapsar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Akshayakeerti Sharma",
+      "phone": "+91 98012 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20100012000",
+      "drivingLicenceValidUntil": "2040-05-02"
+    },
+    {
+      "fullName": "Brijesh Singh",
+      "phone": "+91 98012 10001",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20050012001",
+      "drivingLicenceValidUntil": "2037-01-03"
+    },
+    {
+      "fullName": "Uma Achari",
+      "phone": "+91 98012 10002",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20100012002",
+      "drivingLicenceValidUntil": "2027-08-17"
+    },
+    {
+      "fullName": "Adwitiya Varma",
+      "phone": "+91 98012 10004",
+      "city": "Pune"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 12 DG 0120",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98012 10000"
+    },
+    {
+      "plateNo": "MH 12 XD 0122",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98012 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98012 10001",
+      "role": "Driver",
+      "vehiclePlate": "MH 12 DG 0120",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
+    },
+    {
+      "partyPhone": "+91 98012 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 12 DG 0120"
+    },
+    {
+      "partyPhone": "+91 98012 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 12 XD 0122",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
+    },
+    {
+      "partyPhone": "+91 98012 10002",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home."
+    },
+    {
+      "partyPhone": "+91 98012 10004",
+      "role": "Witness",
+      "statement": "बाइक वाला जंक्शन से पहले गाड़ियों के बीच से निकल रहा था।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-001284",
+    "holderPhone": "+91 98012 10000",
+    "vehiclePlate": "MH 12 DG 0120",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-10",
+    "endDate": "2027-03-09"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261107-001",
+      "claimantPhone": "+91 98012 10000",
+      "claimedAmount": 39000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-11-07T15:08:00+05:30",
+      "approvedAmount": 38500,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-07T15:08:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-11-08T15:26:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-11-21T16:09:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

@@ -1,77 +1,73 @@
 {
   "accidentNumber": "AR-261120-001",
-  "accidentAt": "2026-11-20T00:51:00+05:30",
-  "reportedAt": "2026-11-20T06:50:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Bandra West, Mumbai when a Honda City hit it from behind.",
+  "accidentAt": "2026-11-18T15:11:00+05:30",
+  "reportedAt": "2026-11-20T05:11:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Howrah Bridge approach",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Howrah Bridge approach junction, Kolkata, a Honda Activa 6G cut in front of the insured Hero Splendor Plus. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1001/2026 registered at Howrah Bridge approach police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Bhushan Trivedi",
-      "phone": "+91 98156 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20100156000",
-      "drivingLicenceValidUntil": "2039-02-28"
+      "fullName": "Urmila Johar",
+      "phone": "+91 98063 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB06 20120063000",
+      "drivingLicenceValidUntil": "2034-01-26"
     },
     {
-      "fullName": "Tarun Shah",
-      "phone": "+91 98156 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20220156002",
-      "drivingLicenceValidUntil": "2040-02-28"
-    },
-    {
-      "fullName": "Trilok Singh",
-      "phone": "+91 98156 10004",
-      "city": "Mumbai"
+      "fullName": "Nanda Gill",
+      "phone": "+91 98063 10002",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20080063002",
+      "drivingLicenceValidUntil": "2035-06-22"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 YK 1560",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2018,
+      "plateNo": "WB 06 YB 0630",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2021,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98156 10000"
+      "ownerPhone": "+91 98063 10000"
     },
     {
-      "plateNo": "MH 02 WP 1562",
+      "plateNo": "WB 06 VW 0632",
       "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2013,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98156 10002"
+      "model": "Activa 6G",
+      "manufacturingYear": 2019,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98063 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98156 10000",
+      "partyPhone": "+91 98063 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 YK 1560",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "WB 06 YB 0630",
+      "statement": "बाइक अचानक बाईं तरफ़ से आई और आगे घुस गई, ब्रेक लगाया फिर भी लग गई।"
     },
     {
-      "partyPhone": "+91 98156 10002",
+      "partyPhone": "+91 98063 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 WP 1562",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "WB 06 VW 0632",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
     },
     {
-      "partyPhone": "+91 98156 10004",
-      "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "partyPhone": "+91 98063 10002",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Lifeline Trauma Centre."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-015617",
-    "holderPhone": "+91 98156 10000",
-    "vehiclePlate": "MH 47 YK 1560",
+    "policyNumber": "CLP-2026-006392",
+    "holderPhone": "+91 98063 10000",
+    "vehiclePlate": "WB 06 YB 0630",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-28",
-    "endDate": "2027-04-27"
+    "startDate": "2026-07-09",
+    "endDate": "2027-07-08"
   },
   "claims": []
 }

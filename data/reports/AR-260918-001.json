@@ -1,78 +1,95 @@
 {
   "accidentNumber": "AR-260918-001",
-  "accidentAt": "2026-09-18T00:07:00+05:30",
-  "reportedAt": "2026-09-18T04:37:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
+  "accidentAt": "2026-09-18T09:14:00+05:30",
+  "reportedAt": "2026-09-18T12:54:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Whitefield",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Bandra West stretch in Mumbai; the Kia Seltos behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
-  "policeReportSummary": "FIR No. 2342/2026 registered at Bandra West police station under BNS Section 281 (rash driving).",
+  "description": "Slow-moving traffic on the Whitefield stretch in Bengaluru; the Suzuki Access 125 behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
+  "policeReportSummary": "Traffic police attended the spot at Whitefield. Breath analyser test of the insured driver was positive (52 mg/100 ml).",
   "parties": [
     {
-      "fullName": "Ekdant Dubashi",
-      "phone": "+91 98170 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20220170000",
-      "drivingLicenceValidUntil": "2029-12-21"
+      "fullName": "Vaidehi Iyer",
+      "phone": "+91 98072 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20080072000",
+      "drivingLicenceValidUntil": "2031-07-14"
     },
     {
-      "fullName": "Dandak Pandey",
-      "phone": "+91 98170 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20070170002",
-      "drivingLicenceValidUntil": "2035-10-09"
-    },
-    {
-      "fullName": "Ekaaksh Pillai",
-      "phone": "+91 98170 10004",
-      "city": "Mumbai"
+      "fullName": "Dipendra Jha",
+      "phone": "+91 98072 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20190072002",
+      "drivingLicenceValidUntil": "2032-11-27"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 HG 1700",
-      "make": "Bajaj",
-      "model": "Pulsar 150",
-      "manufacturingYear": 2025,
+      "plateNo": "KA 03 FW 0720",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2014,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98170 10000"
+      "ownerPhone": "+91 98072 10000"
     },
     {
-      "plateNo": "MH 01 LE 1702",
-      "make": "Kia",
-      "model": "Seltos",
-      "manufacturingYear": 2022,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98170 10002"
+      "plateNo": "KA 03 AY 0722",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2025,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98072 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98170 10000",
+      "partyPhone": "+91 98072 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 HG 1700",
+      "vehiclePlate": "KA 03 FW 0720",
       "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
-      "partyPhone": "+91 98170 10002",
+      "partyPhone": "+91 98072 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 LE 1702",
+      "vehiclePlate": "KA 03 AY 0722",
       "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
-    },
-    {
-      "partyPhone": "+91 98170 10004",
-      "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-017050",
-    "holderPhone": "+91 98170 10000",
-    "vehiclePlate": "MH 02 HG 1700",
+    "policyNumber": "CLP-2025-007214",
+    "holderPhone": "+91 98072 10000",
+    "vehiclePlate": "KA 03 FW 0720",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-08",
-    "endDate": "2026-12-07"
+    "startDate": "2025-11-18",
+    "endDate": "2026-11-17"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260920-001",
+      "claimantPhone": "+91 98072 10000",
+      "claimedAmount": 42000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-09-20T14:41:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-20T14:41:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-25T16:32:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-10-05T17:49:00+05:30",
+          "changedBy": "officer.joseph",
+          "reason": "Police report records that the insured driver was under the influence of alcohol."
+        }
+      ]
+    }
+  ]
 }

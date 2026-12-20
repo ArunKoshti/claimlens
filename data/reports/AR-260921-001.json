@@ -1,68 +1,93 @@
 {
   "accidentNumber": "AR-260921-001",
-  "accidentAt": "2026-09-21T00:36:00+05:30",
-  "reportedAt": "2026-09-21T06:07:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Dadar, Mumbai when a Maruti Suzuki Swift hit it from behind.",
-  "policeReportSummary": "FIR No. 2313/2026 registered at Dadar police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-09-21T02:23:00+05:30",
+  "reportedAt": "2026-09-21T06:53:00+05:30",
+  "city": "Kochi",
+  "state": "Kerala",
+  "area": "Fort Kochi",
+  "scenario": "StrayAnimal",
+  "description": "Stray dogs ran across the road at Fort Kochi, Kochi; the insured Maruti Suzuki Swift swerved and hit a parked handcart.",
   "parties": [
     {
-      "fullName": "Chidaakaash Bhattathiri",
-      "phone": "+91 98026 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20220026000",
-      "drivingLicenceValidUntil": "2030-02-23"
-    },
-    {
-      "fullName": "Abhaidev Tandon",
-      "phone": "+91 98026 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20220026002",
-      "drivingLicenceValidUntil": "2036-11-20"
+      "fullName": "Vishwamitra Pothuvaal",
+      "phone": "+91 98059 10000",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL07 20090059000",
+      "drivingLicenceValidUntil": "2036-06-08"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 PD 0260",
-      "make": "Maruti Suzuki",
-      "model": "Baleno",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98026 10000"
-    },
-    {
-      "plateNo": "MH 47 FY 0262",
+      "plateNo": "KL 39 HJ 0590",
       "make": "Maruti Suzuki",
       "model": "Swift",
-      "manufacturingYear": 2020,
+      "manufacturingYear": 2019,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98026 10002"
+      "ownerPhone": "+91 98059 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98026 10000",
+      "partyPhone": "+91 98059 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 PD 0260",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
-    },
-    {
-      "partyPhone": "+91 98026 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 FY 0262",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "KL 39 HJ 0590",
+      "statement": "अचानक जानवर सामने आ गया, बचाने के लिए गाड़ी मोड़ी और टकरा गई।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-002639",
-    "holderPhone": "+91 98026 10000",
-    "vehiclePlate": "MH 02 PD 0260",
+    "policyNumber": "CLP-2026-005996",
+    "holderPhone": "+91 98059 10000",
+    "vehiclePlate": "KL 39 HJ 0590",
     "coverType": "Comprehensive",
-    "startDate": "2025-11-17",
-    "endDate": "2026-11-16"
+    "startDate": "2026-08-27",
+    "endDate": "2027-08-26"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260921-001",
+      "claimantPhone": "+91 98059 10000",
+      "claimedAmount": 43000,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-09-21T12:48:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-21T12:48:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-22T13:07:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-24T14:11:00+05:30",
+          "changedBy": "officer.rahul",
+          "reason": "Repair estimate and FIR copy were not submitted within 7 days of the request."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-09-25T16:04:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    },
+    {
+      "claimNumber": "CL-260926-001",
+      "claimantPhone": "+91 98059 10000",
+      "claimedAmount": 43000,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy. Repair estimate and FIR copy now submitted.",
+      "filedAt": "2026-09-26T16:26:00+05:30",
+      "previousClaimNumber": "CL-260921-001",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-26T16:26:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

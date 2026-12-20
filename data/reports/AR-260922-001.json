@@ -1,31 +1,31 @@
 {
   "accidentNumber": "AR-260922-001",
-  "accidentAt": "2026-09-22T00:23:00+05:30",
-  "reportedAt": "2026-09-22T04:05:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
+  "accidentAt": "2026-09-22T11:23:00+05:30",
+  "reportedAt": "2026-09-22T15:05:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Hebbal",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Hyundai i20 behind failed to stop in time and rear-ended the insured Tata Punch.",
+  "description": "Slow-moving traffic on the Hebbal stretch in Bengaluru; the Hyundai i20 behind failed to stop in time and rear-ended the insured Tata Punch.",
   "parties": [
     {
       "fullName": "Anilabh Sharma",
       "phone": "+91 98088 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20150088000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20150088000",
       "drivingLicenceValidUntil": "2034-07-15"
     },
     {
       "fullName": "Kartik Ahluwalia",
       "phone": "+91 98088 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20200088002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20200088002",
       "drivingLicenceValidUntil": "2027-10-08"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 01 PJ 0880",
+      "plateNo": "KA 01 PJ 0880",
       "make": "Tata",
       "model": "Punch",
       "manufacturingYear": 2023,
@@ -33,7 +33,7 @@
       "ownerPhone": "+91 98088 10000"
     },
     {
-      "plateNo": "MH 03 YG 0882",
+      "plateNo": "KA 05 YG 0882",
       "make": "Hyundai",
       "model": "i20",
       "manufacturingYear": 2024,
@@ -45,23 +45,38 @@
     {
       "partyPhone": "+91 98088 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 01 PJ 0880",
+      "vehiclePlate": "KA 01 PJ 0880",
       "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
     },
     {
       "partyPhone": "+91 98088 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 YG 0882",
+      "vehiclePlate": "KA 05 YG 0882",
       "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-008893",
+    "policyNumber": "CLP-2026-008858",
     "holderPhone": "+91 98088 10000",
-    "vehiclePlate": "MH 01 PJ 0880",
+    "vehiclePlate": "KA 01 PJ 0880",
     "coverType": "Comprehensive",
-    "startDate": "2026-03-09",
-    "endDate": "2027-03-08"
+    "startDate": "2026-04-30",
+    "endDate": "2027-04-29"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260929-002",
+      "claimantPhone": "+91 98088 10000",
+      "claimedAmount": 124500,
+      "damageNotes": "Rear bumper and parking sensors damaged; boot does not close properly.",
+      "filedAt": "2026-09-29T16:10:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-29T16:10:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

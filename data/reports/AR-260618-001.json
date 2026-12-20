@@ -1,0 +1,105 @@
+{
+  "accidentNumber": "AR-260618-001",
+  "accidentAt": "2026-06-18T17:54:00+05:30",
+  "reportedAt": "2026-06-18T20:17:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Electronic City",
+  "scenario": "RearEnd",
+  "description": "Insured Hyundai i20 was waiting at the traffic signal near Electronic City, Bengaluru when a Eicher Pro 2049 hit it from behind.",
+  "policeReportSummary": "FIR No. 875/2026 registered at Electronic City police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Inder Kaul",
+      "phone": "+91 98078 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20170078000",
+      "drivingLicenceValidUntil": "2031-07-08"
+    },
+    {
+      "fullName": "Daiwik Ganaka",
+      "phone": "+91 98078 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20070078002",
+      "drivingLicenceValidUntil": "2032-10-01"
+    },
+    {
+      "fullName": "Bhagwati Chopra",
+      "phone": "+91 98078 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 53 TB 0780",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98078 10000"
+    },
+    {
+      "plateNo": "KA 01 MZ 0782",
+      "make": "Eicher",
+      "model": "Pro 2049",
+      "manufacturingYear": 2010,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98078 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98078 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 53 TB 0780",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98078 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 01 MZ 0782",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    },
+    {
+      "partyPhone": "+91 98078 10004",
+      "role": "Witness",
+      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-007841",
+    "holderPhone": "+91 98078 10000",
+    "vehiclePlate": "KA 53 TB 0780",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-10",
+    "endDate": "2027-05-09"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260622-002",
+      "claimantPhone": "+91 98078 10000",
+      "claimedAmount": 27500,
+      "damageNotes": "Rear bumper cracked, boot lid dented, left tail lamp broken.",
+      "filedAt": "2026-06-22T14:54:00+05:30",
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-22T14:54:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-27T16:16:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-06-28T18:01:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Claimant settled privately with the other party."
+        }
+      ]
+    }
+  ]
+}

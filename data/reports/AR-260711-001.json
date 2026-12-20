@@ -1,0 +1,83 @@
+{
+  "accidentNumber": "AR-260711-001",
+  "accidentAt": "2026-07-09T14:41:00+05:30",
+  "reportedAt": "2026-07-11T00:41:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Hebbal",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Hebbal bus stop, Bengaluru was hit by the insured Royal Enfield Classic 350 and taken to hospital.",
+  "policeReportSummary": "FIR No. 2743/2026 registered at Hebbal police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Tej Rana",
+      "phone": "+91 98111 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20120111000",
+      "drivingLicenceValidUntil": "2033-08-25"
+    },
+    {
+      "fullName": "Chandira Bharadwaj",
+      "phone": "+91 98111 10003",
+      "city": "Bengaluru"
+    },
+    {
+      "fullName": "Chandni Ahluwalia",
+      "phone": "+91 98111 10004",
+      "city": "Bengaluru"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 51 ML 1110",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98111 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98111 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 51 ML 1110",
+      "statement": "Woh do buson ke beech se achanak road cross karne lage, main ruk nahi paaya."
+    },
+    {
+      "partyPhone": "+91 98111 10003",
+      "role": "Injured",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Lifeline Trauma Centre.",
+      "statement": "मैं ज़ेबरा क्रॉसिंग पर था, गाड़ी तेज़ आई।"
+    },
+    {
+      "partyPhone": "+91 98111 10004",
+      "role": "Witness",
+      "statement": "पैदल यात्री ज़ेबरा क्रॉसिंग पर नहीं था, लेकिन गाड़ी भी तेज़ थी।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-011157",
+    "holderPhone": "+91 98111 10000",
+    "vehiclePlate": "KA 51 ML 1110",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-10",
+    "endDate": "2027-03-09"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260715-001",
+      "claimantPhone": "+91 98111 10000",
+      "claimedAmount": 7000,
+      "damageNotes": "Front mudguard broken, headlamp cracked.",
+      "filedAt": "2026-07-15T15:31:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-15T15:31:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

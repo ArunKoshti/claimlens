@@ -1,0 +1,62 @@
+{
+  "accidentNumber": "AR-261011-002",
+  "accidentAt": "2026-10-11T07:17:00+05:30",
+  "reportedAt": "2026-10-11T12:21:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Madhapur",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Honda City was parked outside a shop in Madhapur, Hyderabad. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 274/2026 registered at Madhapur police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Kanti Gill",
+      "phone": "+91 98090 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS09 20220090000",
+      "drivingLicenceValidUntil": "2034-12-22"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TS 07 JR 0900",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98090 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98090 10000",
+      "role": "Driver",
+      "vehiclePlate": "TS 07 JR 0900",
+      "statement": "Market se wapas aaya toh side pichki hui thi, koi bata ke nahi gaya."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-009093",
+    "holderPhone": "+91 98090 10000",
+    "vehiclePlate": "TS 07 JR 0900",
+    "coverType": "Comprehensive",
+    "startDate": "2026-02-28",
+    "endDate": "2027-02-27"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261015-001",
+      "claimantPhone": "+91 98090 10000",
+      "claimedAmount": 26000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-10-15T13:33:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-15T13:33:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,68 +1,127 @@
 {
   "accidentNumber": "AR-260630-002",
-  "accidentAt": "2026-06-30T00:05:00+05:30",
-  "reportedAt": "2026-06-30T03:40:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Mahindra Scorpio-N behind failed to stop in time and rear-ended the insured Hyundai i20.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-06-27T21:39:00+05:30",
+  "reportedAt": "2026-06-30T15:39:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Jayanagar",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Jayanagar junction, Bengaluru, a Hero Splendor Plus cut in front of the insured Maruti Suzuki Dzire. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 1789/2026 registered at Jayanagar police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
-      "fullName": "Chaturbhuj Bhattathiri",
-      "phone": "+91 98007 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20210007000",
-      "drivingLicenceValidUntil": "2032-11-26"
+      "fullName": "Subhasini Khatri",
+      "phone": "+91 98131 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA05 20070131000",
+      "drivingLicenceValidUntil": "2039-08-11"
     },
     {
-      "fullName": "Datta Namboothiri",
-      "phone": "+91 98007 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20220007002",
-      "drivingLicenceValidUntil": "2036-03-07"
+      "fullName": "Daevika Kocchar",
+      "phone": "+91 98131 10001",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA53 20100131001",
+      "drivingLicenceValidUntil": "2033-12-27"
+    },
+    {
+      "fullName": "Suryakantam Malik",
+      "phone": "+91 98131 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20210131002",
+      "drivingLicenceValidUntil": "2029-01-04"
+    },
+    {
+      "fullName": "Dayaanidhi Nehru",
+      "phone": "+91 98131 10004",
+      "city": "Bengaluru"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 FR 0070",
-      "make": "Hyundai",
-      "model": "i20",
-      "manufacturingYear": 2025,
+      "plateNo": "KA 03 FC 1310",
+      "make": "Maruti Suzuki",
+      "model": "Dzire",
+      "manufacturingYear": 2016,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98007 10000"
+      "ownerPhone": "+91 98131 10000"
     },
     {
-      "plateNo": "MH 02 KE 0072",
-      "make": "Mahindra",
-      "model": "Scorpio-N",
-      "manufacturingYear": 2021,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98007 10002"
+      "plateNo": "KA 51 YE 1312",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98131 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98007 10000",
+      "partyPhone": "+91 98131 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 47 FR 0070",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "KA 03 FC 1310",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
     },
     {
-      "partyPhone": "+91 98007 10002",
+      "partyPhone": "+91 98131 10000",
+      "role": "Owner",
+      "vehiclePlate": "KA 03 FC 1310"
+    },
+    {
+      "partyPhone": "+91 98131 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 KE 0072",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "KA 51 YE 1312",
+      "statement": "The vehicle was speeding and did not give me space at the junction."
+    },
+    {
+      "partyPhone": "+91 98131 10002",
+      "role": "Injured",
+      "injuryNotes": "Fracture of the left leg; admitted to City Care Hospital for surgery."
+    },
+    {
+      "partyPhone": "+91 98131 10004",
+      "role": "Witness",
+      "statement": "बाइक वाला जंक्शन से पहले गाड़ियों के बीच से निकल रहा था।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-000763",
-    "holderPhone": "+91 98007 10000",
-    "vehiclePlate": "MH 47 FR 0070",
+    "policyNumber": "CLP-2025-013168",
+    "holderPhone": "+91 98131 10000",
+    "vehiclePlate": "KA 03 FC 1310",
     "coverType": "Comprehensive",
-    "startDate": "2025-09-02",
-    "endDate": "2026-09-01"
+    "startDate": "2025-08-05",
+    "endDate": "2026-08-04"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260702-001",
+      "claimantPhone": "+91 98131 10000",
+      "claimedAmount": 39000,
+      "damageNotes": "Front bumper scratched, number plate bent, fog lamp cover broken.",
+      "filedAt": "2026-07-02T16:48:00+05:30",
+      "approvedAmount": 35800,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-02T16:48:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-07T18:44:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-13T12:29:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-07-17T14:15:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

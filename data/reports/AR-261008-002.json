@@ -1,0 +1,109 @@
+{
+  "accidentNumber": "AR-261008-002",
+  "accidentAt": "2026-10-08T10:19:00+05:30",
+  "reportedAt": "2026-10-08T15:02:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Saket",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Saket main road, Delhi: the insured Hyundai i20 and a Toyota Innova Crysta collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Dhaanyalakshmi Deshpande",
+      "phone": "+91 98041 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL03 20090041000",
+      "drivingLicenceValidUntil": "2027-08-05"
+    },
+    {
+      "fullName": "Dron Arora",
+      "phone": "+91 98041 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20140041002",
+      "drivingLicenceValidUntil": "2036-11-03"
+    },
+    {
+      "fullName": "Dhanapati Talwar",
+      "phone": "+91 98041 10004",
+      "city": "Delhi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 09 KD 0410",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98041 10000"
+    },
+    {
+      "plateNo": "DL 03 XH 0412",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2023,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98041 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98041 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 09 KD 0410",
+      "statement": "Dusri gaadi ne bina indicator diye lane badli aur side mein maar di."
+    },
+    {
+      "partyPhone": "+91 98041 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 03 XH 0412",
+      "statement": "Woh left side se tez overtake kar raha tha, galti uski hai."
+    },
+    {
+      "partyPhone": "+91 98041 10004",
+      "role": "Witness",
+      "statement": "Dono gaadiyan tez thi, pehle kaun muda yeh dikha nahi."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-004178",
+    "holderPhone": "+91 98041 10000",
+    "vehiclePlate": "DL 09 KD 0410",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-06",
+    "endDate": "2027-04-05"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261014-002",
+      "claimantPhone": "+91 98041 10000",
+      "claimedAmount": 75000,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-10-14T16:41:00+05:30",
+      "approvedAmount": 55100,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-14T16:41:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-16T17:28:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-20T10:51:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-27T12:08:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
+}

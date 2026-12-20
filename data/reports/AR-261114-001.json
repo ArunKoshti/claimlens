@@ -1,67 +1,68 @@
 {
   "accidentNumber": "AR-261114-001",
-  "accidentAt": "2026-11-14T00:49:00+05:30",
-  "reportedAt": "2026-11-14T03:54:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Dadar",
-  "scenario": "RearEnd",
-  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Dadar, Mumbai when a Tata Ace hit it from behind.",
+  "accidentAt": "2026-11-14T09:49:00+05:30",
+  "reportedAt": "2026-11-14T12:54:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Behala",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Behala bus stop, Kolkata was hit by the insured Maruti Suzuki Baleno and taken to hospital.",
+  "policeReportSummary": "FIR No. 2212/2026 registered at Behala police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
   "parties": [
     {
       "fullName": "Shankar Namboothiri",
       "phone": "+91 98176 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20060176000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB06 20060176000",
       "drivingLicenceValidUntil": "2031-02-14"
     },
     {
-      "fullName": "Swarnalata Gupta",
-      "phone": "+91 98176 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20110176002",
-      "drivingLicenceValidUntil": "2030-03-14"
+      "fullName": "Rohan Achari",
+      "phone": "+91 98176 10003",
+      "city": "Kolkata"
+    },
+    {
+      "fullName": "Lalita Chattopadhyay",
+      "phone": "+91 98176 10004",
+      "city": "Kolkata"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 SB 1760",
+      "plateNo": "WB 06 SB 1760",
       "make": "Maruti Suzuki",
       "model": "Baleno",
       "manufacturingYear": 2017,
       "vehicleType": "Car",
       "ownerPhone": "+91 98176 10000"
-    },
-    {
-      "plateNo": "MH 02 TD 1762",
-      "make": "Tata",
-      "model": "Ace",
-      "manufacturingYear": 2024,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98176 10002"
     }
   ],
   "involvements": [
     {
       "partyPhone": "+91 98176 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 SB 1760",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "WB 06 SB 1760",
+      "statement": "वह दो बसों के बीच से अचानक सड़क पार करने लगे, मैं रुक नहीं पाया।"
     },
     {
-      "partyPhone": "+91 98176 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 TD 1762",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "partyPhone": "+91 98176 10003",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Sanjeevani Multispeciality.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    },
+    {
+      "partyPhone": "+91 98176 10004",
+      "role": "Witness",
+      "statement": "The pedestrian was not on the zebra crossing, but the vehicle was also going fast."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-017648",
+    "policyNumber": "CLP-2026-017676",
     "holderPhone": "+91 98176 10000",
-    "vehiclePlate": "MH 03 SB 1760",
-    "coverType": "Comprehensive",
-    "startDate": "2025-12-11",
-    "endDate": "2026-12-10"
+    "vehiclePlate": "WB 06 SB 1760",
+    "coverType": "ThirdParty",
+    "startDate": "2026-01-20",
+    "endDate": "2027-01-19"
   },
   "claims": []
 }

@@ -1,0 +1,95 @@
+{
+  "accidentNumber": "AR-260915-002",
+  "accidentAt": "2026-09-15T19:32:00+05:30",
+  "reportedAt": "2026-09-15T21:31:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Ameerpet",
+  "scenario": "RearEnd",
+  "description": "Slow-moving traffic on the Ameerpet stretch in Hyderabad; the Tata Punch behind failed to stop in time and rear-ended the insured Suzuki Access 125.",
+  "policeReportSummary": "Complaint recorded at Ameerpet police station; no FIR as the parties agreed on the spot.",
+  "parties": [
+    {
+      "fullName": "Deven Dwivedi",
+      "phone": "+91 98037 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20140037000",
+      "drivingLicenceValidUntil": "2040-11-19"
+    },
+    {
+      "fullName": "Lavanya Varman",
+      "phone": "+91 98037 10002",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20050037002",
+      "drivingLicenceValidUntil": "2035-04-28"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TS 10 WP 0370",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2015,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98037 10000"
+    },
+    {
+      "plateNo": "TS 10 TA 0372",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2011,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98037 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98037 10000",
+      "role": "Driver",
+      "vehiclePlate": "TS 10 WP 0370",
+      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+    },
+    {
+      "partyPhone": "+91 98037 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TS 10 TA 0372",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-003768",
+    "holderPhone": "+91 98037 10000",
+    "vehiclePlate": "TS 10 WP 0370",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-31",
+    "endDate": "2027-01-30"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260916-001",
+      "claimantPhone": "+91 98037 10000",
+      "claimedAmount": 5000,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-09-16T11:01:00+05:30",
+      "approvedAmount": 3600,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-16T11:01:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-18T12:34:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-23T14:17:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
+}

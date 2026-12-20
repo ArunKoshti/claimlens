@@ -1,68 +1,109 @@
 {
   "accidentNumber": "AR-260710-002",
-  "accidentAt": "2026-07-10T00:28:00+05:30",
-  "reportedAt": "2026-07-10T12:28:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Insured Mahindra Bolero Pickup was waiting at the traffic signal near Chembur, Mumbai when a Mahindra Bolero Pickup hit it from behind.",
-  "policeReportSummary": "FIR No. 1849/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-07-07T22:44:00+05:30",
+  "reportedAt": "2026-07-10T19:44:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Indiranagar",
+  "scenario": "WrongSide",
+  "description": "A Toyota Innova Crysta coming on the wrong side of the Indiranagar flyover, Bengaluru hit the insured Hyundai i20 head-on at low speed.",
   "parties": [
     {
-      "fullName": "Karan Kapoor",
-      "phone": "+91 98173 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20050173000",
-      "drivingLicenceValidUntil": "2037-01-17"
+      "fullName": "Chaanakya Ahluwalia",
+      "phone": "+91 98091 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20160091000",
+      "drivingLicenceValidUntil": "2027-08-11"
     },
     {
-      "fullName": "Arun Kocchar",
-      "phone": "+91 98173 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20090173002",
-      "drivingLicenceValidUntil": "2033-12-12"
+      "fullName": "Dhanu Sinha",
+      "phone": "+91 98091 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20220091002",
+      "drivingLicenceValidUntil": "2038-01-10"
+    },
+    {
+      "fullName": "Avani Saini",
+      "phone": "+91 98091 10004",
+      "city": "Bengaluru"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 MS 1730",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2021,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98173 10000"
+      "plateNo": "KA 03 UU 0910",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2019,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98091 10000"
     },
     {
-      "plateNo": "MH 01 PS 1732",
-      "make": "Mahindra",
-      "model": "Bolero Pickup",
-      "manufacturingYear": 2023,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98173 10002"
+      "plateNo": "KA 05 BU 0912",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98091 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98173 10000",
+      "partyPhone": "+91 98091 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 MS 1730",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "KA 03 UU 0910",
+      "statement": "Dusri gaadi U-turn bachane ke liye ulti side se aa rahi thi."
     },
     {
-      "partyPhone": "+91 98173 10002",
+      "partyPhone": "+91 98091 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 PS 1732",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "KA 05 BU 0912",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    },
+    {
+      "partyPhone": "+91 98091 10004",
+      "role": "Witness",
+      "statement": "The vehicle was clearly on the wrong side; this happens here often."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-017380",
-    "holderPhone": "+91 98173 10000",
-    "vehiclePlate": "MH 02 MS 1730",
-    "coverType": "ThirdParty",
-    "startDate": "2026-03-01",
-    "endDate": "2027-02-28"
+    "policyNumber": "CLP-2025-009159",
+    "holderPhone": "+91 98091 10000",
+    "vehiclePlate": "KA 03 UU 0910",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-30",
+    "endDate": "2026-12-29"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260716-001",
+      "claimantPhone": "+91 98091 10000",
+      "claimedAmount": 60500,
+      "damageNotes": "Front end crushed, radiator and condenser damaged, airbags deployed.",
+      "filedAt": "2026-07-16T12:56:00+05:30",
+      "approvedAmount": 37300,
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-16T12:56:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-17T14:08:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-30T15:17:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-08-01T17:05:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

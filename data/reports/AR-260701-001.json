@@ -1,67 +1,117 @@
 {
   "accidentNumber": "AR-260701-001",
-  "accidentAt": "2026-07-01T00:52:00+05:30",
-  "reportedAt": "2026-07-01T21:52:00+05:30",
+  "accidentAt": "2026-07-01T09:38:00+05:30",
+  "reportedAt": "2026-07-01T14:55:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Insured Honda City was waiting at the traffic signal near Goregaon, Mumbai when a Maruti Suzuki Swift hit it from behind.",
+  "area": "Chembur",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Chembur main road, Mumbai: the insured Kia Seltos and a Tata Punch collided while changing lanes. Both drivers blame each other.",
+  "policeReportSummary": "FIR No. 132/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Aanand Sharma",
-      "phone": "+91 98069 10000",
+      "fullName": "Ekalavya Arora",
+      "phone": "+91 98005 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20140069000",
-      "drivingLicenceValidUntil": "2035-04-19"
+      "drivingLicenceNo": "MH03 20100005000",
+      "drivingLicenceValidUntil": "2033-09-10"
     },
     {
-      "fullName": "Anasooya Reddy",
-      "phone": "+91 98069 10002",
+      "fullName": "Jaya Talwar",
+      "phone": "+91 98005 10001",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20200069002",
-      "drivingLicenceValidUntil": "2027-03-23"
+      "drivingLicenceNo": "MH47 20120005001",
+      "drivingLicenceValidUntil": "2028-06-06"
+    },
+    {
+      "fullName": "Shrishti Khanna",
+      "phone": "+91 98005 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH02 20130005002",
+      "drivingLicenceValidUntil": "2035-01-27"
+    },
+    {
+      "fullName": "Soma Agarwal",
+      "phone": "+91 98005 10004",
+      "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 FW 0690",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2013,
+      "plateNo": "MH 02 JK 0050",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2024,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98069 10000"
+      "ownerPhone": "+91 98005 10000"
     },
     {
-      "plateNo": "MH 47 CN 0692",
-      "make": "Maruti Suzuki",
-      "model": "Swift",
-      "manufacturingYear": 2025,
+      "plateNo": "MH 01 AU 0052",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2024,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98069 10002"
+      "ownerPhone": "+91 98005 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98069 10000",
+      "partyPhone": "+91 98005 10001",
       "role": "Driver",
-      "vehiclePlate": "MH 03 FW 0690",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "MH 02 JK 0050",
+      "statement": "The other vehicle changed lanes without any indicator and hit my side."
     },
     {
-      "partyPhone": "+91 98069 10002",
+      "partyPhone": "+91 98005 10000",
+      "role": "Owner",
+      "vehiclePlate": "MH 02 JK 0050"
+    },
+    {
+      "partyPhone": "+91 98005 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 47 CN 0692",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "MH 01 AU 0052",
+      "statement": "He was overtaking from the left side at high speed. It was his fault."
+    },
+    {
+      "partyPhone": "+91 98005 10004",
+      "role": "Witness",
+      "statement": "Both vehicles were moving fast; I could not see who moved first."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-006927",
-    "holderPhone": "+91 98069 10000",
-    "vehiclePlate": "MH 03 FW 0690",
+    "policyNumber": "CLP-2026-000541",
+    "holderPhone": "+91 98005 10000",
+    "vehiclePlate": "MH 02 JK 0050",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-23",
-    "endDate": "2026-12-22"
+    "startDate": "2026-01-26",
+    "endDate": "2027-01-25"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260707-002",
+      "claimantPhone": "+91 98005 10000",
+      "claimedAmount": 160000,
+      "damageNotes": "Right side doors dented, ORVM assembly damaged.",
+      "filedAt": "2026-07-07T15:18:00+05:30",
+      "surveyorNotes": "Rust and old paint repair found on the damaged panel; the damage is older than the reported accident.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-07T15:18:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-12T16:41:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-21T18:03:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Surveyor found that the damage is older than the reported accident."
+        }
+      ]
+    }
+  ]
 }

@@ -1,78 +1,116 @@
 {
   "accidentNumber": "AR-260830-002",
-  "accidentAt": "2026-08-30T00:24:00+05:30",
-  "reportedAt": "2026-08-30T18:24:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Goregaon",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Goregaon stretch in Mumbai; the Royal Enfield Classic 350 behind failed to stop in time and rear-ended the insured Royal Enfield Classic 350.",
-  "policeReportSummary": "FIR No. 1589/2026 registered at Goregaon police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-08-30T16:41:00+05:30",
+  "reportedAt": "2026-08-30T20:46:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Whitefield",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Whitefield, Bengaluru shows a tempo reversing into the parked insured Ashok Leyland Dost at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 1611/2026 registered at Whitefield police station against an unknown vehicle.",
   "parties": [
     {
-      "fullName": "Balaaditya Varma",
-      "phone": "+91 98023 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20210023000",
-      "drivingLicenceValidUntil": "2036-01-26"
+      "fullName": "Bhushan Mahajan",
+      "phone": "+91 98015 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20210015000",
+      "drivingLicenceValidUntil": "2032-07-13"
     },
     {
-      "fullName": "Aashritha Abbott",
-      "phone": "+91 98040 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20180040002",
-      "drivingLicenceValidUntil": "2031-08-13"
-    },
-    {
-      "fullName": "Balaaditya Ahluwalia",
-      "phone": "+91 98040 10004",
-      "city": "Mumbai"
+      "fullName": "Tara Menon",
+      "phone": "+91 98015 10004",
+      "city": "Bengaluru"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 KP 0400",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2020,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98023 10000"
-    },
-    {
-      "plateNo": "MH 01 BV 0402",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2021,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98040 10002"
+      "plateNo": "KA 03 DH 0150",
+      "make": "Ashok Leyland",
+      "model": "Dost",
+      "manufacturingYear": 2022,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98015 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98023 10000",
+      "partyPhone": "+91 98015 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 KP 0400",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "KA 03 DH 0150",
+      "statement": "Market se wapas aaya toh side pichki hui thi, koi bata ke nahi gaya."
     },
     {
-      "partyPhone": "+91 98040 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 BV 0402",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98040 10004",
+      "partyPhone": "+91 98015 10004",
       "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "statement": "Ek safed tempo reverse karte hue thok ke bhaag gaya."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-004091",
-    "holderPhone": "+91 98023 10000",
-    "vehiclePlate": "MH 02 KP 0400",
+    "policyNumber": "CLP-2025-001583",
+    "holderPhone": "+91 98015 10000",
+    "vehiclePlate": "KA 03 DH 0150",
     "coverType": "Comprehensive",
-    "startDate": "2026-03-10",
-    "endDate": "2027-03-09"
+    "startDate": "2025-10-08",
+    "endDate": "2026-10-07"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260831-001",
+      "claimantPhone": "+91 98015 10000",
+      "claimedAmount": 54000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-08-31T13:03:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-31T13:03:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-01T13:43:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-09-04T15:27:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Repair estimate and FIR copy were not submitted within 7 days of the request."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-09-05T15:51:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    },
+    {
+      "claimNumber": "CL-260906-002",
+      "claimantPhone": "+91 98015 10000",
+      "claimedAmount": 54000,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked. Repair estimate and FIR copy now submitted.",
+      "filedAt": "2026-09-06T17:12:00+05:30",
+      "approvedAmount": 38400,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "previousClaimNumber": "CL-260831-001",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-06T17:12:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-09T12:08:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-09-16T12:37:00+05:30",
+          "changedBy": "officer.meera"
+        }
+      ]
+    }
+  ]
 }

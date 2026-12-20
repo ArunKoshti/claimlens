@@ -1,0 +1,95 @@
+{
+  "accidentNumber": "AR-260615-001",
+  "accidentAt": "2026-06-14T12:32:00+05:30",
+  "reportedAt": "2026-06-15T15:32:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Hebbal",
+  "scenario": "LaneChange",
+  "description": "Side-swipe on the Hebbal main road, Bengaluru: the insured Bajaj Pulsar 150 and a TVS Jupiter collided while changing lanes. Both drivers blame each other.",
+  "parties": [
+    {
+      "fullName": "Amaresh Patel",
+      "phone": "+91 98191 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA03 20110191000",
+      "drivingLicenceValidUntil": "2028-08-24"
+    },
+    {
+      "fullName": "Purnima Singh",
+      "phone": "+91 98191 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20090191002",
+      "drivingLicenceValidUntil": "2038-07-11"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KA 53 LB 1910",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2012,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98191 10000"
+    },
+    {
+      "plateNo": "KA 05 BG 1912",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98191 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98191 10000",
+      "role": "Driver",
+      "vehiclePlate": "KA 53 LB 1910",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Lifeline Trauma Centre.",
+      "statement": "दूसरी गाड़ी ने बिना इंडिकेटर दिए लेन बदली और साइड में टक्कर मार दी।"
+    },
+    {
+      "partyPhone": "+91 98191 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "KA 05 BG 1912",
+      "statement": "वह बाईं तरफ़ से तेज़ी से ओवरटेक कर रहा था, गलती उसकी है।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-019158",
+    "holderPhone": "+91 98191 10000",
+    "vehiclePlate": "KA 53 LB 1910",
+    "coverType": "Comprehensive",
+    "startDate": "2025-10-26",
+    "endDate": "2026-10-25"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260615-003",
+      "claimantPhone": "+91 98191 10000",
+      "claimedAmount": 11000,
+      "damageNotes": "Left crash guard bent, side panel scratched, indicator broken.",
+      "filedAt": "2026-06-15T16:37:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-15T16:37:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-20T16:47:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-06-23T17:37:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Repair cost was below the deductible; claimant withdrew the claim."
+        }
+      ]
+    }
+  ]
+}

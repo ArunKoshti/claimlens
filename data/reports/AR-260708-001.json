@@ -1,78 +1,99 @@
 {
   "accidentNumber": "AR-260708-001",
-  "accidentAt": "2026-07-04T00:26:00+05:30",
-  "reportedAt": "2026-07-08T00:26:00+05:30",
+  "accidentAt": "2026-07-08T16:35:00+05:30",
+  "reportedAt": "2026-07-08T18:31:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
   "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Insured Mahindra XUV700 was waiting at the traffic signal near Bandra West, Mumbai when a Ashok Leyland Dost hit it from behind.",
+  "scenario": "WrongSide",
+  "description": "A Honda City coming on the wrong side of the Bandra West flyover, Mumbai hit the insured Tata Ace head-on at low speed.",
   "policeReportSummary": "Complaint recorded at Bandra West police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Indira Chopra",
-      "phone": "+91 98193 10000",
+      "fullName": "Aagam Mukhopadhyay",
+      "phone": "+91 98142 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20180193000",
-      "drivingLicenceValidUntil": "2028-01-03"
+      "drivingLicenceNo": "MH01 20170142000",
+      "drivingLicenceValidUntil": "2035-05-07"
     },
     {
-      "fullName": "Param Ahuja",
-      "phone": "+91 98193 10002",
+      "fullName": "Ramaa Varman",
+      "phone": "+91 98142 10002",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20160193002",
-      "drivingLicenceValidUntil": "2036-01-26"
+      "drivingLicenceNo": "MH47 20190142002",
+      "drivingLicenceValidUntil": "2030-07-18"
     },
     {
-      "fullName": "Vaishvi Bhattacharya",
-      "phone": "+91 98193 10004",
+      "fullName": "Kashyapi Verma",
+      "phone": "+91 98142 10004",
       "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 FH 1930",
-      "make": "Mahindra",
-      "model": "XUV700",
-      "manufacturingYear": 2020,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98193 10000"
+      "plateNo": "MH 03 MN 1420",
+      "make": "Tata",
+      "model": "Ace",
+      "manufacturingYear": 2012,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98142 10000"
     },
     {
-      "plateNo": "MH 01 LF 1932",
-      "make": "Ashok Leyland",
-      "model": "Dost",
-      "manufacturingYear": 2016,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98193 10002"
+      "plateNo": "MH 02 FA 1422",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98142 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98193 10000",
+      "partyPhone": "+91 98142 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 FH 1930",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "MH 03 MN 1420",
+      "statement": "Dusri gaadi U-turn bachane ke liye ulti side se aa rahi thi."
     },
     {
-      "partyPhone": "+91 98193 10002",
+      "partyPhone": "+91 98142 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 LF 1932",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "MH 02 FA 1422",
+      "statement": "रात को सब वही साइड इस्तेमाल करते हैं, ट्रैफ़िक नहीं था।"
     },
     {
-      "partyPhone": "+91 98193 10004",
+      "partyPhone": "+91 98142 10004",
       "role": "Witness",
-      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
+      "statement": "Gaadi saaf ulti side pe thi, yahan aisa aksar hota hai."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-019372",
-    "holderPhone": "+91 98193 10000",
-    "vehiclePlate": "MH 47 FH 1930",
+    "policyNumber": "CLP-2025-014241",
+    "holderPhone": "+91 98142 10000",
+    "vehiclePlate": "MH 03 MN 1420",
     "coverType": "Comprehensive",
-    "startDate": "2026-05-08",
-    "endDate": "2027-05-07"
+    "startDate": "2025-08-28",
+    "endDate": "2026-08-27"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260714-001",
+      "claimantPhone": "+91 98142 10000",
+      "claimedAmount": 101000,
+      "damageNotes": "Front bumper, bonnet and both headlamps damaged; radiator leaking.",
+      "filedAt": "2026-07-14T11:06:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-14T11:06:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-16T12:56:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
 }

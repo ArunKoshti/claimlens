@@ -1,78 +1,95 @@
 {
   "accidentNumber": "AR-261006-001",
-  "accidentAt": "2026-10-06T00:14:00+05:30",
-  "reportedAt": "2026-10-06T02:24:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
+  "accidentAt": "2026-10-05T23:53:00+05:30",
+  "reportedAt": "2026-10-06T04:13:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Indiranagar",
   "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the Hyundai Creta behind failed to stop in time and rear-ended the insured Maruti Suzuki Dzire.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "description": "Insured Honda Activa 6G was waiting at the traffic signal near Indiranagar, Bengaluru when a Tata Nexon hit it from behind.",
+  "policeReportSummary": "Complaint recorded at Indiranagar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Chandrabhan Ahluwalia",
-      "phone": "+91 98110 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20170110000",
-      "drivingLicenceValidUntil": "2040-12-07"
+      "fullName": "Brahmabrata Trivedi",
+      "phone": "+91 98194 10000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20130194000",
+      "drivingLicenceValidUntil": "2036-09-20"
     },
     {
-      "fullName": "Aalok Bhat",
-      "phone": "+91 98110 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20220110002",
-      "drivingLicenceValidUntil": "2038-08-23"
-    },
-    {
-      "fullName": "Dipendra Asan",
-      "phone": "+91 98110 10004",
-      "city": "Mumbai"
+      "fullName": "Balgopal Gowda",
+      "phone": "+91 98194 10002",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA51 20220194002",
+      "drivingLicenceValidUntil": "2040-06-26"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 03 CG 1100",
-      "make": "Maruti Suzuki",
-      "model": "Dzire",
-      "manufacturingYear": 2014,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98110 10000"
+      "plateNo": "KA 53 RL 1940",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2023,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98194 10000"
     },
     {
-      "plateNo": "MH 01 WM 1102",
-      "make": "Hyundai",
-      "model": "Creta",
-      "manufacturingYear": 2024,
+      "plateNo": "KA 05 MB 1942",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2011,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98110 10002"
+      "ownerPhone": "+91 98194 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98110 10000",
+      "partyPhone": "+91 98194 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 03 CG 1100",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "KA 53 RL 1940",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98110 10002",
+      "partyPhone": "+91 98194 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 WM 1102",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
-    },
-    {
-      "partyPhone": "+91 98110 10004",
-      "role": "Witness",
-      "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
+      "vehiclePlate": "KA 05 MB 1942",
+      "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-011062",
-    "holderPhone": "+91 98110 10000",
-    "vehiclePlate": "MH 03 CG 1100",
+    "policyNumber": "CLP-2026-019448",
+    "holderPhone": "+91 98194 10000",
+    "vehiclePlate": "KA 53 RL 1940",
     "coverType": "Comprehensive",
-    "startDate": "2025-12-04",
-    "endDate": "2026-12-03"
+    "startDate": "2026-05-14",
+    "endDate": "2027-05-13"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261008-002",
+      "claimantPhone": "+91 98194 10000",
+      "claimedAmount": 53000,
+      "damageNotes": "Rear mudguard broken, number plate bent, tail lamp cracked.",
+      "filedAt": "2026-10-08T13:56:00+05:30",
+      "approvedAmount": 36200,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-08T13:56:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-10T15:27:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-22T16:18:00+05:30",
+          "changedBy": "officer.joseph"
+        }
+      ]
+    }
+  ]
 }

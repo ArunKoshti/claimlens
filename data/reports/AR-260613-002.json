@@ -1,0 +1,96 @@
+{
+  "accidentNumber": "AR-260613-002",
+  "accidentAt": "2026-06-13T10:39:00+05:30",
+  "reportedAt": "2026-06-13T13:50:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "T. Nagar",
+  "scenario": "ParkedHitAndRun",
+  "description": "The insured Kia Seltos was parked outside a shop in T. Nagar, Chennai. An unknown vehicle hit it and left; the owner found the damage later.",
+  "policeReportSummary": "FIR No. 115/2026 registered at T. Nagar police station against an unknown vehicle.",
+  "parties": [
+    {
+      "fullName": "Veda Saini",
+      "phone": "+91 98143 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20070143000",
+      "drivingLicenceValidUntil": "2025-11-12"
+    },
+    {
+      "fullName": "Anunay Chattopadhyay",
+      "phone": "+91 98160 10001",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN01 20130160001",
+      "drivingLicenceValidUntil": "2026-02-16"
+    },
+    {
+      "fullName": "Agasti Trivedi",
+      "phone": "+91 98160 10004",
+      "city": "Chennai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 01 BZ 1600",
+      "make": "Kia",
+      "model": "Seltos",
+      "manufacturingYear": 2026,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98143 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98160 10001",
+      "role": "Driver",
+      "vehiclePlate": "TN 01 BZ 1600",
+      "statement": "Market se wapas aaya toh side pichki hui thi, koi bata ke nahi gaya."
+    },
+    {
+      "partyPhone": "+91 98143 10000",
+      "role": "Owner",
+      "vehiclePlate": "TN 01 BZ 1600"
+    },
+    {
+      "partyPhone": "+91 98160 10004",
+      "role": "Witness",
+      "statement": "A white tempo hit the vehicle while reversing and drove away quickly."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-016016",
+    "holderPhone": "+91 98143 10000",
+    "vehiclePlate": "TN 01 BZ 1600",
+    "coverType": "Comprehensive",
+    "startDate": "2025-09-11",
+    "endDate": "2026-09-10"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260618-002",
+      "claimantPhone": "+91 98143 10000",
+      "claimedAmount": 115500,
+      "damageNotes": "Right rear quarter panel dented, tail lamp cracked.",
+      "filedAt": "2026-06-18T14:03:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-18T14:03:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-23T15:42:00+05:30",
+          "changedBy": "officer.meera"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-02T16:29:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Driver's licence had expired on the accident date."
+        }
+      ]
+    }
+  ]
+}

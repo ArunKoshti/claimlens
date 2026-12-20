@@ -1,0 +1,117 @@
+{
+  "accidentNumber": "AR-260629-001",
+  "accidentAt": "2026-06-29T07:26:00+05:30",
+  "reportedAt": "2026-06-29T13:11:00+05:30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "area": "Madhapur",
+  "scenario": "Pedestrian",
+  "description": "A pedestrian crossing the road near the Madhapur bus stop, Hyderabad was hit by the insured Hyundai i20 and taken to hospital.",
+  "policeReportSummary": "FIR No. 2123/2026 registered at Madhapur police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Birjesh Chattopadhyay",
+      "phone": "+91 98193 10000",
+      "city": "Hyderabad",
+      "drivingLicenceNo": "TS07 20200193000",
+      "drivingLicenceValidUntil": "2037-02-02"
+    },
+    {
+      "fullName": "Chiranjeev Shah",
+      "phone": "+91 98193 10003",
+      "city": "Hyderabad"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TS 10 ZF 1930",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98193 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98193 10000",
+      "role": "Driver",
+      "vehiclePlate": "TS 10 ZF 1930",
+      "statement": "वह दो बसों के बीच से अचानक सड़क पार करने लगे, मैं रुक नहीं पाया।"
+    },
+    {
+      "partyPhone": "+91 98193 10003",
+      "role": "Injured",
+      "injuryNotes": "Head injury; admitted to Shanti Memorial Hospital for 2 days for observation.",
+      "statement": "I was on the zebra crossing when the vehicle came fast."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-019390",
+    "holderPhone": "+91 98193 10000",
+    "vehiclePlate": "TS 10 ZF 1930",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-13",
+    "endDate": "2027-06-12"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260629-001",
+      "claimantPhone": "+91 98193 10000",
+      "claimedAmount": 37000,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side.",
+      "filedAt": "2026-06-29T14:12:00+05:30",
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-29T14:12:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-30T14:39:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-07-02T16:28:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Repair estimate and FIR copy were not submitted within 7 days of the request."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-07-03T17:22:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    },
+    {
+      "claimNumber": "CL-260705-001",
+      "claimantPhone": "+91 98193 10000",
+      "claimedAmount": 37000,
+      "damageNotes": "Bonnet dented, windshield cracked on the left side. Repair estimate and FIR copy now submitted.",
+      "filedAt": "2026-07-05T11:01:00+05:30",
+      "approvedAmount": 23200,
+      "surveyorNotes": "Spot photos match the description. Labour charges revised down by 10%.",
+      "previousClaimNumber": "CL-260629-001",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-05T11:01:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-10T11:12:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-07-21T12:21:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
+}

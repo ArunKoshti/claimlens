@@ -1,68 +1,63 @@
 {
   "accidentNumber": "AR-260605-001",
-  "accidentAt": "2026-06-05T00:03:00+05:30",
-  "reportedAt": "2026-06-05T03:59:00+05:30",
-  "city": "Mumbai",
+  "accidentAt": "2026-06-05T10:09:00+05:30",
+  "reportedAt": "2026-06-05T14:59:00+05:30",
+  "city": "Pune",
   "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Chembur, Mumbai when a Suzuki Access 125 hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Chembur police station; no FIR as the parties agreed on the spot.",
+  "area": "Viman Nagar",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Viman Nagar, Pune shows a tempo reversing into the parked insured Bajaj Pulsar 150 at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 1766/2026 registered at Viman Nagar police station against an unknown vehicle.",
   "parties": [
     {
-      "fullName": "Dhananjay Dutta",
-      "phone": "+91 98056 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20150056000",
-      "drivingLicenceValidUntil": "2039-02-15"
-    },
-    {
-      "fullName": "Vishwamitra Deshpande",
-      "phone": "+91 98056 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20050056002",
-      "drivingLicenceValidUntil": "2035-12-13"
+      "fullName": "Minakshi Joshi",
+      "phone": "+91 98025 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20090025000",
+      "drivingLicenceValidUntil": "2037-06-05"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 EC 0560",
-      "make": "Royal Enfield",
-      "model": "Classic 350",
-      "manufacturingYear": 2025,
+      "plateNo": "MH 12 EA 0250",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "manufacturingYear": 2016,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98056 10000"
-    },
-    {
-      "plateNo": "MH 02 NU 0562",
-      "make": "Suzuki",
-      "model": "Access 125",
-      "manufacturingYear": 2010,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98056 10002"
+      "ownerPhone": "+91 98025 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98056 10000",
+      "partyPhone": "+91 98025 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 EC 0560",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
-    },
-    {
-      "partyPhone": "+91 98056 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 02 NU 0562",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "MH 12 EA 0250",
+      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
+      "statement": "I came back from the market and found the side damaged. Nobody left a note."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-005677",
-    "holderPhone": "+91 98056 10000",
-    "vehiclePlate": "MH 02 EC 0560",
+    "policyNumber": "CLP-2025-002550",
+    "holderPhone": "+91 98025 10000",
+    "vehiclePlate": "MH 12 EA 0250",
     "coverType": "Comprehensive",
-    "startDate": "2025-10-06",
-    "endDate": "2026-10-05"
+    "startDate": "2025-11-01",
+    "endDate": "2026-10-31"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260608-002",
+      "claimantPhone": "+91 98025 10000",
+      "claimedAmount": 10000,
+      "damageNotes": "Side panel cracked, mirror broken, side stand bent.",
+      "filedAt": "2026-06-08T16:25:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-08T16:25:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
 }

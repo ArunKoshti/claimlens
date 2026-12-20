@@ -1,0 +1,72 @@
+{
+  "accidentNumber": "AR-260702-002",
+  "accidentAt": "2026-07-01T19:52:00+05:30",
+  "reportedAt": "2026-07-02T16:52:00+05:30",
+  "city": "Kochi",
+  "state": "Kerala",
+  "area": "Kaloor",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Kaloor, Kochi. The insured Honda City braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "FIR No. 2530/2026 registered at Kaloor police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Aanand Sharma",
+      "phone": "+91 98069 10000",
+      "city": "Kochi",
+      "drivingLicenceNo": "KL07 20140069000",
+      "drivingLicenceValidUntil": "2035-04-19"
+    },
+    {
+      "fullName": "Akula Agarwal",
+      "phone": "+91 98069 10004",
+      "city": "Kochi"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "KL 39 FW 0690",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2013,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98069 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98069 10000",
+      "role": "Driver",
+      "vehiclePlate": "KL 39 FW 0690",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
+    },
+    {
+      "partyPhone": "+91 98069 10004",
+      "role": "Witness",
+      "statement": "यहाँ रोज़ शाम को जानवर बैठे रहते हैं, स्ट्रीट लाइट भी नहीं है।"
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006981",
+    "holderPhone": "+91 98069 10000",
+    "vehiclePlate": "KL 39 FW 0690",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-28",
+    "endDate": "2027-04-27"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260709-002",
+      "claimantPhone": "+91 98069 10000",
+      "claimedAmount": 110500,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-07-09T17:12:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-09T17:12:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

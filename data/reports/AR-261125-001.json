@@ -1,0 +1,77 @@
+{
+  "accidentNumber": "AR-261125-001",
+  "accidentAt": "2026-11-22T21:49:00+05:30",
+  "reportedAt": "2026-11-25T14:49:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Anna Nagar",
+  "scenario": "PotholeSkid",
+  "description": "Road under repair near Anna Nagar, Chennai; the insured Maruti Suzuki Baleno went into an unmarked pothole at night and lost control.",
+  "parties": [
+    {
+      "fullName": "Mandaakin Gandhi",
+      "phone": "+91 98147 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN22 20070147000",
+      "drivingLicenceValidUntil": "2029-11-10"
+    },
+    {
+      "fullName": "Bhaanumati Gupta",
+      "phone": "+91 98147 10004",
+      "city": "Chennai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 09 LF 1470",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "manufacturingYear": 2015,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98147 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98147 10000",
+      "role": "Driver",
+      "vehiclePlate": "TN 09 LF 1470",
+      "statement": "It was raining heavily and the pothole was full of water, I could not see it."
+    },
+    {
+      "partyPhone": "+91 98147 10004",
+      "role": "Witness",
+      "statement": "Many vehicles were slipping at that pothole since morning."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-014777",
+    "holderPhone": "+91 98147 10000",
+    "vehiclePlate": "TN 09 LF 1470",
+    "coverType": "Comprehensive",
+    "startDate": "2026-05-12",
+    "endDate": "2027-05-11"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-261126-001",
+      "claimantPhone": "+91 98147 10000",
+      "claimedAmount": 90500,
+      "damageNotes": "Front bumper torn, lower grille broken, front right wheel rim bent.",
+      "filedAt": "2026-11-26T15:51:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-11-26T15:51:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "Cancelled",
+          "at": "2026-11-29T16:09:00+05:30",
+          "changedBy": "officer.meera",
+          "reason": "Repair cost was below the deductible; claimant withdrew the claim."
+        }
+      ]
+    }
+  ]
+}

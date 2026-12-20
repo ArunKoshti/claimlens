@@ -1,69 +1,109 @@
 {
   "accidentNumber": "AR-261022-001",
-  "accidentAt": "2026-10-22T00:28:00+05:30",
-  "reportedAt": "2026-10-22T01:12:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Andheri East",
+  "accidentAt": "2026-10-21T19:51:00+05:30",
+  "reportedAt": "2026-10-22T01:50:00+05:30",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "area": "Park Street",
   "scenario": "RearEnd",
-  "description": "Insured Honda City was waiting at the traffic signal near Andheri East, Mumbai when a Maruti Suzuki Swift hit it from behind.",
-  "policeReportSummary": "FIR No. 1803/2026 registered at Andheri East police station under BNS Section 281 (rash driving).",
+  "description": "Insured Royal Enfield Classic 350 was waiting at the traffic signal near Park Street, Kolkata when a Honda City hit it from behind.",
   "parties": [
     {
-      "fullName": "Anamika Achari",
-      "phone": "+91 98019 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20070019000",
-      "drivingLicenceValidUntil": "2035-04-12"
+      "fullName": "Bhushan Trivedi",
+      "phone": "+91 98156 10000",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB20 20100156000",
+      "drivingLicenceValidUntil": "2039-02-28"
     },
     {
-      "fullName": "Goutam Gupta",
-      "phone": "+91 98019 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20060019002",
-      "drivingLicenceValidUntil": "2034-06-26"
+      "fullName": "Tarun Shah",
+      "phone": "+91 98156 10002",
+      "city": "Kolkata",
+      "drivingLicenceNo": "WB02 20220156002",
+      "drivingLicenceValidUntil": "2040-02-28"
+    },
+    {
+      "fullName": "Trilok Singh",
+      "phone": "+91 98156 10004",
+      "city": "Kolkata"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 XE 0190",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2024,
-      "vehicleType": "Car",
-      "ownerPhone": "+91 98019 10000"
+      "plateNo": "WB 20 YK 1560",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2018,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98156 10000"
     },
     {
-      "plateNo": "MH 01 WW 0192",
-      "make": "Maruti Suzuki",
-      "model": "Swift",
-      "manufacturingYear": 2019,
+      "plateNo": "WB 02 WP 1562",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2013,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98019 10002"
+      "ownerPhone": "+91 98156 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98019 10000",
+      "partyPhone": "+91 98156 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 XE 0190",
-      "injuryNotes": "Head injury; admitted to Shanti Memorial Hospital for 2 days for observation.",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "WB 20 YK 1560",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
     },
     {
-      "partyPhone": "+91 98019 10002",
+      "partyPhone": "+91 98156 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 01 WW 0192",
-      "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
+      "vehiclePlate": "WB 02 WP 1562",
+      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+    },
+    {
+      "partyPhone": "+91 98156 10004",
+      "role": "Witness",
+      "statement": "Main bus stop pe khada tha, signal red tha aur peeche se gaadi tez aayi aur thok di."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-001947",
-    "holderPhone": "+91 98019 10000",
-    "vehiclePlate": "MH 02 XE 0190",
-    "coverType": "ThirdParty",
-    "startDate": "2026-10-09",
-    "endDate": "2027-10-08"
+    "policyNumber": "CLP-2026-015661",
+    "holderPhone": "+91 98156 10000",
+    "vehiclePlate": "WB 20 YK 1560",
+    "coverType": "Comprehensive",
+    "startDate": "2026-03-05",
+    "endDate": "2027-03-04"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261022-001",
+      "claimantPhone": "+91 98156 10000",
+      "claimedAmount": 10500,
+      "damageNotes": "Rear wheel rim bent and grab rail damaged.",
+      "filedAt": "2026-10-22T10:03:00+05:30",
+      "approvedAmount": 10300,
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-22T10:03:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-23T11:24:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-29T11:42:00+05:30",
+          "changedBy": "surveyor.anand"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-11-08T12:51:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

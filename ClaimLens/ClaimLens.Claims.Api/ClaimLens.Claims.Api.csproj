@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -22,6 +22,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ClaimLens.Domain\ClaimLens.Domain.csproj" />
+    <ProjectReference Include="..\ClaimLens.SeedData\ClaimLens.SeedData.csproj" />
     <ProjectReference Include="..\ClaimLens.ServiceDefaults\ClaimLens.ServiceDefaults.csproj" />
   </ItemGroup>
 

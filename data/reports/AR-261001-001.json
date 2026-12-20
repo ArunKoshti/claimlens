@@ -1,68 +1,89 @@
 {
   "accidentNumber": "AR-261001-001",
-  "accidentAt": "2026-10-01T00:59:00+05:30",
-  "reportedAt": "2026-10-01T03:57:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Chembur",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Chembur stretch in Mumbai; the Honda City behind failed to stop in time and rear-ended the insured Tata Ace.",
-  "policeReportSummary": "FIR No. 2657/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
+  "accidentAt": "2026-10-01T13:47:00+05:30",
+  "reportedAt": "2026-10-01T18:39:00+05:30",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "area": "Maninagar",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Maninagar, Ahmedabad. The insured Hyundai i20 braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "Complaint recorded at Maninagar police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
-      "fullName": "Kiran Kapoor",
-      "phone": "+91 98192 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20060192000",
-      "drivingLicenceValidUntil": "2035-05-13"
+      "fullName": "Arjun Tagore",
+      "phone": "+91 98097 10000",
+      "city": "Ahmedabad",
+      "drivingLicenceNo": "GJ27 20080097000",
+      "drivingLicenceValidUntil": "2038-02-28"
     },
     {
-      "fullName": "Padma Prajapat",
-      "phone": "+91 98192 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20090192002",
-      "drivingLicenceValidUntil": "2033-08-25"
+      "fullName": "Aaryan Mahajan",
+      "phone": "+91 98097 10004",
+      "city": "Ahmedabad"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 WE 1920",
-      "make": "Tata",
-      "model": "Ace",
-      "manufacturingYear": 2016,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98192 10000"
-    },
-    {
-      "plateNo": "MH 47 KK 1922",
-      "make": "Honda",
-      "model": "City",
-      "manufacturingYear": 2022,
+      "plateNo": "GJ 01 PZ 0970",
+      "make": "Hyundai",
+      "model": "i20",
+      "manufacturingYear": 2017,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98192 10002"
+      "ownerPhone": "+91 98097 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98192 10000",
+      "partyPhone": "+91 98097 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 WE 1920",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
+      "vehiclePlate": "GJ 01 PZ 0970",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
     },
     {
-      "partyPhone": "+91 98192 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 47 KK 1922",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "partyPhone": "+91 98097 10004",
+      "role": "Witness",
+      "statement": "Yahan roz shaam ko jaanwar baithe rehte hain, street light bhi nahi hai."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-019256",
-    "holderPhone": "+91 98192 10000",
-    "vehiclePlate": "MH 47 WE 1920",
-    "coverType": "ThirdParty",
-    "startDate": "2026-05-17",
-    "endDate": "2027-05-16"
+    "policyNumber": "CLP-2026-009772",
+    "holderPhone": "+91 98097 10000",
+    "vehiclePlate": "GJ 01 PZ 0970",
+    "coverType": "Comprehensive",
+    "startDate": "2026-04-05",
+    "endDate": "2027-04-04"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261004-001",
+      "claimantPhone": "+91 98097 10000",
+      "claimedAmount": 96000,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-10-04T15:07:00+05:30",
+      "surveyorNotes": "Rust and old paint repair found on the damaged panel; the damage is older than the reported accident.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-04T15:07:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-08T16:02:00+05:30",
+          "changedBy": "officer.fatima"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-10-14T17:47:00+05:30",
+          "changedBy": "officer.fatima",
+          "reason": "Surveyor found that the damage is older than the reported accident."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-10-25T14:30:00+05:30",
+          "changedBy": "officer.fatima"
+        }
+      ]
+    }
+  ]
 }

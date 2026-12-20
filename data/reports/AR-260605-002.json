@@ -1,69 +1,74 @@
 {
   "accidentNumber": "AR-260605-002",
-  "accidentAt": "2026-06-05T00:09:00+05:30",
-  "reportedAt": "2026-06-05T04:59:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Powai",
-  "scenario": "RearEnd",
-  "description": "Slow-moving traffic on the Powai stretch in Mumbai; the TVS Jupiter behind failed to stop in time and rear-ended the insured Bajaj Pulsar 150.",
-  "policeReportSummary": "Complaint recorded at Powai police station; no FIR as the parties agreed on the spot.",
+  "accidentAt": "2026-06-05T12:03:00+05:30",
+  "reportedAt": "2026-06-05T15:59:00+05:30",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "area": "Chinhat",
+  "scenario": "ParkedHitAndRun",
+  "description": "CCTV near a society gate in Chinhat, Lucknow shows a tempo reversing into the parked insured Royal Enfield Classic 350 at night; the plate is not readable.",
+  "policeReportSummary": "FIR No. 2981/2026 registered at Chinhat police station against an unknown vehicle.",
   "parties": [
     {
-      "fullName": "Minakshi Joshi",
-      "phone": "+91 98025 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20090025000",
-      "drivingLicenceValidUntil": "2037-06-05"
-    },
-    {
-      "fullName": "Chakor Menon",
-      "phone": "+91 98025 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20130025002",
-      "drivingLicenceValidUntil": "2036-07-06"
+      "fullName": "Dhananjay Dutta",
+      "phone": "+91 98056 10000",
+      "city": "Lucknow",
+      "drivingLicenceNo": "UP32 20150056000",
+      "drivingLicenceValidUntil": "2039-02-15"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 EA 0250",
-      "make": "Bajaj",
-      "model": "Pulsar 150",
-      "manufacturingYear": 2016,
+      "plateNo": "UP 32 EC 0560",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "manufacturingYear": 2025,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98025 10000"
-    },
-    {
-      "plateNo": "MH 01 YX 0252",
-      "make": "TVS",
-      "model": "Jupiter",
-      "manufacturingYear": 2026,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98025 10002"
+      "ownerPhone": "+91 98056 10000"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98025 10000",
+      "partyPhone": "+91 98056 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 EA 0250",
-      "injuryNotes": "Minor bruises on the left arm; first aid given at Arogya Nursing Home.",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
-    },
-    {
-      "partyPhone": "+91 98025 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 01 YX 0252",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "UP 32 EC 0560",
+      "statement": "I came back from the market and found the side damaged. Nobody left a note."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-002556",
-    "holderPhone": "+91 98025 10000",
-    "vehiclePlate": "MH 02 EA 0250",
+    "policyNumber": "CLP-2026-005658",
+    "holderPhone": "+91 98056 10000",
+    "vehiclePlate": "UP 32 EC 0560",
     "coverType": "Comprehensive",
-    "startDate": "2026-05-09",
-    "endDate": "2027-05-08"
+    "startDate": "2026-03-11",
+    "endDate": "2027-03-10"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-260605-001",
+      "claimantPhone": "+91 98056 10000",
+      "claimedAmount": 2500,
+      "damageNotes": "Side panel cracked, mirror broken, side stand bent.",
+      "filedAt": "2026-06-05T17:16:00+05:30",
+      "approvedAmount": 1800,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-05T17:16:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-06-07T11:17:00+05:30",
+          "changedBy": "surveyor.kavya"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-06-12T11:37:00+05:30",
+          "changedBy": "surveyor.kavya"
+        }
+      ]
+    }
+  ]
 }

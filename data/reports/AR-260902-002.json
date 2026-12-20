@@ -1,0 +1,68 @@
+{
+  "accidentNumber": "AR-260902-002",
+  "accidentAt": "2026-09-01T18:23:00+05:30",
+  "reportedAt": "2026-09-02T11:23:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Porur",
+  "scenario": "StrayAnimal",
+  "description": "A stray cow suddenly came onto the road near Porur, Chennai. The insured Tata Punch braked hard, swerved and hit an electric pole.",
+  "policeReportSummary": "FIR No. 2390/2026 registered at Porur police station under BNS Section 281 (rash driving).",
+  "parties": [
+    {
+      "fullName": "Eshana Desai",
+      "phone": "+91 98117 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN09 20140117000",
+      "drivingLicenceValidUntil": "2035-11-18"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 22 VF 1170",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2025,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98117 10000"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98117 10000",
+      "role": "Driver",
+      "vehiclePlate": "TN 22 VF 1170",
+      "statement": "An animal came in front of me suddenly. I swerved to save it and hit the side."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-011760",
+    "holderPhone": "+91 98117 10000",
+    "vehiclePlate": "TN 22 VF 1170",
+    "coverType": "Comprehensive",
+    "startDate": "2026-01-02",
+    "endDate": "2027-01-01"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260907-001",
+      "claimantPhone": "+91 98117 10000",
+      "claimedAmount": 25500,
+      "damageNotes": "Front bumper and bonnet dented, right headlamp broken; airbags did not deploy.",
+      "filedAt": "2026-09-07T12:25:00+05:30",
+      "surveyorNotes": "Damage is consistent with the reported accident. Workshop estimate verified.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-09-07T12:25:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-09-11T12:56:00+05:30",
+          "changedBy": "surveyor.anand"
+        }
+      ]
+    }
+  ]
+}

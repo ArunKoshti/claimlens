@@ -1,0 +1,82 @@
+{
+  "accidentNumber": "AR-260614-004",
+  "accidentAt": "2026-06-12T00:58:00+05:30",
+  "reportedAt": "2026-06-14T23:58:00+05:30",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "area": "Velachery",
+  "scenario": "WrongSide",
+  "description": "A Mahindra Bolero Pickup coming on the wrong side of the Velachery flyover, Chennai hit the insured Tata Punch head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Gati Iyer",
+      "phone": "+91 98067 10000",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20070067000",
+      "drivingLicenceValidUntil": "2035-11-12"
+    },
+    {
+      "fullName": "Kama Dubashi",
+      "phone": "+91 98067 10002",
+      "city": "Chennai",
+      "drivingLicenceNo": "TN07 20060067002",
+      "drivingLicenceValidUntil": "2034-05-21"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "TN 09 LP 0670",
+      "make": "Tata",
+      "model": "Punch",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98067 10000"
+    },
+    {
+      "plateNo": "TN 01 AX 0672",
+      "make": "Mahindra",
+      "model": "Bolero Pickup",
+      "manufacturingYear": 2019,
+      "vehicleType": "Commercial",
+      "ownerPhone": "+91 98067 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98067 10000",
+      "role": "Driver",
+      "vehiclePlate": "TN 09 LP 0670",
+      "statement": "The other vehicle was on the wrong side of the flyover to avoid a U-turn."
+    },
+    {
+      "partyPhone": "+91 98067 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "TN 01 AX 0672",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2026-006752",
+    "holderPhone": "+91 98067 10000",
+    "vehiclePlate": "TN 09 LP 0670",
+    "coverType": "Comprehensive",
+    "startDate": "2026-06-01",
+    "endDate": "2027-05-31"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260618-001",
+      "claimantPhone": "+91 98067 10000",
+      "claimedAmount": 63500,
+      "damageNotes": "Front bumper, bonnet and both headlamps damaged; radiator leaking.",
+      "filedAt": "2026-06-18T12:28:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-06-18T12:28:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

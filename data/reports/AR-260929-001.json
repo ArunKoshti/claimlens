@@ -1,78 +1,110 @@
 {
   "accidentNumber": "AR-260929-001",
-  "accidentAt": "2026-09-29T00:41:00+05:30",
-  "reportedAt": "2026-09-29T05:52:00+05:30",
+  "accidentAt": "2026-09-29T11:08:00+05:30",
+  "reportedAt": "2026-09-29T14:40:00+05:30",
   "city": "Mumbai",
   "state": "Maharashtra",
-  "area": "Goregaon",
+  "area": "Chembur",
   "scenario": "RearEnd",
-  "description": "Insured Hero Splendor Plus was waiting at the traffic signal near Goregaon, Mumbai when a Honda Activa 6G hit it from behind.",
-  "policeReportSummary": "Complaint recorded at Goregaon police station; no FIR as the parties agreed on the spot.",
+  "description": "Insured Tata Nexon was waiting at the traffic signal near Chembur, Mumbai when a Suzuki Access 125 hit it from behind.",
+  "policeReportSummary": "FIR No. 661/2026 registered at Chembur police station under BNS Section 281 (rash driving).",
   "parties": [
     {
-      "fullName": "Dhara Ahuja",
-      "phone": "+91 98133 10000",
+      "fullName": "Sloka Khatri",
+      "phone": "+91 98112 10000",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20050133000",
-      "drivingLicenceValidUntil": "2034-12-02"
+      "drivingLicenceNo": "MH03 20060112000",
+      "drivingLicenceValidUntil": "2040-05-14"
     },
     {
-      "fullName": "Anasooya Nehru",
-      "phone": "+91 98133 10002",
+      "fullName": "Dinkar Namboothiri",
+      "phone": "+91 98112 10002",
       "city": "Mumbai",
-      "drivingLicenceNo": "MH02 20140133002",
-      "drivingLicenceValidUntil": "2033-11-26"
+      "drivingLicenceNo": "MH03 20170112002",
+      "drivingLicenceValidUntil": "2032-06-25"
     },
     {
-      "fullName": "Arya Nayar",
-      "phone": "+91 98011 10004",
+      "fullName": "Gita Naik",
+      "phone": "+91 98112 10004",
       "city": "Mumbai"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 02 JA 1330",
-      "make": "Hero",
-      "model": "Splendor Plus",
-      "manufacturingYear": 2017,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98133 10000"
+      "plateNo": "MH 47 XP 1120",
+      "make": "Tata",
+      "model": "Nexon",
+      "manufacturingYear": 2021,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98112 10000"
     },
     {
-      "plateNo": "MH 02 GW 1332",
-      "make": "Honda",
-      "model": "Activa 6G",
-      "manufacturingYear": 2019,
+      "plateNo": "MH 47 YD 1122",
+      "make": "Suzuki",
+      "model": "Access 125",
+      "manufacturingYear": 2013,
       "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98133 10002"
+      "ownerPhone": "+91 98112 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98133 10000",
+      "partyPhone": "+91 98112 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 02 JA 1330",
-      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
+      "vehiclePlate": "MH 47 XP 1120",
+      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
     },
     {
-      "partyPhone": "+91 98133 10002",
+      "partyPhone": "+91 98112 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 02 GW 1332",
+      "vehiclePlate": "MH 47 YD 1122",
       "statement": "Aage wali gaadi ne achanak brake maara, road geela tha toh meri gaadi ruk nahi payi."
     },
     {
-      "partyPhone": "+91 98011 10004",
+      "partyPhone": "+91 98112 10004",
       "role": "Witness",
       "statement": "I was at the bus stop. The signal was red and the second vehicle came fast and hit the first one."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-013333",
-    "holderPhone": "+91 98133 10000",
-    "vehiclePlate": "MH 02 JA 1330",
+    "policyNumber": "CLP-2026-011288",
+    "holderPhone": "+91 98112 10000",
+    "vehiclePlate": "MH 47 XP 1120",
     "coverType": "Comprehensive",
-    "startDate": "2026-04-04",
-    "endDate": "2027-04-03"
+    "startDate": "2026-01-31",
+    "endDate": "2027-01-30"
   },
-  "claims": []
+  "claims": [
+    {
+      "claimNumber": "CL-261005-001",
+      "claimantPhone": "+91 98112 10000",
+      "claimedAmount": 115000,
+      "damageNotes": "Rear bumper cracked, boot lid dented, left tail lamp broken.",
+      "filedAt": "2026-10-05T15:11:00+05:30",
+      "approvedAmount": 84600,
+      "surveyorNotes": "Parts prices checked against the manufacturer list; depreciation applied as per policy.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-10-05T15:11:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-10-06T15:40:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Approved",
+          "at": "2026-10-11T16:46:00+05:30",
+          "changedBy": "officer.joseph"
+        },
+        {
+          "to": "Settled",
+          "at": "2026-10-17T18:04:00+05:30",
+          "changedBy": "accounts.system"
+        }
+      ]
+    }
+  ]
 }

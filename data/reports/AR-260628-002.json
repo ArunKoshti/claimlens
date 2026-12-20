@@ -1,67 +1,47 @@
 {
   "accidentNumber": "AR-260628-002",
-  "accidentAt": "2026-06-27T00:37:00+05:30",
-  "reportedAt": "2026-06-28T07:37:00+05:30",
-  "city": "Mumbai",
-  "state": "Maharashtra",
-  "area": "Bandra West",
-  "scenario": "RearEnd",
-  "description": "Insured TVS Jupiter was waiting at the traffic signal near Bandra West, Mumbai when a Ashok Leyland Dost hit it from behind.",
+  "accidentAt": "2026-06-27T13:37:00+05:30",
+  "reportedAt": "2026-06-28T20:37:00+05:30",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "area": "Whitefield",
+  "scenario": "StrayAnimal",
+  "description": "Stray dogs ran across the road at Whitefield, Bengaluru; the insured TVS Jupiter swerved and hit a parked handcart.",
+  "policeReportSummary": "Complaint recorded at Whitefield police station; no FIR as the parties agreed on the spot.",
   "parties": [
     {
       "fullName": "Ekalavya Dubashi",
       "phone": "+91 98151 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20200151000",
+      "city": "Bengaluru",
+      "drivingLicenceNo": "KA01 20200151000",
       "drivingLicenceValidUntil": "2030-08-24"
-    },
-    {
-      "fullName": "Meghnad Kaniyar",
-      "phone": "+91 98151 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH01 20060151002",
-      "drivingLicenceValidUntil": "2035-02-24"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 ZU 1510",
+      "plateNo": "KA 53 ZU 1510",
       "make": "TVS",
       "model": "Jupiter",
       "manufacturingYear": 2015,
       "vehicleType": "TwoWheeler",
       "ownerPhone": "+91 98151 10000"
-    },
-    {
-      "plateNo": "MH 03 RL 1512",
-      "make": "Ashok Leyland",
-      "model": "Dost",
-      "manufacturingYear": 2023,
-      "vehicleType": "Commercial",
-      "ownerPhone": "+91 98151 10002"
     }
   ],
   "involvements": [
     {
       "partyPhone": "+91 98151 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 ZU 1510",
-      "statement": "Main red light pe ruka hua tha, peeche wali gaadi ne brake nahi lagaya aur seedha thok diya."
-    },
-    {
-      "partyPhone": "+91 98151 10002",
-      "role": "ThirdParty",
-      "vehiclePlate": "MH 03 RL 1512",
-      "statement": "The vehicle in front stopped suddenly. I braked but the road was wet."
+      "vehiclePlate": "KA 53 ZU 1510",
+      "statement": "Achanak jaanwar saamne aa gaya, bachane ke liye gaadi mod di aur takra gayi."
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2025-015147",
+    "policyNumber": "CLP-2026-015167",
     "holderPhone": "+91 98151 10000",
-    "vehiclePlate": "MH 47 ZU 1510",
-    "coverType": "Comprehensive",
-    "startDate": "2025-09-26",
-    "endDate": "2026-09-25"
+    "vehiclePlate": "KA 53 ZU 1510",
+    "coverType": "ThirdParty",
+    "startDate": "2026-05-14",
+    "endDate": "2027-05-13"
   },
   "claims": []
 }

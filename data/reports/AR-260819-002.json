@@ -1,0 +1,92 @@
+{
+  "accidentNumber": "AR-260819-002",
+  "accidentAt": "2026-08-16T22:29:00+05:30",
+  "reportedAt": "2026-08-19T17:29:00+05:30",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "area": "Dadar",
+  "scenario": "WrongSide",
+  "description": "A TVS Jupiter coming on the wrong side of the Dadar flyover, Mumbai hit the insured Honda Activa 6G head-on at low speed.",
+  "parties": [
+    {
+      "fullName": "Advaya Patil",
+      "phone": "+91 98115 10000",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH47 20070115000",
+      "drivingLicenceValidUntil": "2034-06-11"
+    },
+    {
+      "fullName": "Bhushan Khanna",
+      "phone": "+91 98115 10002",
+      "city": "Mumbai",
+      "drivingLicenceNo": "MH01 20190115002",
+      "drivingLicenceValidUntil": "2029-08-27"
+    },
+    {
+      "fullName": "Arnesh Kaul",
+      "phone": "+91 98115 10004",
+      "city": "Mumbai"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "MH 47 BZ 1150",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "manufacturingYear": 2017,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98115 10000"
+    },
+    {
+      "plateNo": "MH 47 BR 1152",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2014,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98115 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98115 10000",
+      "role": "Driver",
+      "vehiclePlate": "MH 47 BZ 1150",
+      "statement": "दूसरी गाड़ी यू-टर्न बचाने के लिए उलटी तरफ़ से आ रही थी।"
+    },
+    {
+      "partyPhone": "+91 98115 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "MH 47 BR 1152",
+      "statement": "Everyone uses that side at night; there was no traffic."
+    },
+    {
+      "partyPhone": "+91 98115 10004",
+      "role": "Witness",
+      "statement": "The vehicle was clearly on the wrong side; this happens here often."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-011593",
+    "holderPhone": "+91 98115 10000",
+    "vehiclePlate": "MH 47 BZ 1150",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-11",
+    "endDate": "2026-12-10"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260820-001",
+      "claimantPhone": "+91 98115 10000",
+      "claimedAmount": 17000,
+      "damageNotes": "Front wheel bent, fork damaged, fuel tank dented.",
+      "filedAt": "2026-08-20T14:08:00+05:30",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-08-20T14:08:00+05:30",
+          "changedBy": "portal"
+        }
+      ]
+    }
+  ]
+}

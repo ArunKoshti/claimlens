@@ -1,0 +1,106 @@
+{
+  "accidentNumber": "AR-260722-003",
+  "accidentAt": "2026-07-22T12:10:00+05:30",
+  "reportedAt": "2026-07-22T13:08:00+05:30",
+  "city": "Delhi",
+  "state": "Delhi",
+  "area": "Dwarka",
+  "scenario": "TwoWheelerCutIn",
+  "description": "At the Dwarka junction, Delhi, a TVS Jupiter cut in front of the insured TVS Jupiter. The rider fell and was injured.",
+  "policeReportSummary": "FIR No. 2318/2026 registered at Dwarka police station under BNS Sections 281 and 125(a); medical report of the injured person attached.",
+  "parties": [
+    {
+      "fullName": "Daksha Mehra",
+      "phone": "+91 98030 10000",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL08 20100030000",
+      "drivingLicenceValidUntil": "2025-11-02"
+    },
+    {
+      "fullName": "Agnivesh Pilla",
+      "phone": "+91 98030 10002",
+      "city": "Delhi",
+      "drivingLicenceNo": "DL04 20190030002",
+      "drivingLicenceValidUntil": "2031-05-07"
+    }
+  ],
+  "vehicles": [
+    {
+      "plateNo": "DL 03 SN 0300",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98030 10000"
+    },
+    {
+      "plateNo": "DL 04 TV 0302",
+      "make": "TVS",
+      "model": "Jupiter",
+      "manufacturingYear": 2013,
+      "vehicleType": "TwoWheeler",
+      "ownerPhone": "+91 98030 10002"
+    }
+  ],
+  "involvements": [
+    {
+      "partyPhone": "+91 98030 10000",
+      "role": "Driver",
+      "vehiclePlate": "DL 03 SN 0300",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Shanti Memorial Hospital.",
+      "statement": "The bike suddenly came from the left and cut in front of me. I braked but still touched it."
+    },
+    {
+      "partyPhone": "+91 98030 10002",
+      "role": "ThirdParty",
+      "vehiclePlate": "DL 04 TV 0302",
+      "statement": "गाड़ी बहुत तेज़ थी, जंक्शन पर जगह ही नहीं दी।"
+    },
+    {
+      "partyPhone": "+91 98030 10002",
+      "role": "Injured",
+      "injuryNotes": "Hairline fracture in the right wrist; treated as outpatient at Shanti Memorial Hospital."
+    }
+  ],
+  "policy": {
+    "policyNumber": "CLP-2025-003079",
+    "holderPhone": "+91 98030 10000",
+    "vehiclePlate": "DL 03 SN 0300",
+    "coverType": "Comprehensive",
+    "startDate": "2025-12-18",
+    "endDate": "2026-12-17"
+  },
+  "claims": [
+    {
+      "claimNumber": "CL-260724-002",
+      "claimantPhone": "+91 98030 10000",
+      "claimedAmount": 20000,
+      "damageNotes": "Front mudguard cracked, brake lever broken.",
+      "filedAt": "2026-07-24T13:26:00+05:30",
+      "surveyorNotes": "Vehicle inspected at the authorised workshop; two panels to be repaired, not replaced.",
+      "statusChanges": [
+        {
+          "to": "Registered",
+          "at": "2026-07-24T13:26:00+05:30",
+          "changedBy": "portal"
+        },
+        {
+          "to": "UnderReview",
+          "at": "2026-07-29T15:12:00+05:30",
+          "changedBy": "officer.rahul"
+        },
+        {
+          "to": "Rejected",
+          "at": "2026-08-04T15:42:00+05:30",
+          "changedBy": "officer.rahul",
+          "reason": "Driver's licence had expired on the accident date."
+        },
+        {
+          "to": "Closed",
+          "at": "2026-08-13T16:06:00+05:30",
+          "changedBy": "officer.rahul"
+        }
+      ]
+    }
+  ]
+}

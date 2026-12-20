@@ -1,77 +1,68 @@
 {
   "accidentNumber": "AR-261127-001",
-  "accidentAt": "2026-11-27T00:08:00+05:30",
-  "reportedAt": "2026-11-27T01:56:00+05:30",
-  "city": "Mumbai",
+  "accidentAt": "2026-11-25T09:00:00+05:30",
+  "reportedAt": "2026-11-27T12:00:00+05:30",
+  "city": "Pune",
   "state": "Maharashtra",
-  "area": "Chembur",
+  "area": "Viman Nagar",
   "scenario": "RearEnd",
-  "description": "Insured Suzuki Access 125 was waiting at the traffic signal near Chembur, Mumbai when a Maruti Suzuki Baleno hit it from behind.",
+  "description": "Insured Maruti Suzuki Baleno was waiting at the traffic signal near Viman Nagar, Pune when a Honda City hit it from behind.",
   "parties": [
     {
-      "fullName": "Mohan Guneta",
-      "phone": "+91 98066 10000",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH03 20170066000",
-      "drivingLicenceValidUntil": "2033-01-05"
+      "fullName": "Ghanaanand Gupta",
+      "phone": "+91 98105 10000",
+      "city": "Pune",
+      "drivingLicenceNo": "MH12 20090105000",
+      "drivingLicenceValidUntil": "2031-06-04"
     },
     {
-      "fullName": "Ajit Chaturvedi",
-      "phone": "+91 98066 10002",
-      "city": "Mumbai",
-      "drivingLicenceNo": "MH47 20150066002",
-      "drivingLicenceValidUntil": "2037-03-27"
-    },
-    {
-      "fullName": "Arya Nayar",
-      "phone": "+91 98011 10004",
-      "city": "Mumbai"
+      "fullName": "Aaratrika Bharadwaj",
+      "phone": "+91 98105 10002",
+      "city": "Pune",
+      "drivingLicenceNo": "MH14 20160105002",
+      "drivingLicenceValidUntil": "2036-06-19"
     }
   ],
   "vehicles": [
     {
-      "plateNo": "MH 47 NB 0660",
-      "make": "Suzuki",
-      "model": "Access 125",
-      "manufacturingYear": 2018,
-      "vehicleType": "TwoWheeler",
-      "ownerPhone": "+91 98066 10000"
-    },
-    {
-      "plateNo": "MH 03 WZ 0662",
+      "plateNo": "MH 14 ER 1050",
       "make": "Maruti Suzuki",
       "model": "Baleno",
-      "manufacturingYear": 2010,
+      "manufacturingYear": 2026,
       "vehicleType": "Car",
-      "ownerPhone": "+91 98066 10002"
+      "ownerPhone": "+91 98105 10000"
+    },
+    {
+      "plateNo": "MH 12 LP 1052",
+      "make": "Honda",
+      "model": "City",
+      "manufacturingYear": 2016,
+      "vehicleType": "Car",
+      "ownerPhone": "+91 98105 10002"
     }
   ],
   "involvements": [
     {
-      "partyPhone": "+91 98066 10000",
+      "partyPhone": "+91 98105 10000",
       "role": "Driver",
-      "vehiclePlate": "MH 47 NB 0660",
-      "statement": "I had stopped at the red light. The vehicle behind me did not brake and hit me from the back."
+      "vehiclePlate": "MH 14 ER 1050",
+      "injuryNotes": "Fracture of the left leg; admitted to Sanjeevani Multispeciality for surgery.",
+      "statement": "मैं लाल बत्ती पर रुका हुआ था, पीछे वाली गाड़ी ने ब्रेक नहीं लगाया और सीधे टक्कर मार दी।"
     },
     {
-      "partyPhone": "+91 98066 10002",
+      "partyPhone": "+91 98105 10002",
       "role": "ThirdParty",
-      "vehiclePlate": "MH 03 WZ 0662",
+      "vehiclePlate": "MH 12 LP 1052",
       "statement": "आगे वाली गाड़ी ने अचानक ब्रेक मारा, सड़क गीली थी इसलिए मेरी गाड़ी नहीं रुक पाई।"
-    },
-    {
-      "partyPhone": "+91 98011 10004",
-      "role": "Witness",
-      "statement": "मैं बस स्टॉप पर खड़ा था, सिग्नल लाल था और पीछे से गाड़ी तेज़ आई और टक्कर मार दी।"
     }
   ],
   "policy": {
-    "policyNumber": "CLP-2026-006694",
-    "holderPhone": "+91 98066 10000",
-    "vehiclePlate": "MH 47 NB 0660",
-    "coverType": "ThirdParty",
-    "startDate": "2026-01-04",
-    "endDate": "2027-01-03"
+    "policyNumber": "CLP-2026-010579",
+    "holderPhone": "+91 98105 10000",
+    "vehiclePlate": "MH 14 ER 1050",
+    "coverType": "Comprehensive",
+    "startDate": "2026-08-12",
+    "endDate": "2027-08-11"
   },
   "claims": []
 }
