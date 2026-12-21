@@ -14,4 +14,8 @@
     <PackageReference Include="Aspire.Hosting.SqlServer" Version="17.0.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ClaimLens.Assistant.Api\ClaimLens.Assistant.Api.csproj" />
+  </ItemGroup>
+
 </Project>

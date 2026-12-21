@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="ClaimLens.AppHost/ClaimLens.AppHost.csproj" />
+  <Project Path="ClaimLens.Assistant.Api/ClaimLens.Assistant.Api.csproj" />
   <Project Path="ClaimLens.Claims.Api/ClaimLens.Claims.Api.csproj" />
   <Project Path="ClaimLens.DataGenerator/ClaimLens.DataGenerator.csproj" Id="9302f782-b726-468e-aea2-10bbd7465197" />
   <Project Path="ClaimLens.Domain/ClaimLens.Domain.csproj" />
