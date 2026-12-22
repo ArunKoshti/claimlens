@@ -1,4 +1,6 @@
 
+using ClaimLens.Assistant.Api.Agents;
+using Microsoft.Agents.AI;
 using Microsoft.Extensions.AI;
 using OllamaSharp;
 using OpenAI;
@@ -13,7 +15,7 @@ public class Program
     {
         var builder = WebApplication.CreateBuilder(args);
         builder.AddServiceDefaults();
-
+        
         IChatClient innerClient = builder.Configuration["ChatProvider"] switch
         {
             "Ollama" => new OllamaApiClient(
@@ -34,6 +36,11 @@ public class Program
         builder.Services.AddChatClient(innerClient)
             .UseLogging()
             .UseOpenTelemetry(sourceName: "ClaimLens.Assistant", configure: o => o.EnableSensitiveData = true);
+
+        builder.Services.AddSingleton<AIAgent>(sp =>
+                new ChatClientAgent(sp.GetRequiredService<IChatClient>(),
+                instructions: ClaimsAgentInstructions.Text,
+                name: "ClaimsAssistant"));
 
         builder.Services.AddControllers();
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
