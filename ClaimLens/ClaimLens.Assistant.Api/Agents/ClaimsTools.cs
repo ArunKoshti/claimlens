@@ -20,7 +20,7 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools>
     [Description("Looks up the full report for an accident claim by its accident number. " +
                 "Returns the report (parties, status and details) when found, or Found = false with a message " +
                 "if the number is malformed or no report exists. " +
-                "Use this whenever the user asks about a specific accident or claim; do not guess report contents.")]
+                "Use this whenever the user asks about a specific accident claim; do not guess report contents.")]
     public async Task<GetReportResult> GetReportAsync(
         [Description("The accident number, in the format AR-NNNNNN-NNN (AR, six digits, three digits), e.g. AR-202601-001.")] string accidentNumber,
         CancellationToken ct)

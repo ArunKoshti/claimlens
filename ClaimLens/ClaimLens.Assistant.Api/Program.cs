@@ -46,12 +46,7 @@ public class Program
         // Add services to the container.
         builder.Services.AddChatClient(innerClient)
             .UseLogging()
-            .UseOpenTelemetry(sourceName: "ClaimLens.Assistant", configure: o => o.EnableSensitiveData = true);
-
-        builder.Services.AddSingleton<AIAgent>(sp =>
-                new ChatClientAgent(sp.GetRequiredService<IChatClient>(),
-                instructions: ClaimsAgentInstructions.Text,
-                name: "ClaimsAssistant"));
+            .UseOpenTelemetry(sourceName: "ClaimLens.Assistant", configure: o => o.EnableSensitiveData = true);     
 
         builder.Services.AddControllers();
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
