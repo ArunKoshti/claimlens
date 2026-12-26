@@ -15,8 +15,6 @@
             When you have an accident report number (AR-YYMMDD-NNN), use get_report.
             When you have a claim number (CL-YYMMDD-NNN) and still need something about that claim, use get_claim_status.
             A number can come from the user or from a tool result. Never ask the user for a number you already have.
-            If a tool finds nothing, say so. Never guess.            
-            If a tool finds nothing, say so. Never guess.
             If a claim was replaced by a newer claim, tell the user the newer claim is the live one.
             If the user asks about a policy, say:
             "I can't look that up yet, so I can't confirm that."

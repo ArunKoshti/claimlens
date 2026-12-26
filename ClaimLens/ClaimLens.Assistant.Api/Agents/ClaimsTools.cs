@@ -24,7 +24,7 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools>
             "for those, call get_claim_status with the claim number from this report. " +
             "Returns Found = false with a message if the number is malformed or no report exists.")]
     public async Task<GetReportResult> GetReportAsync(
-        [Description("The accident number, in the format AR-NNNNNN-NNN (AR, six digits, three digits), e.g. AR-202601-001.")] string accidentNumber,
+        [Description("The accident number, in the format AR-YYMMDD-NNN (AR, six digits, three digits), e.g. AR-260601-001.")] string accidentNumber,
         CancellationToken ct)
     {
         var started = Stopwatch.GetTimestamp();
@@ -39,7 +39,7 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools>
             {
                 outcome = "InvalidFormat";
                 result = new GetReportResult(false,
-                    $"'{accidentNumber}' is not a valid accident number. The format is AR-NNNNNN-NNN, e.g. AR-202601-001.",
+                    $"'{accidentNumber}' is not a valid accident number. The format is AR-YYMMDD-NNN, e.g. AR-260601-001.",
                     null);
             }
             else if (await claimsApi.GetReportAsync(accidentNumber, ct) is { } report)
@@ -53,7 +53,7 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools>
                 result = new GetReportResult(false, $"No report exists with number {accidentNumber}.", null);
             }
         }
-        catch (Exception ex) when (ex is not OperationCanceledException)
+        catch (Exception ex) when (!ct.IsCancellationRequested)
         {
             LogToolCall("get_report", accidentNumber, "Error", started, ex);
             throw;
@@ -100,7 +100,7 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools>
                 result = new GetClaimStatusResult(false, $"No claim exists with number {claimNumber}.", null);
             }
         }
-        catch (Exception ex) when (ex is not OperationCanceledException)
+        catch (Exception ex) when (!ct.IsCancellationRequested)
         {
             LogToolCall("get_claim_status", claimNumber, "Error", started, ex);
             throw;
