@@ -14,8 +14,12 @@ claimsApi.WithReference(claimsDb)
 
 
 var githubToken = builder.AddParameter("github-token", secret: true);
+var azureOpenaiKey = builder.AddParameter("azure-openai-key", secret: true);
+var azureOpenaiEndpoint = builder.AddParameter("azure-openai-endpoint", secret: true);
 builder.AddDotnetProject("claims-assistant-api", "../ClaimLens.Assistant.Api/ClaimLens.Assistant.Api.csproj")
         .WithEnvironment("GitHubModels__Token", githubToken)
+        .WithEnvironment("AzureOpenAI__Key", azureOpenaiKey)
+        .WithEnvironment("AzureOpenAI__Endpoint", azureOpenaiEndpoint)
         .WithReference(claimsApi)
         .WaitFor(claimsApi);
 

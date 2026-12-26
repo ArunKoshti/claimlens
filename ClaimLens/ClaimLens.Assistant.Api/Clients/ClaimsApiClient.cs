@@ -15,4 +15,15 @@ public class ClaimsApiClient(HttpClient http)
         response.EnsureSuccessStatusCode();
         return await response.Content.ReadFromJsonAsync<ReportDto>(ct);
     }
+
+    public async Task<ClaimStatusDto?> GetClaimStatusAsync(string claimNumber, CancellationToken ct)
+    {
+        var response = await http.GetAsync($"api/claims/{Uri.EscapeDataString(claimNumber)}", ct);
+
+        if (response.StatusCode == HttpStatusCode.NotFound)
+            return null;
+
+        response.EnsureSuccessStatusCode();
+        return await response.Content.ReadFromJsonAsync<ClaimStatusDto>(ct);
+    }
 }

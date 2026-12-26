@@ -1,4 +1,5 @@
 
+using Azure.AI.OpenAI;
 using ClaimLens.Assistant.Api.Agents;
 using ClaimLens.Assistant.Api.Clients;
 using Microsoft.Agents.AI;
@@ -19,6 +20,15 @@ public class Program
 
         IChatClient innerClient = builder.Configuration["ChatProvider"] switch
         {
+            "AzureOpenAI" => new AzureOpenAIClient(
+                    new Uri(builder.Configuration["AzureOpenAI:Endpoint"]
+                        ?? throw new InvalidOperationException("azure-openai-endpoint is missing")),
+                    new ApiKeyCredential(builder.Configuration["AzureOpenAI:Key"]
+                        ?? throw new InvalidOperationException("azure-openai-key is missing")))
+                .GetChatClient(builder.Configuration["AzureOpenAI:Deployment"]
+                    ?? throw new InvalidOperationException("AzureOpenAI:Deployment is missing"))
+                .AsIChatClient(),
+
             "Ollama" => new OllamaApiClient(
                 new Uri(builder.Configuration["Ollama:Endpoint"]!),
                 builder.Configuration["Ollama:Model"]!),
@@ -59,7 +69,11 @@ public class Program
                 sp.GetRequiredService<IChatClient>(),
                 instructions: ClaimsAgentInstructions.Text,
                 name: "ClaimsAssistant",
-                tools: [AIFunctionFactory.Create(tools.GetReportAsync, name: "get_report")]);
+                tools:
+                [
+                    AIFunctionFactory.Create(tools.GetReportAsync, name: "get_report"),
+                    AIFunctionFactory.Create(tools.GetClaimStatusAsync, name: "get_claim_status")
+                ]);
         });
 
         var app = builder.Build();
