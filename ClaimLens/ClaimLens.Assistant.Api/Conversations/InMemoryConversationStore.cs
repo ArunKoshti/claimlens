@@ -7,32 +7,16 @@ namespace ClaimLens.Assistant.Api.Conversations
     {
         public Task<AgentSession?> GetAsync(Guid id, CancellationToken ct)
         {
-            AgentSession? session = null;
-            try
-            {
-                cache.TryGetValue(GetKey(id), out session);
-                return Task.FromResult<AgentSession?>(session);
-            }
-            catch (Exception)
-            {
-                return Task.FromResult<AgentSession?>(session);
-            }
+            cache.TryGetValue(GetKey(id), out AgentSession? session);
+            return Task.FromResult<AgentSession?>(session);
         }
 
         public Task SaveAsync(Guid id, AgentSession session, CancellationToken ct)
         {
-            try
+            cache.Set<AgentSession>(GetKey(id), session, new MemoryCacheEntryOptions()
             {
-                cache.Set<AgentSession>(GetKey(id), session, new MemoryCacheEntryOptions()
-                {
-                    SlidingExpiration = TimeSpan.FromMinutes(30)
-                });
-            }
-            catch (Exception)
-            {
-                //DO NOTHING
-            }
-
+                SlidingExpiration = TimeSpan.FromMinutes(30)
+            });
             return Task.CompletedTask;
         }
 
@@ -40,7 +24,5 @@ namespace ClaimLens.Assistant.Api.Conversations
         {
             return $"conversation:{id}";
         }
-
-
     }
 }
