@@ -4,6 +4,8 @@ using ClaimLens.PdfGenerator;
 using ClaimLens.SeedData;
 using QuestPDF.Fluent;
 using QuestPDF.Infrastructure;
+using Azure.Storage.Blobs;
+using Azure.Storage.Blobs.Models;
 
 // Turns data/reports/AR-*.json into data/pdfs/AR-*.pdf. The JSON stays the source of truth.
 // One argument (e.g. AR-260601-001) creates only that report; no argument creates all of them.
@@ -40,6 +42,31 @@ foreach (var file in files)
 }
 
 Console.WriteLine($"Wrote {files.Length} PDF(s) to {outputDir}");
+
+// Aspire sets this. Without it, the tool only writes the PDFs to disk.
+var connectionString = Environment.GetEnvironmentVariable("ConnectionStrings__blobs");
+if (connectionString is null)
+{
+    Console.WriteLine("No blob connection, so nothing was uploaded. Start it from the Aspire dashboard.");
+    return 0;
+}
+
+var container = new BlobServiceClient(connectionString).GetBlobContainerClient("reports");
+await container.CreateIfNotExistsAsync();
+
+foreach (var file in files)
+{
+    var name = $"{Path.GetFileNameWithoutExtension(file)}.pdf";
+    await container.GetBlobClient(name).UploadAsync(
+        Path.Combine(outputDir, name),
+        new BlobUploadOptions { HttpHeaders = new BlobHttpHeaders { ContentType = "application/pdf" } });
+}
+
+var count = 0;
+await foreach (var blob in container.GetBlobsAsync())
+    count++;
+
+Console.WriteLine($"Uploaded {files.Length}. The container now holds {count} blob(s).");
 return 0;
 
 static string FindRepoRoot()

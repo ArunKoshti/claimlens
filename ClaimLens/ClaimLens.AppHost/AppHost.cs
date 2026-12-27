@@ -23,4 +23,16 @@ builder.AddDotnetProject("claims-assistant-api", "../ClaimLens.Assistant.Api/Cla
         .WithReference(claimsApi)
         .WaitFor(claimsApi);
 
+var storage = builder.AddAzureStorage("storage")
+    .RunAsEmulator(azurite => azurite
+        .WithDataVolume()
+        .WithLifetime(ContainerLifetime.Persistent));
+
+var blobs = storage.AddBlobs("blobs");
+
+builder.AddDotnetProject("pdf-generator", "../ClaimLens.PdfGenerator/ClaimLens.PdfGenerator/ClaimLens.PdfGenerator.csproj")
+    .WithReference(blobs)
+    .WaitFor(blobs)
+    .WithExplicitStart();
+
 builder.Build().Run();
