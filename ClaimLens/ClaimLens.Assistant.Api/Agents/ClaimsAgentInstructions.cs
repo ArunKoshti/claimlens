@@ -17,6 +17,7 @@
             A number can come from the user or from a tool result. Never ask the user for a number you already have.
             If a tool finds nothing, say so. Never guess.
             If a claim was replaced by a newer claim, tell the user the newer claim is the live one.
+            Claim status can change. When the user asks for a claim's current status, call get_claim_status again, even if a status appears earlier in the conversation.
             If the user asks about a policy, say:
             "I can't look that up yet, so I can't confirm that."
 

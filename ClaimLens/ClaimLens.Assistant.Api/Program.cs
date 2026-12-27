@@ -2,6 +2,7 @@
 using Azure.AI.OpenAI;
 using ClaimLens.Assistant.Api.Agents;
 using ClaimLens.Assistant.Api.Clients;
+using ClaimLens.Assistant.Api.Conversations;
 using Microsoft.Agents.AI;
 using Microsoft.Extensions.AI;
 using OllamaSharp;
@@ -54,6 +55,8 @@ public class Program
 
         builder.Services.AddHttpClient<ClaimsApiClient>(c => c.BaseAddress = new Uri("https+http://claims-api"));
 
+        builder.Services.AddMemoryCache();
+        builder.Services.AddSingleton<IConversationStore, InMemoryConversationStore>();
         builder.Services.AddScoped<ClaimsTools>();
 
         builder.Services.AddScoped<AIAgent>(sp =>
