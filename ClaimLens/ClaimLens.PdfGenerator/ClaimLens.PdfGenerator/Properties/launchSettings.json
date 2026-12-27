@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ClaimLens.PdfGenerator": {
+      "commandName": "Project",
+      "commandLineArgs": "AR-260601-001"
+    }
+  }
+}
