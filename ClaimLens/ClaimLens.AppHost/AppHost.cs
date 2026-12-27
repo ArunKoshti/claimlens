@@ -35,4 +35,12 @@ builder.AddDotnetProject("pdf-generator", "../ClaimLens.PdfGenerator/ClaimLens.P
     .WaitFor(blobs)
     .WithExplicitStart();
 
+var searchEndpoint = builder.AddParameter("azure-search-endpoint", secret: true);
+var searchKey = builder.AddParameter("azure-search-key", secret: true);
+
+builder.AddDotnetProject("index-setup", "../ClaimLens.IndexSetup/ClaimLens.IndexSetup.csproj")
+    .WithEnvironment("AzureSearch__Endpoint", searchEndpoint)
+    .WithEnvironment("AzureSearch__Key", searchKey)
+    .WithExplicitStart();
+
 builder.Build().Run();

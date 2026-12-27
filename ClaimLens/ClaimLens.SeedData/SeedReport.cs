@@ -13,7 +13,7 @@ public sealed record SeedReport(
     string City,
     string State,
     string Area,
-    string Scenario,                 // metadata for evals/RAG tests; not stored on Accident
+    string Scenario,                 // metadata lfor evals/RAG tests; not stored on Accident
     string Description,
     string? PoliceReportSummary,
     IReadOnlyList<SeedParty> Parties,
