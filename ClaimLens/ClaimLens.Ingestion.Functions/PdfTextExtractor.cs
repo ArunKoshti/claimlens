@@ -22,6 +22,6 @@ public sealed class PdfTextExtractor
         foreach (var page in document.GetPages())
             text.AppendLine(ContentOrderTextExtractor.GetText(page));
 
-        return text.ToString();
+        return text.ToString().Normalize(NormalizationForm.FormC);
     }
 }
