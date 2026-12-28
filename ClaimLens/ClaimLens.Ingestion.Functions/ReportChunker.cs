@@ -28,9 +28,18 @@ public sealed partial class ReportChunker
 
         // Azure AI Search keys allow only letters, digits, _, - and =.
         return Headings
-            .Select(h => new TextChunk($"{reportId}_{Slug(h)}", reportId, h, city, date, sections[h]))
+            .Select(h => new TextChunk($"{reportId}_{Slug(h)}", reportId, h, city, date,
+                WithContext(reportId, h, city, date, sections[h])))
             .ToList();
     }
+
+    // A section body alone is ambiguous ("No police report was filed." - for which accident?),
+    // so every chunk opens with a line identifying the report it belongs to.
+    private static string WithContext(string reportId, string section, string city, DateTimeOffset date, string body) =>
+        $"Report {reportId} | {section} | {city}, {date.ToString("d MMMM yyyy", CultureInfo.InvariantCulture)}\n{Unwrap(body)}";
+
+    // Join lines with spaces so the PDF's line wrapping doesn't leak into the embedded text.
+    private static string Unwrap(string body) => WhitespaceRegex().Replace(body, " ").Trim();
 
     private static string Slug(string heading) => heading.ToLowerInvariant().Replace(' ', '-');
 
@@ -43,7 +52,11 @@ public sealed partial class ReportChunker
         void Flush()
         {
             if (heading is not null && body.ToString().Trim() is { Length: > 0 } content)
-                sections[heading] = content;
+            {
+                // A wrapped body line that happens to equal a heading must not silently replace the real section.
+                if (!sections.TryAdd(heading, content))
+                    throw new InvalidOperationException($"Duplicate section heading \"{heading}\".");
+            }
             body.Clear();
         }
 
@@ -88,6 +101,9 @@ public sealed partial class ReportChunker
             ? new DateTimeOffset(local, Ist)
             : null;
     }
+
+    [GeneratedRegex(@"\s+")]
+    private static partial Regex WhitespaceRegex();
 
     [GeneratedRegex(@"^Location:\s*(.+)$", RegexOptions.Multiline)]
     private static partial Regex LocationRegex();
