@@ -43,4 +43,10 @@ builder.AddDotnetProject("index-setup", "../ClaimLens.IndexSetup/ClaimLens.Index
     .WithEnvironment("AzureSearch__Key", searchKey)
     .WithExplicitStart();
 
+builder.AddAzureFunctionsProject("ingestion",
+        "../ClaimLens.Ingestion.Functions/ClaimLens.Ingestion.Functions.csproj")
+    .WithHostStorage(storage)
+    .WithReference(blobs)
+    .WaitFor(blobs);
+
 builder.Build().Run();

@@ -5,6 +5,7 @@
   <Project Path="ClaimLens.DataGenerator/ClaimLens.DataGenerator.csproj" Id="9302f782-b726-468e-aea2-10bbd7465197" />
   <Project Path="ClaimLens.Domain/ClaimLens.Domain.csproj" />
   <Project Path="ClaimLens.IndexSetup/ClaimLens.IndexSetup.csproj" Id="1b339a59-e436-485e-8005-999a8e7703d4" />
+  <Project Path="ClaimLens.Ingestion.Functions/ClaimLens.Ingestion.Functions.csproj" Id="d88a0704-c90f-4829-98c5-9042eba7e430" />
   <Project Path="ClaimLens.PdfGenerator/ClaimLens.PdfGenerator/ClaimLens.PdfGenerator.csproj" Id="9aa80062-e6d6-415a-9e7e-04db8c20a30a" />
   <Project Path="ClaimLens.Search/ClaimLens.Search.csproj" Id="aad8d483-84f7-451c-a80a-366b8a18cb68" />
   <Project Path="ClaimLens.SeedData/ClaimLens.SeedData.csproj" Id="e36eab66-09e8-4954-88e5-da3b34df0dd3" />
