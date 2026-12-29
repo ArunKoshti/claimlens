@@ -30,7 +30,7 @@ var storage = builder.AddAzureStorage("storage")
 
 var blobs = storage.AddBlobs("blobs");
 
-builder.AddDotnetProject("pdf-generator", "../ClaimLens.PdfGenerator/ClaimLens.PdfGenerator/ClaimLens.PdfGenerator.csproj")
+builder.AddDotnetProject("pdf-generator", "../ClaimLens.PdfGenerator/ClaimLens.PdfGenerator/ClaimLens.PdfGenerator.csproj")    
     .WithReference(blobs)
     .WaitFor(blobs)
     .WithExplicitStart();
@@ -47,6 +47,11 @@ builder.AddAzureFunctionsProject("ingestion",
         "../ClaimLens.Ingestion.Functions/ClaimLens.Ingestion.Functions.csproj")
     .WithHostStorage(storage)
     .WithReference(blobs)
+    .WithEnvironment("AzureOpenAI__Key", azureOpenaiKey)
+    .WithEnvironment("AzureOpenAI__Endpoint", azureOpenaiEndpoint)
+    .WithEnvironment("AzureOpenAI__EmbeddingDeployment", "text-embedding-3-small")
+    .WithEnvironment("AzureSearch__Endpoint", searchEndpoint)
+    .WithEnvironment("AzureSearch__Key", searchKey)
     .WaitFor(blobs);
 
 builder.Build().Run();
