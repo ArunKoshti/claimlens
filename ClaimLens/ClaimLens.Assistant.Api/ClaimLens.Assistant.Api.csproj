@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
+    <PackageReference Include="CommunityToolkit.VectorData.AzureAISearch" Version="1.0.2" />
     <PackageReference Include="Microsoft.Agents.AI" Version="1.29.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.AI" Version="11.1.0" />
@@ -18,6 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ClaimLens.Search\ClaimLens.Search.csproj" />
     <ProjectReference Include="..\ClaimLens.ServiceDefaults\ClaimLens.ServiceDefaults.csproj" />
   </ItemGroup>
 

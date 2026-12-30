@@ -16,10 +16,16 @@ claimsApi.WithReference(claimsDb)
 var githubToken = builder.AddParameter("github-token", secret: true);
 var azureOpenaiKey = builder.AddParameter("azure-openai-key", secret: true);
 var azureOpenaiEndpoint = builder.AddParameter("azure-openai-endpoint", secret: true);
+var searchEndpoint = builder.AddParameter("azure-search-endpoint", secret: true);
+var searchKey = builder.AddParameter("azure-search-key", secret: true);
+
 builder.AddDotnetProject("claims-assistant-api", "../ClaimLens.Assistant.Api/ClaimLens.Assistant.Api.csproj")
         .WithEnvironment("GitHubModels__Token", githubToken)
         .WithEnvironment("AzureOpenAI__Key", azureOpenaiKey)
         .WithEnvironment("AzureOpenAI__Endpoint", azureOpenaiEndpoint)
+        .WithEnvironment("AzureOpenAI__EmbeddingDeployment", "text-embedding-3-small")
+        .WithEnvironment("AzureSearch__Endpoint", searchEndpoint)
+        .WithEnvironment("AzureSearch__Key", searchKey)
         .WithReference(claimsApi)
         .WaitFor(claimsApi);
 
@@ -34,9 +40,6 @@ builder.AddDotnetProject("pdf-generator", "../ClaimLens.PdfGenerator/ClaimLens.P
     .WithReference(blobs)
     .WaitFor(blobs)
     .WithExplicitStart();
-
-var searchEndpoint = builder.AddParameter("azure-search-endpoint", secret: true);
-var searchKey = builder.AddParameter("azure-search-key", secret: true);
 
 builder.AddDotnetProject("index-setup", "../ClaimLens.IndexSetup/ClaimLens.IndexSetup.csproj")
     .WithEnvironment("AzureSearch__Endpoint", searchEndpoint)
