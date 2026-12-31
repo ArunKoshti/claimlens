@@ -13,8 +13,10 @@ namespace ClaimLens.Assistant.Api.Search
     {
         private static readonly TimeSpan IstOffset = TimeSpan.FromMinutes(330);
 
-        // Top counts chunks, not reports: several of the 5 hits can come from the same report.
-        private const int Top = 5;
+        // Top counts chunks, not reports, so over-fetch chunks, then group by report:
+        // best 2 chunks per report, first MaxReports reports (ranked by their best chunk).
+        private const int ChunksToFetch = 30;
+        private const int MaxReports = 5;
 
         /// <summary>The cities present in the index; use this list in the tool description.</summary>
         public static readonly IReadOnlyList<string> Cities =
@@ -75,16 +77,22 @@ namespace ClaimLens.Assistant.Api.Search
 
             var options = new HybridSearchOptions<ReportChunk> { Filter = filter };
 
-            var hits = new List<ReportSearchHit>();
-            await foreach (var result in hybrid.HybridSearchAsync(embedding.Vector, keywords, Top, options, ct))
+            var chunks = new List<ReportChunk>();
+            await foreach (var result in hybrid.HybridSearchAsync(embedding.Vector, keywords, ChunksToFetch, options, ct))
             {
-                var r = result.Record;
-                hits.Add(new ReportSearchHit(
-                    r.ReportId, r.Section, r.City,
-                    r.AccidentDate.ToOffset(IstOffset).ToString("yyyy-MM-dd"), r.Content));
+                chunks.Add(result.Record);
             }
 
-            return hits;
+            // Results are ranked best-first and GroupBy keeps first-occurrence order, so groups come out
+            // ordered by their best chunk and each group's chunks stay in rank order.
+            return chunks
+                .GroupBy(r => r.ReportId)
+                .Take(MaxReports)
+                .SelectMany(g => g.Take(2))
+                .Select(r => new ReportSearchHit(
+                    r.ReportId, r.Section, r.City,
+                    r.AccidentDate.ToOffset(IstOffset).ToString("yyyy-MM-dd"), r.Content))
+                .ToList();
         }
 
         // Keyword rule: split on non-letter/digit characters (Unicode-aware, so Hindi survives) and drop
