@@ -97,7 +97,8 @@ public class Program
                 tools:
                 [
                     AIFunctionFactory.Create(tools.GetReportAsync, name: "get_report"),
-                    AIFunctionFactory.Create(tools.GetClaimStatusAsync, name: "get_claim_status")
+                    AIFunctionFactory.Create(tools.GetClaimStatusAsync, name: "get_claim_status"),
+                    AIFunctionFactory.Create(tools.SearchReportsAsync, name: "search_reports")
                 ]);
         });
 

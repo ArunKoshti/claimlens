@@ -2,6 +2,7 @@
 using System.Diagnostics;
 using System.Text.RegularExpressions;
 using ClaimLens.Assistant.Api.Clients;
+using ClaimLens.Assistant.Api.Search;
 
 namespace ClaimLens.Assistant.Api.Agents;
 
@@ -9,7 +10,9 @@ public record GetReportResult(bool Found, string? Message, ReportDto? Report);
 
 public record GetClaimStatusResult(bool Found, string? Message, ClaimStatusDto? Claim);
 
-public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools> logger)
+public record SearchReportsResult(bool Found, string? Message, IReadOnlyList<ReportSearchHit> Hits);
+
+public partial class ClaimsTools(ClaimsApiClient claimsApi, ReportSearchService reportSearch, ILogger<ClaimsTools> logger)
 {
     [GeneratedRegex(@"^CL-\d{6}-\d{3}$")]
     private static partial Regex ClaimNumberFormat();
@@ -108,6 +111,75 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ILogger<ClaimsTools>
 
         LogToolCall("get_claim_status", claimNumber, outcome, started);
         return result;
+    }
+
+    [Description("Searches accident reports by description when the user describes an accident but has no accident " +
+                "number (AR-...). Returns the nearest matching report excerpts: each hit has the report's accident " +
+                "number (ReportId), section, city, accident date and text. These are only the nearest matches and may " +
+                "not be relevant, so check each hit against what the user described and say so if none fit. " +
+                "To get a report's full details or its claims, call get_report with a hit's ReportId. " +
+                "Returns Found = false with a message if nothing matches. Do not use this when the user gave an AR or CL number.")]
+    public async Task<SearchReportsResult> SearchReportsAsync(
+        [Description("What the user described, in their own words: e.g. place, road, vehicles, damage, what happened. " +
+                    "Keep any identifiers the user gave, such as a police FIR number.")] string query,
+        [Description("Optional city filter. Must be one of: " + ReportSearchService.CityNames + ". " +
+                    "Leave empty if the user did not mention a city.")] string? city,
+        [Description("Optional earliest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] DateOnly? from,
+        [Description("Optional latest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] DateOnly? to,
+        CancellationToken ct)
+    {
+        var started = Stopwatch.GetTimestamp();
+
+        SearchReportsResult result;
+        string outcome;
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(query))
+            {
+                outcome = "EmptyQuery";
+                result = new SearchReportsResult(false, "The search query is empty. Describe the accident to search for.", []);
+            }
+            else if (from > to)
+            {
+                outcome = "InvalidDateRange";
+                result = new SearchReportsResult(false, "'from' is after 'to'. Give the earlier date as 'from'.", []);
+            }
+            else
+            {
+                var hits = await reportSearch.SearchAsync(query, city, from, to, ct);
+                if (hits.Count > 0)
+                {
+                    outcome = "Found";
+                    result = new SearchReportsResult(true, null, hits);
+                }
+                else
+                {
+                    outcome = "NotFound";
+                    result = new SearchReportsResult(false, "No reports matched that description and filters.", []);
+                }
+            }
+        }
+        catch (Exception ex) when (!ct.IsCancellationRequested)
+        {
+            LogSearch("Error", 0, started, ex);
+            throw;
+        }
+
+        LogSearch(outcome, result.Hits.Count, started);
+        return result;
+    }
+
+    // Logs only the outcome, hit count and timing; never the query (it may contain names) or the results.
+    private void LogSearch(string outcome, int hitCount, long startedTimestamp, Exception? error = null)
+    {
+        var durationMs = Stopwatch.GetElapsedTime(startedTimestamp).TotalMilliseconds;
+        const string template = "Tool call search_reports finished with {Outcome}, {HitCount} hits in {DurationMs} ms";
+
+        if (error is null)
+            logger.LogInformation(template, outcome, hitCount, durationMs);
+        else
+            logger.LogError(error, template, outcome, hitCount, durationMs);
     }
 
     // Logs only the tool, the number asked for, the outcome and the timing; never the result (personal data).

@@ -1,5 +1,6 @@
 ﻿using System.Globalization;
 using System.Linq.Expressions;
+using System.Text.RegularExpressions;
 using System.Text;
 using ClaimLens.Search;
 using Microsoft.Extensions.AI;
@@ -19,11 +20,11 @@ namespace ClaimLens.Assistant.Api.Search
         private const int MaxReports = 5;
 
         /// <summary>The cities present in the index; use this list in the tool description.</summary>
+        public const string CityNames =
+            "Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Indore, Jaipur, Kochi, Kolkata, Lucknow, Mumbai, Pune";
+
         public static readonly IReadOnlyList<string> Cities =
-        [
-            "Ahmedabad", "Bengaluru", "Chennai", "Delhi", "Hyderabad", "Indore",
-            "Jaipur", "Kochi", "Kolkata", "Lucknow", "Mumbai", "Pune"
-        ];
+            CityNames.Split(", ", StringSplitOptions.RemoveEmptyEntries);
 
         private static readonly Dictionary<string, string> CityLookup = BuildCityLookup();
 
@@ -95,15 +96,28 @@ namespace ClaimLens.Assistant.Api.Search
                 .ToList();
         }
 
-        // Keyword rule: split on non-letter/digit characters (Unicode-aware, so Hindi survives) and drop
-        // stop words and 1-character tokens. A keyword helps only if it is rare: 2892 pins one report,
-        // while a year like 2026 is in nearly every chunk. So year-like tokens (1900-2100) are dropped
-        // whenever anything else is left; "FIR 2026" alone still searches for 2026.
+        // "number/year" as in FIR 1932/2026: the part before the slash is the identifier, whatever its size,
+        // and the part after it is the year.
+        private static readonly Regex NumberSlashYear = new(@"(?<![\d/])(\d+)\s*/\s*\d{4}(?!\d)", RegexOptions.Compiled);
+
+        // Keyword rule: a keyword helps only if it is rare. 2892 pins one report, while a year like 2026
+        // is in nearly every chunk. So, before splitting the text:
+        //   1. number/year patterns are cut out; the number is kept as a protected keyword (the year rule
+        //      below never touches it) and the year after the slash is dropped;
+        //   2. the rest is split on non-letter/digit characters (Unicode-aware, so Hindi survives), and
+        //      stop words and 1-character tokens are dropped;
+        //   3. standalone year-like tokens (4 digits, 1900-2100, e.g. "August 2026") are dropped whenever
+        //      anything else is left; "FIR 2026" alone still searches for 2026.
         public static List<string> BuildKeywords(string query)
         {
+            var text = query.Normalize(NormalizationForm.FormC);
+
+            var protectedIds = NumberSlashYear.Matches(text).Select(m => m.Groups[1].Value).ToList();
+            text = NumberSlashYear.Replace(text, " ");
+
             var words = new List<string>();
             var sb = new StringBuilder();
-            foreach (var ch in query.Normalize(NormalizationForm.FormC))
+            foreach (var ch in text)
             {
                 if (char.IsLetterOrDigit(ch) || char.GetUnicodeCategory(ch) is
                     UnicodeCategory.NonSpacingMark or UnicodeCategory.SpacingCombiningMark)
@@ -122,8 +136,11 @@ namespace ClaimLens.Assistant.Api.Search
             var meaningful = distinct.Where(w => w.Length > 1 && !StopWords.Contains(w)).ToList();
             var withoutYears = meaningful.Where(w => !IsYear(w)).ToList();
 
-            if (withoutYears.Count > 0) return withoutYears;
-            return meaningful.Count > 0 ? meaningful : distinct;
+            var rest = withoutYears.Count > 0 || protectedIds.Count > 0
+                ? withoutYears
+                : meaningful.Count > 0 ? meaningful : distinct;
+
+            return protectedIds.Concat(rest).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
         }
 
         private static bool IsYear(string w) =>
