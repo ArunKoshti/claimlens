@@ -1,4 +1,5 @@
-﻿using System.Linq.Expressions;
+﻿using System.Globalization;
+using System.Linq.Expressions;
 using System.Text;
 using ClaimLens.Search;
 using Microsoft.Extensions.AI;
@@ -11,7 +12,40 @@ namespace ClaimLens.Assistant.Api.Search
         VectorStoreCollection<string, ReportChunk> collection)
     {
         private static readonly TimeSpan IstOffset = TimeSpan.FromMinutes(330);
+
+        // Top counts chunks, not reports: several of the 5 hits can come from the same report.
         private const int Top = 5;
+
+        /// <summary>The cities present in the index; use this list in the tool description.</summary>
+        public static readonly IReadOnlyList<string> Cities =
+        [
+            "Ahmedabad", "Bengaluru", "Chennai", "Delhi", "Hyderabad", "Indore",
+            "Jaipur", "Kochi", "Kolkata", "Lucknow", "Mumbai", "Pune"
+        ];
+
+        private static readonly Dictionary<string, string> CityLookup = BuildCityLookup();
+
+        private static Dictionary<string, string> BuildCityLookup()
+        {
+            var map = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var c in Cities) map[c] = c;
+            map["Bangalore"] = "Bengaluru";
+            map["New Delhi"] = "Delhi";
+            map["Bombay"] = "Mumbai";
+            map["Madras"] = "Chennai";
+            map["Calcutta"] = "Kolkata";
+            map["Cochin"] = "Kochi";
+            return map;
+        }
+
+        private static readonly HashSet<string> StopWords = new(StringComparer.OrdinalIgnoreCase)
+        {
+            "a", "an", "the", "and", "or", "of", "in", "on", "at", "to", "for", "with", "by", "from",
+            "is", "are", "was", "were", "be", "been", "it", "this", "that", "these", "those",
+            "me", "my", "show", "give", "find", "list", "get", "tell", "about", "any", "all",
+            "report", "reports", "claim", "claims", "what", "which", "who", "when", "where", "how",
+            "fir", "no", "number"
+        };
 
         public async Task<IReadOnlyList<ReportSearchHit>> SearchAsync(
             string query, string? city, DateOnly? from, DateOnly? to, CancellationToken ct)
@@ -19,9 +53,8 @@ namespace ClaimLens.Assistant.Api.Search
             var normalized = query.Normalize(NormalizationForm.FormC);
             var embedding = await embeddingGenerator.GenerateAsync(normalized, cancellationToken: ct);
 
-            var keywords = normalized
-                .Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
-                .ToList();
+            var keywords = BuildKeywords(query);
+            var canonicalCity = ResolveCity(city);
 
             var hybrid = collection as IKeywordHybridSearchable<ReportChunk>
                 ?? throw new InvalidOperationException(
@@ -36,9 +69,9 @@ namespace ClaimLens.Assistant.Api.Search
                 : DateTimeOffset.MaxValue;
 
             // Two explicit lambdas: `city == null || ...` may not translate to an Azure filter.
-            Expression<Func<ReportChunk, bool>> filter = city is null
+            Expression<Func<ReportChunk, bool>> filter = canonicalCity is null
                 ? c => c.AccidentDate >= start && c.AccidentDate < end
-                : c => c.City == city && c.AccidentDate >= start && c.AccidentDate < end;
+                : c => c.City == canonicalCity && c.AccidentDate >= start && c.AccidentDate < end;
 
             var options = new HybridSearchOptions<ReportChunk> { Filter = filter };
 
@@ -47,10 +80,55 @@ namespace ClaimLens.Assistant.Api.Search
             {
                 var r = result.Record;
                 hits.Add(new ReportSearchHit(
-                    r.ReportId, r.Section, r.City, r.AccidentDate.ToString("yyyy-MM-dd"), r.Content));
+                    r.ReportId, r.Section, r.City,
+                    r.AccidentDate.ToOffset(IstOffset).ToString("yyyy-MM-dd"), r.Content));
             }
 
             return hits;
+        }
+
+        // Keyword rule: split on non-letter/digit characters (Unicode-aware, so Hindi survives) and drop
+        // stop words and 1-character tokens. A keyword helps only if it is rare: 2892 pins one report,
+        // while a year like 2026 is in nearly every chunk. So year-like tokens (1900-2100) are dropped
+        // whenever anything else is left; "FIR 2026" alone still searches for 2026.
+        public static List<string> BuildKeywords(string query)
+        {
+            var words = new List<string>();
+            var sb = new StringBuilder();
+            foreach (var ch in query.Normalize(NormalizationForm.FormC))
+            {
+                if (char.IsLetterOrDigit(ch) || char.GetUnicodeCategory(ch) is
+                    UnicodeCategory.NonSpacingMark or UnicodeCategory.SpacingCombiningMark)
+                {
+                    sb.Append(ch);
+                }
+                else if (sb.Length > 0)
+                {
+                    words.Add(sb.ToString());
+                    sb.Clear();
+                }
+            }
+            if (sb.Length > 0) words.Add(sb.ToString());
+
+            var distinct = words.Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+            var meaningful = distinct.Where(w => w.Length > 1 && !StopWords.Contains(w)).ToList();
+            var withoutYears = meaningful.Where(w => !IsYear(w)).ToList();
+
+            if (withoutYears.Count > 0) return withoutYears;
+            return meaningful.Count > 0 ? meaningful : distinct;
+        }
+
+        private static bool IsYear(string w) =>
+            w.Length == 4 && int.TryParse(w, NumberStyles.None, CultureInfo.InvariantCulture, out var y)
+            && y is >= 1900 and <= 2100;
+
+        // Blank city = no filter. Known names/aliases map to the index spelling, case-insensitively.
+        // Unknown names pass through trimmed (exact match, likely no results).
+        private static string? ResolveCity(string? city)
+        {
+            if (string.IsNullOrWhiteSpace(city)) return null;
+            var trimmed = city.Trim();
+            return CityLookup.TryGetValue(trimmed, out var canonical) ? canonical : trimmed;
         }
     }
 
