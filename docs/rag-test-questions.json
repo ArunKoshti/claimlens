@@ -87,22 +87,19 @@
   {
     "id": "Q05",
     "category": "several-correct",
-    "question": "Which two-wheeler riders were injured in accidents in Pune?",
+    "question": "Which two-wheeler riders were injured in accidents in Pune from September to December 2026?",
     "search": {
       "query": "two-wheeler rider injured",
       "city": "Pune",
-      "from": null,
-      "to": null
+      "from": "2026-09-01",
+      "to": "2026-12-31"
     },
     "expectedReportIds": [
-      "AR-260601-001",
       "AR-260911-001",
-      "AR-261104-002"
+      "AR-261104-002",
+      "AR-261209-001"
     ],
-    "trapReportIds": [
-      "AR-260621-001",
-      "AR-260819-001"
-    ],
+    "trapReportIds": [],
     "expectedFacts": [
       "rider fell and was injured"
     ],

@@ -5,7 +5,7 @@ using System.Text.RegularExpressions;
 namespace ClaimLens.Ingestion.Functions;
 
 public sealed partial class ReportChunker
-{    
+{
     private static readonly string[] Headings =
         ["Accident Summary", "Vehicles", "Parties and Statements", "Police Report", "Policy", "Claims"];
 
@@ -25,6 +25,8 @@ public sealed partial class ReportChunker
 
         var city = ParseCity(summary) ?? throw new InvalidOperationException($"Report {reportId}: no location found.");
         var date = ParseDate(summary) ?? throw new InvalidOperationException($"Report {reportId}: no accident date found.");
+
+        sections["Parties and Statements"] = AddVehicleDetails(sections["Parties and Statements"], sections["Vehicles"]);
 
         // Azure AI Search keys allow only letters, digits, _, - and =.
         return Headings
@@ -102,6 +104,18 @@ public sealed partial class ReportChunker
             : null;
     }
 
+    private static string AddVehicleDetails(string parties, string vehicles)
+    {
+        parties = Unwrap(parties);   // a plate could be split across two PDF lines
+        foreach (Match m in VehicleRegex().Matches(Unwrap(vehicles)))
+        {
+            var plate = Regex.Escape(m.Groups[1].Value);
+            parties = Regex.Replace(parties, $@"\bvehicle {plate}\b",
+                _ => $"vehicle {m.Groups[1].Value} [{m.Groups[2].Value}, {m.Groups[3].Value}]");
+        }
+        return parties;
+    }
+
     [GeneratedRegex(@"\s+")]
     private static partial Regex WhitespaceRegex();
 
@@ -110,4 +124,8 @@ public sealed partial class ReportChunker
 
     [GeneratedRegex(@"^Accident date:\s*(.+?)\s*IST\s*$", RegexOptions.Multiline)]
     private static partial Regex DateRegex();
+
+    // Groups: 1 = plate, 2 = make and model, 3 = type
+    [GeneratedRegex(@"([A-Z]{2} \d{1,2} [A-Z]{1,3} \d{4}): (.+?), \d{4}, (\w+)")]
+    private static partial Regex VehicleRegex();
 }
