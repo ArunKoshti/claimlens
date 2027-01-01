@@ -89,10 +89,11 @@ public class Program
         builder.Services.AddScoped<AIAgent>(sp =>
         {
             var tools = sp.GetRequiredService<ClaimsTools>();
+            var today = DateOnly.FromDateTime(DateTimeOffset.UtcNow.ToOffset(TimeSpan.FromMinutes(330)).DateTime);
 
             return new ChatClientAgent(
                 sp.GetRequiredService<IChatClient>(),
-                instructions: ClaimsAgentInstructions.Text,
+                instructions: ClaimsAgentInstructions.Build(today),
                 name: "ClaimsAssistant",
                 tools:
                 [

@@ -113,20 +113,25 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ReportSearchService 
         return result;
     }
 
-    [Description("Searches accident reports by description when the user describes an accident but has no accident " +
-                "number (AR-...). Returns the nearest matching report excerpts: each hit has the report's accident " +
-                "number (ReportId), section, city, accident date and text. These are only the nearest matches and may " +
-                "not be relevant, so check each hit against what the user described and say so if none fit. " +
-                "To get a report's full details or its claims, call get_report with a hit's ReportId. " +
-                "Returns Found = false with a message if nothing matches. Do not use this when the user gave an AR or CL number.")]
+    [Description("Searches accident reports when the user has no accident number (AR-...) but describes an accident " +
+            "or gives a police FIR number. Returns the nearest matching report excerpts: each hit has the report's accident " +
+            "number (ReportId), section, city, accident date and text. These are only the nearest matches and may " +
+            "not be relevant, so check each hit against what the user described and say so if none fit. " +
+            "For an FIR number, only a hit whose text contains that exact number is a match. " +
+            "To get a report's full details or its claims, call get_report with a hit's ReportId. " +
+            "Returns Found = false with a message if nothing matches. Do not use this when the user gave an AR or CL number.")]    
     public async Task<SearchReportsResult> SearchReportsAsync(
         [Description("What the user described, in their own words: e.g. place, road, vehicles, damage, what happened. " +
-                    "Keep any identifiers the user gave, such as a police FIR number.")] string query,
+                    "Keep any identifiers the user gave, such as a police FIR number.")] 
+        string query,
         [Description("Optional city filter. Must be one of: " + ReportSearchService.CityNames + ". " +
-                    "Leave empty if the user did not mention a city.")] string? city,
-        [Description("Optional earliest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] DateOnly? from,
-        [Description("Optional latest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] DateOnly? to,
-        CancellationToken ct)
+                    "Leave empty if the user did not mention a city.")] 
+        string? city = null,
+        [Description("Optional earliest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] 
+        DateOnly? from = null,
+        [Description("Optional latest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] 
+        DateOnly? to = null,
+        CancellationToken ct = default)
     {
         var started = Stopwatch.GetTimestamp();
 
