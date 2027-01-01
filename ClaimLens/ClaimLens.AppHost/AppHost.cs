@@ -26,6 +26,7 @@ builder.AddDotnetProject("claims-assistant-api", "../ClaimLens.Assistant.Api/Cla
         .WithEnvironment("AzureOpenAI__EmbeddingDeployment", "text-embedding-3-small")
         .WithEnvironment("AzureSearch__Endpoint", searchEndpoint)
         .WithEnvironment("AzureSearch__Key", searchKey)
+        .WithEnvironment("RagTestQuestionsPath", Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "..", "..", "docs", "rag-test-questions.json")))
         .WithReference(claimsApi)
         .WaitFor(claimsApi);
 

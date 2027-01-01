@@ -47,7 +47,7 @@ namespace ClaimLens.Assistant.Api.Search
             "is", "are", "was", "were", "be", "been", "it", "this", "that", "these", "those",
             "me", "my", "show", "give", "find", "list", "get", "tell", "about", "any", "all",
             "report", "reports", "claim", "claims", "what", "which", "who", "when", "where", "how",
-            "fir", "no", "number"
+            "fir", "no", "number","accident", "accidents", "because", "due"
         };
 
         public async Task<IReadOnlyList<ReportSearchHit>> SearchAsync(

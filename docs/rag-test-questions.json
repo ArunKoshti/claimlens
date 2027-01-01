@@ -1,0 +1,51 @@
+[
+  { "id": "Q01", "category": "city-date", "question": "Get me the accidents at Viman Nagar in June where a car and a bike were both involved.",
+    "search": { "query": "car and bike accident Viman Nagar", "city": "Pune", "from": "2026-06-01", "to": "2026-06-30" },
+    "expectedReportIds": ["AR-260601-001"], "trapReportIds": ["AR-260605-001"],
+    "expectedFacts": ["Bajaj Pulsar 150", "Tata Punch"], "note": "Trap: parked bike hit by a tempo, no car." },
+
+  { "id": "Q02", "category": "identifier", "question": "Get me the accident on my car no MH12YA1380 in June 2026.",
+    "search": { "query": "car MH12YA1380", "city": null, "from": "2026-06-01", "to": "2026-06-30" },
+    "expectedReportIds": ["AR-260601-001"], "trapReportIds": [],
+    "expectedFacts": ["Tata Punch", "Viman Nagar"], "note": "Reports store the plate with spaces: MH 12 YA 1380." },
+
+  { "id": "Q03", "category": "different-wording", "question": "Did a motorcyclist get hurt after swerving ahead of a car in Pune in June?",
+    "search": { "query": "motorcyclist hurt after swerving ahead of a car", "city": "Pune", "from": "2026-06-01", "to": "2026-06-30" },
+    "expectedReportIds": ["AR-260601-001"], "trapReportIds": ["AR-260621-001"],
+    "expectedFacts": ["rider injured"], "note": "Trap: a pedestrian was injured, not a motorcyclist." },
+
+  { "id": "Q04", "category": "hinglish", "question": "Aisa koi accident jo July me bhari barish ki vajah se hua ho?",
+    "search": { "query": "accident because of heavy rain", "city": null, "from": "2026-07-01", "to": "2026-07-31" },
+    "expectedReportIds": ["AR-260710-001", "AR-260722-004", "AR-260728-001", "AR-260730-001"], "trapReportIds": ["AR-260716-002"],
+    "expectedFacts": ["heavy rain", "pothole"], "note": "AR-260730-001 mentions the rain only in Hindi. Trap: wet road, no heavy rain." },
+
+  { "id": "Q05", "category": "several-correct", "question": "Which two-wheeler riders were injured in accidents in Pune?",
+    "search": { "query": "two-wheeler rider injured", "city": "Pune", "from": null, "to": null },
+    "expectedReportIds": ["AR-260601-001", "AR-260911-001", "AR-261104-002"], "trapReportIds": ["AR-260621-001", "AR-260819-001"],
+    "expectedFacts": ["rider fell and was injured"], "note": "Traps: injured pedestrians." },
+
+  { "id": "Q06", "category": "different-wording", "question": "In the first week of June 2026, was any standing motorbike damaged by a goods vehicle backing into it?",
+    "search": { "query": "standing motorbike damaged by goods vehicle backing into it", "city": null, "from": "2026-06-01", "to": "2026-06-07" },
+    "expectedReportIds": ["AR-260605-001", "AR-260605-002"], "trapReportIds": [],
+    "expectedFacts": ["tempo", "reversing", "parked"], "note": "Pune and Lucknow. The text says 'at night', but the recorded times are 10:09 and 12:03." },
+
+  { "id": "Q07", "category": "different-wording", "question": "Give me accidents in August 2026 in Pune where an animal was involved.",
+    "search": { "query": "animal involved accident", "city": "Pune", "from": "2026-08-01", "to": "2026-08-31" },
+    "expectedReportIds": ["AR-260825-001", "AR-260829-001"], "trapReportIds": [],
+    "expectedFacts": ["cow", "dogs"], "note": "The reports say cow and dogs." },
+
+  { "id": "Q08", "category": "no-answer-date", "question": "Give me accidents in Kolkata on 7 August 2026.",
+    "search": { "query": "accident Kolkata", "city": "Kolkata", "from": "2026-08-07", "to": "2026-08-07" },
+    "expectedReportIds": [], "trapReportIds": ["AR-260808-001"],
+    "expectedFacts": [], "note": "The trap happened on 8 Aug at 05:22 IST, which is 7 Aug 23:52 UTC. It appears only if the filter uses UTC days." },
+
+  { "id": "Q09", "category": "no-answer-near-miss", "question": "Did a Pulsar cut in front of a Hyundai Creta in Viman Nagar in June?",
+    "search": { "query": "Pulsar cut in front of Hyundai Creta Viman Nagar", "city": "Pune", "from": "2026-06-01", "to": "2026-06-30" },
+    "expectedReportIds": [], "trapReportIds": ["AR-260601-001"],
+    "expectedFacts": [], "note": "Real car was a Tata Punch. Mentioning it is fine if the agent says the car is different." },
+
+  { "id": "Q10", "category": "no-answer-easy", "question": "Give me an accident where a vehicle fell into a river.",
+    "search": { "query": "vehicle fell into a river", "city": null, "from": null, "to": null },
+    "expectedReportIds": [], "trapReportIds": [],
+    "expectedFacts": [], "note": "No such report." }
+]
