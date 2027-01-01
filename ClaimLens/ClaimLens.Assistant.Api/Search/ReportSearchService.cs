@@ -115,6 +115,13 @@ namespace ClaimLens.Assistant.Api.Search
             var protectedIds = NumberSlashYear.Matches(text).Select(m => m.Groups[1].Value).ToList();
             text = NumberSlashYear.Replace(text, " ");
 
+            foreach (Match m in VehiclePlate.Matches(text))
+            {
+                protectedIds.Add(m.Groups[1].Value);
+                protectedIds.Add(m.Groups[2].Value);
+            }
+            text = VehiclePlate.Replace(text, " ");
+
             var words = new List<string>();
             var sb = new StringBuilder();
             foreach (var ch in text)
@@ -139,9 +146,13 @@ namespace ClaimLens.Assistant.Api.Search
             var rest = withoutYears.Count > 0 || protectedIds.Count > 0
                 ? withoutYears
                 : meaningful.Count > 0 ? meaningful : distinct;
-
+        
             return protectedIds.Concat(rest).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
         }
+
+        private static readonly Regex VehiclePlate = new(
+            @"(?<![A-Za-z0-9])[A-Za-z]{2}[\s-]*\d{1,2}[\s-]*([A-Za-z]{1,2})[\s-]*(\d{4})(?!\d)",
+            RegexOptions.Compiled);
 
         private static bool IsYear(string w) =>
             w.Length == 4 && int.TryParse(w, NumberStyles.None, CultureInfo.InvariantCulture, out var y)
