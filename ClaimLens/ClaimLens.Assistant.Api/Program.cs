@@ -109,12 +109,7 @@ public class Program
 
         // Configure the HTTP request pipeline.
         if (app.Environment.IsDevelopment())
-        {
-            // Temporary: remove once search_reports works
-            app.MapGet("/debug/search", async (
-                string query, string? city, DateOnly? from, DateOnly? to,
-                ReportSearchService search, CancellationToken ct) =>
-                    Results.Ok(await search.SearchAsync(query, city, from, to, ct)));
+        {            
             app.MapOpenApi();
             app.MapScalarApiReference();
         }

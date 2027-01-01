@@ -125,11 +125,11 @@ public partial class ClaimsTools(ClaimsApiClient claimsApi, ReportSearchService 
                     "Keep any identifiers the user gave, such as a police FIR number.")] 
         string query,
         [Description("Optional city filter. Must be one of: " + ReportSearchService.CityNames + ". " +
-                    "Leave empty if the user did not mention a city.")] 
+                    "Omit if the user did not mention a city.")] 
         string? city = null,
-        [Description("Optional earliest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] 
+        [Description("Optional earliest accident date, inclusive, as yyyy-MM-dd (India time). Omit if not given.")] 
         DateOnly? from = null,
-        [Description("Optional latest accident date, inclusive, as yyyy-MM-dd (India time). Leave empty if not given.")] 
+        [Description("Optional latest accident date, inclusive, as yyyy-MM-dd (India time). Omit if not given.")] 
         DateOnly? to = null,
         CancellationToken ct = default)
     {

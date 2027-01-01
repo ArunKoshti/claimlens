@@ -38,7 +38,7 @@ public class ChatController(AIAgent agent, IConversationStore conversation, ILog
 
         var response = await agent.RunAsync(request.Message, agentSession, cancellationToken: ct);
 
-        WarnOnUnsourcedAccidentNumbers(response, request.Message);
+        WarnOnUnsourcedAccidentNumbers(response, request.Message, conversationId);
 
         await conversation.SaveAsync(conversationId, agentSession, ct);
 
@@ -46,17 +46,18 @@ public class ChatController(AIAgent agent, IConversationStore conversation, ILog
     }
 
     // Warn only: a follow-up may correctly cite a report from an earlier turn.
-    private void WarnOnUnsourcedAccidentNumbers(AgentResponse response, string userMessage)
+    private void WarnOnUnsourcedAccidentNumbers(AgentResponse response, string userMessage, Guid conversationId)
     {
         // Serialize rather than ToString(): a typed result would print only its type name,
         // while a JsonElement serializes back to its raw JSON.
         var evidence = response.Messages.SelectMany(m => m.Contents).OfType<FunctionResultContent>()
             .Select(r => JsonSerializer.Serialize(r.Result))
-            .Append(userMessage);
+            .Append(userMessage);        
 
         var unsupported = CitationChecker.FindUnsupported(response.Text, evidence);
         if (unsupported.Count > 0)
-            logger.LogWarning("Reply cites accident numbers not in this turn's tool results or user message: {AccidentNumbers}",
+            logger.LogWarning("Conversation {ConversationId}: reply cites accident numbers not in this turn's tool results or user message: {AccidentNumbers}",
+                conversationId,
                 string.Join(", ", unsupported));
     }
 }
